@@ -489,8 +489,8 @@ def _value_domain(enum, ctx):
                                            ref.get("version") or "1.0")
     domain = {"@type": ["cdif:EnumerationDomain"],
               "schema:name": name_of(cl) or ref.get("id"),
-              "cdif:identifier": {"@type": ["schema:PropertyValue"],
-                                  "schema:propertyID": "SDMX URN", "schema:value": urn},
+              "schema:identifier": {"@type": ["schema:PropertyValue"],
+                                    "schema:propertyID": "SDMX URN", "schema:value": urn},
               "cdif:references": {"@id": rest_url(endpoint, "codelist", el) or urn}}
     if cl is not None:
         n = len(cl.findall("str:Code", NS))
