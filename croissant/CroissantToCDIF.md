@@ -146,7 +146,7 @@ collects the components as `schema:MediaObject`s.
 |-----------|------|-------|
 | `contentUrl` | `schema:contentUrl` | Direct; omitted if OGC `nil:inapplicable` |
 | `encodingFormat` (string) | `schema:encodingFormat` (array of one) | CDIF prefers array |
-| `contentSize` (string `"NNN B"`) | `schema:size` (`QuantitativeValue`) | Parsed to number + unit |
+| `contentSize` (string) | `schema:contentSize` (string) | A size in bytes (`"245000 B"`, or a bare number) becomes the bare count `"245000"`; any other unit (`"2.4 MB"`) is kept as written. The same on a distribution, a package member's distribution and an archive part |
 | `sha256` | `spdx:checksum` (`spdx:algorithm` `SHA256`) | The nil placeholder (64 zeros) the forward converter emits is recognized and dropped |
 | `md5` | `spdx:checksum` (`spdx:algorithm` `MD5`) | Used when `sha256` is absent |
 | `name` | `schema:name` | Direct |

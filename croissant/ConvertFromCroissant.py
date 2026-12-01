@@ -598,23 +598,21 @@ def _convert_keywords(croissant):
 # ---------------------------------------------------------------------------
 
 def _parse_content_size(size_str):
-    """Croissant contentSize 'NNN B' -> CDIF QuantitativeValue."""
-    if not size_str:
+    """Croissant contentSize -> CDIF schema:contentSize, a string.
+
+    A size in bytes ('245000 B', '245000 bytes', or a bare '245000', which
+    Croissant reads as bytes) becomes the bare byte count, the form CDIF
+    prefers. Any other unit is kept as written: turning '2.4 MB' into bytes
+    would invent precision the source does not have, and would have to guess
+    whether a megabyte is 10^6 or 2^20.
+    """
+    if size_str is None or str(size_str).strip() == "":
         return None
-    m = re.match(r"^\s*([0-9]+(?:\.[0-9]+)?)\s*([A-Za-z]+)?\s*$", str(size_str))
-    if not m:
-        return None
-    value = float(m.group(1))
-    if value.is_integer():
-        value = int(value)
-    unit = (m.group(2) or "B").strip()
-    unit_text = {"B": "byte", "kB": "kilobyte", "KB": "kilobyte",
-                 "MB": "megabyte", "GB": "gigabyte"}.get(unit, "byte")
-    return {
-        "@type": ["schema:QuantitativeValue"],
-        "schema:value": value,
-        "schema:unitText": unit_text,
-    }
+    text = str(size_str).strip()
+    m = re.match(r"^([0-9]+)(?:\.0+)?\s*(B|bytes?)?$", text, re.IGNORECASE)
+    if m:
+        return m.group(1)
+    return text
 
 
 def _convert_checksum(fobj):
@@ -703,7 +701,7 @@ def _file_object_basic(fobj, is_archive_component=False):
 
     size = _parse_content_size(fobj.get("contentSize"))
     if size:
-        out["schema:size"] = size
+        out["schema:contentSize"] = size
 
     cksum = _convert_checksum(fobj)
     if cksum:
@@ -1022,7 +1020,7 @@ def _download_to_resource_part(dd):
 
     access = {"@type": ["schema:DataDownload"]}
     for key in ("schema:contentUrl", "schema:encodingFormat", "spdx:checksum",
-                "schema:size"):
+                "schema:contentSize"):
         if dd.get(key):
             access[key] = dd[key]
     if len(access) > 1:

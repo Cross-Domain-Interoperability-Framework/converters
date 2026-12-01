@@ -810,11 +810,18 @@ def tf_transfer(values, ctx):
                                         "download" if parts else None, protocol))]
         for p in parts:
             pdesc = field(p, "schema:description")
-            size_node = next(iter(as_list(p.get("schema:size"))), {})
-            if isinstance(size_node, dict) and field(size_node, "schema:value"):
-                s = "[size: %s%s]" % (field(size_node, "schema:value"),
-                                      " " + field(size_node, "schema:unitText") if field(size_node, "schema:unitText") else "")
-                pdesc = (pdesc + " " if pdesc else "") + s
+            # schema:contentSize is a string, preferably a byte count; older
+            # records carry schema:size as a QuantitativeValue instead.
+            size = field(p, "schema:contentSize")
+            if size:
+                size = size + " bytes" if size.isdigit() else size
+            else:
+                size_node = next(iter(as_list(p.get("schema:size"))), {})
+                if isinstance(size_node, dict) and field(size_node, "schema:value"):
+                    size = field(size_node, "schema:value") + (
+                        " " + field(size_node, "schema:unitText") if field(size_node, "schema:unitText") else "")
+            if size:
+                pdesc = (pdesc + " " if pdesc else "") + "[size: %s]" % size
             lines.append(E("mrd:onLine", online(INAPPLICABLE, field(p, "schema:name"), pdesc or None,
                                                 "information", field(p, "schema:encodingFormat") or None)))
         out.append(E("mrd:transferOptions", E("mrd:MD_DigitalTransferOptions",
