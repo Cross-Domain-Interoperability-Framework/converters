@@ -101,7 +101,7 @@ Croissant requires `contentUrl`, `encodingFormat`, and `sha256`/`md5` on every `
 |------|-----------|-------|
 | `schema:contentUrl` | `contentUrl` | Direct; placeholder when missing |
 | `schema:encodingFormat` (array) | `encodingFormat` (string) | Converter takes first element; placeholder when missing |
-| `schema:size` (`QuantitativeValue`) | `contentSize` (string) | Converter formats as "NNN B" |
+| `schema:contentSize` (string) | `contentSize` (string) | A bare byte count gets the unit (`"245000"` → `"245000 B"`); any other string passes through. An older record's `schema:size` `QuantitativeValue` is still read, as value + unit |
 | `spdx:checksum` (string or object) | `sha256` or `md5` | Handles bare hex, `{spdx:checksumValue}` objects, and sha256 in `schema:description`. `spdx:algorithm` picks the property (unstated means SHA-256); other algorithms are dropped. Nil `sha256` placeholder when there is none (not on archive components) |
 | `schema:name` | `name` | Direct |
 

@@ -239,8 +239,25 @@ def _extract_license(cdif):
     return None
 
 
-def _format_size(size_obj):
-    """Convert CDIF QuantitativeValue → Croissant 'NNN B' string."""
+def _format_size(node):
+    """A CDIF node's file size -> Croissant contentSize string.
+
+    Reads schema:contentSize, the one size property CDIF declares: a bare
+    byte count gets the unit Croissant expects ("245000" -> "245000 B"), any
+    other string ("2.4 MB") is passed through. Records made before CDIF
+    settled on contentSize carry schema:size as a QuantitativeValue
+    (value + unitText); that is still read so they convert unchanged.
+    """
+    size = _get(node, "schema:contentSize", "contentSize")
+    if isinstance(size, list):
+        size = size[0] if size else None
+    if isinstance(size, (int, float)):
+        size = str(size)
+    if isinstance(size, str) and size.strip():
+        size = size.strip()
+        return f"{size} B" if size.isdigit() else size
+
+    size_obj = _get(node, "schema:size")
     if not isinstance(size_obj, dict):
         return None
     val = _get(size_obj, "schema:value", "value")
@@ -367,6 +384,9 @@ def _convert_archive_distribution(dist, di, cr_dist, tabular_files,
     desc = _get(dist, "schema:description")
     if desc:
         archive_obj["description"] = desc
+    size_str = _format_size(dist)
+    if size_str:
+        archive_obj["contentSize"] = size_str
     # nil placeholder when the archive checksum is not available
     archive_obj.update(_extract_checksum(dist) or {"sha256": "0" * 64})
     cr_dist.append(archive_obj)
@@ -400,7 +420,7 @@ def _convert_archive_distribution(dist, di, cr_dist, tabular_files,
             if cleaned:
                 fobj["description"] = cleaned
 
-        size_str = _format_size(_get(part, "schema:size"))
+        size_str = _format_size(part)
         if size_str:
             fobj["contentSize"] = size_str
 
@@ -444,6 +464,9 @@ def _convert_simple_distribution(dist, di, cr_dist, content_url, enc):
     desc = _get(dist, "schema:description")
     if desc:
         fobj["description"] = desc
+    size_str = _format_size(dist)
+    if size_str:
+        fobj["contentSize"] = size_str
 
     # Croissant requires sha256 or md5 on every FileObject. Use the real
     # checksum when present, otherwise a nil placeholder (the inverse strips it).

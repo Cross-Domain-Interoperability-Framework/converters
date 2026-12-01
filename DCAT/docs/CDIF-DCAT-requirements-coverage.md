@@ -354,7 +354,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Partial | `dcat:packageFormat` and `dcat:compressFormat` name the packaging but say nothing about contents. |
-| CDIF | Met | cdifManifest enumerates package members with `schema:hasPart`, `schema:name`, `schema:size`, `schema:encodingFormat`, `spdx:checksum`. |
+| CDIF | Met | cdifManifest enumerates package members with `schema:hasPart`, `schema:name`, `schema:contentSize`, `schema:encodingFormat`, `spdx:checksum`. |
 
 *Use cases: ID1*
 
