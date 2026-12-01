@@ -318,7 +318,7 @@ A warning is printed when any of these is encountered.
 | `dqv:hasQualityMeasurement` | No Croissant DQV equivalent. |
 | CSVW table block (`csvw:delimiter`, `csvw:header`, …) | Croissant carries CSV semantics implicitly via Transform. |
 | `cdi:isStructuredBy` for files that need no key structure; Attribute and Dimension component roles | Croissant fields have no role/structure concept. |
-| `cdif:uses` (concept reference) | Croissant has only `equivalentProperty` URL → emitted as `schema:propertyID`; a SKOS concept scheme is unknown. |
+| `cdif:uses_Concept` (concept reference; `cdif:uses` in CDIF 1.1) | Croissant has only `equivalentProperty` URL → emitted as `schema:propertyID`; a SKOS concept scheme is unknown. |
 
 ## Pass-through Properties
 

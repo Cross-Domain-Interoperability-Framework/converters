@@ -126,7 +126,7 @@ Croissant requires `contentUrl`, `encodingFormat`, and `sha256`/`md5` on every `
    - `source.extract.column`: the column label
    - `dataType`: mapped from the variable's `cdi:hasIntendedDataType`, then its `cdif:physicalDataType`, then the mapping's `cdif:physicalDataType`
    - `description`: from the linked InstanceVariable (`schema:description`/`cdif:definition`)
-   - `equivalentProperty`: from `schema:propertyID` or `cdif:uses`
+   - `equivalentProperty`: from `schema:propertyID` or `cdif:uses_Concept` (CDIF 1.1: `cdif:uses`)
 4. The RecordSet's `key` comes from `cdif:has_PrimaryKey` on the file's data structure (`cdi:isStructuredBy`) when all its variables are fields of this file; otherwise from the dataset-level `cdif:hasPrimaryKey` (inline or by `@id` reference), limited to the variables in this file. Variables are read from each `cdi:ComponentPosition` (`cdi:indexes`, ordered by `cdi:value`) and resolved to field `@id`s.
 
 ### Data type mapping
@@ -149,7 +149,7 @@ Datatype IRIs (e.g. `https://www.w3.org/TR/xmlschema-2/#decimal`) and `{"@id": â
 | CDIF mechanism | Croissant mechanism | Notes |
 |---------------|-------------------|-------|
 | `schema:propertyID` (URI on the PropertyValue) | `equivalentProperty` (URL) | Both identify what the variable measures |
-| `cdif:uses` (concept reference: URI, `{@id}`, or DefinedTerm) | `equivalentProperty` (URL) | Converter extracts the first resolvable IRI |
+| `cdif:uses_Concept`, or CDIF 1.1 `cdif:uses` (concept reference: URI, `{@id}`, or DefinedTerm) | `equivalentProperty` (URL) | Converter extracts the first resolvable IRI |
 
 ## Property Mapping: Data Structure profile
 
