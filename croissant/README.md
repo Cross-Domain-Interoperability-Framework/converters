@@ -15,7 +15,7 @@ profile) typed components; Croissant uses `RecordSet`/`Field` with extract pipel
 > **Schema versions.** The converters target **Croissant 1.1** and the current
 > **`cdif:` CDIF schema** (`https://w3id.org/cdif/`): `cdif:hasPhysicalMapping`,
 > single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formats_InstanceVariable`,
-> `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:hasPrimaryKey`. The Croissant→CDIF inverse accepts Croissant
+> `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:has_PrimaryKey` (legacy `cdif:hasPrimaryKey` also read). The Croissant→CDIF inverse accepts Croissant
 > **1.0 or 1.1** on input. Legacy `cdi:hasPhysicalMapping` / `cdi:hasValueDomain`
 > / `cdi:locator` / `cdi:hasIndex` forms are no longer produced or read.
 
@@ -119,7 +119,7 @@ list. The converter:
 - Generates `schema:variableMeasured` (`cdi:InstanceVariable`) + per-file
   `cdif:hasPhysicalMapping` entries (`cdif:index`, `cdif:formats_InstanceVariable`,
   `cdif:physicalDataType`) from `cr:RecordSet` / `cr:Field`
-- Maps `cr:RecordSet.key` → a `cdif:Key`: dataset-level `cdif:hasPrimaryKey` for a
+- Maps `cr:RecordSet.key` → a `cdif:Key`: dataset-level `cdif:has_PrimaryKey` for a
   single table, `cdif:has_PrimaryKey` on each table's data structure for several
 - Maps `cr:Field.references` → `cdif:ForeignKey` on a `cdi:WideDataStructure`
   (`cdi:isStructuredBy` on both files; see
@@ -181,7 +181,7 @@ pip install mlcroissant          # optional, for validating Croissant output
 - **`cdi:TabularTextDataSet` + `cdif:hasPhysicalMapping`** → `cr:RecordSet` with
   `cr:Field` entries (`source.extract.column`). The RecordSet `@id` is kept
   distinct from the source FileObject `@id` (else JSON-LD merges the nodes).
-- **`cdif:has_PrimaryKey`** (data structure), else **`cdif:hasPrimaryKey`** →
+- **`cdif:has_PrimaryKey`** (data structure), else dataset-level **`cdif:has_PrimaryKey`** (or legacy `cdif:hasPrimaryKey`) →
   `cr:RecordSet.key`.
 - **Data types** map with the variable's logical type preferred over the
   mapping's storage token (`xsd:decimal`/`Numeric` → `sc:Float`, etc.).

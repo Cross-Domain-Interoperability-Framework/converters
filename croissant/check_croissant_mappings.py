@@ -49,7 +49,7 @@ import ConvertFromCroissant as FROM      # noqa: E402
 STRUCTURAL_CDIF = {
     "@context", "@type", "@id",
     "schema:distribution", "schema:variableMeasured",
-    "cdif:hasPhysicalMapping", "cdif:hasPrimaryKey",
+    "cdif:hasPhysicalMapping", "cdif:has_PrimaryKey", "cdif:hasPrimaryKey",
 }
 STRUCTURAL_CROISSANT = {
     "@context", "@type", "@id",

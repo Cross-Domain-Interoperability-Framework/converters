@@ -8,7 +8,7 @@ Handles the lossless subset:
   - Discovery-level metadata (name, description, creators, license, ...)
   - Distribution / FileObject inventory (flat + archive with containedIn)
   - Tabular RecordSet / Field -> cdi:InstanceVariable + cdif:hasPhysicalMapping
-  - RecordSet key -> cdif:hasPrimaryKey, or per table on its data structure
+  - RecordSet key -> cdif:has_PrimaryKey, or per table on its data structure
   - Field references -> cdi:WideDataStructure with primary and foreign keys
 
 See CroissantToCDIF.md for the full mapping and limitations.
@@ -20,7 +20,7 @@ Mapping summary (current CDIF cdif: schema):
   Croissant cr:Field                   -> CDIF schema:variableMeasured InstanceVariable
   Croissant cr:Field.dataType          -> cdif:physicalDataType (+ cdi:hasIntendedDataType)
   Croissant equivalentProperty         -> CDIF schema:propertyID
-  Croissant cr:RecordSet.key           -> CDIF cdif:hasPrimaryKey (one table) or
+  Croissant cr:RecordSet.key           -> CDIF cdif:has_PrimaryKey (one table) or
                                           cdif:has_PrimaryKey on each table's
                                           cdi:WideDataStructure (several)
   Croissant cr:Field.references        -> cdif:ForeignKey on a cdi:WideDataStructure
@@ -1404,7 +1404,7 @@ def _convert_data_structures(record_sets_by_file, columns, verbose=False):
 
 
 def _convert_primary_key(columns, structures):
-    """Croissant cr:RecordSet.key -> dataset-level cdif:hasPrimaryKey.
+    """Croissant cr:RecordSet.key -> dataset-level cdif:has_PrimaryKey.
 
     That key identifies each data instance of the dataset, so it is written only
     when the dataset is a single table. With several, each key sits on its own
@@ -1679,10 +1679,10 @@ def convert(croissant, verbose=False):
     if variables:
         out["schema:variableMeasured"] = variables
 
-    # RecordSet primary key -> cdif:hasPrimaryKey
+    # RecordSet primary key -> cdif:has_PrimaryKey
     primary_key = _convert_primary_key(columns, structures)
     if primary_key:
-        out["cdif:hasPrimaryKey"] = primary_key
+        out["cdif:has_PrimaryKey"] = primary_key
 
     # ---- Pass-through properties (preserved by the forward converter) ----
     PASS_THROUGH = [
