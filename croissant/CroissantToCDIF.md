@@ -11,7 +11,7 @@ DDI-CDI, CSVW, PROV, and DQV).
 `ConvertFromCroissant.py` emits the current CDIF shape:
 `cdif:hasPhysicalMapping` (with `cdif:index` / `cdif:formats_InstanceVariable`),
 single-valued `cdif:physicalDataType`, `cdi:hasIntendedDataType`, and
-`cdif:hasPrimaryKey` / `cdif:has_PrimaryKey`. The legacy `cdi:hasValueDomain` / `cdi:locator` /
+`cdif:has_PrimaryKey` (dataset or structure level; renamed from `cdif:hasPrimaryKey` on 2026-12-01). The legacy `cdi:hasValueDomain` / `cdi:locator` /
 `cdi:hasIndex` / `cdi:ValueMapping` forms are no longer produced.
 
 The conversion is **lossy in the Croissant→CDIF direction** because Croissant
@@ -165,7 +165,7 @@ collects the components as `schema:MediaObject`s.
 | `cr:Field.dataType` | `cdif:physicalDataType` (single value) + `cdi:hasIntendedDataType` (IRI) on the variable, and `cdif:physicalDataType` on the mapping | Reverse-mapped via the table below |
 | `cr:Field.description` | `schema:description` on the InstanceVariable | Direct |
 | `cr:Field.equivalentProperty` (URL) | `schema:propertyID` on the InstanceVariable | Direct |
-| `cr:RecordSet.key` | `cdif:Key` / `cdif:isComposedOf`, as `cdif:hasPrimaryKey` or `cdif:has_PrimaryKey` | See [Primary key](#primary-key) |
+| `cr:RecordSet.key` | `cdif:Key` / `cdif:isComposedOf`, as `cdif:has_PrimaryKey` | See [Primary key](#primary-key) |
 | `cr:Field.references` | `cdif:ForeignKey` on a `cdi:WideDataStructure` | See [Data structure and foreign keys](#data-structure-and-foreign-keys) |
 
 ### Data type mapping (inverse)
@@ -219,7 +219,7 @@ fields' InstanceVariable `@id`s and written as a `cdif:Key`: one
 `cdi:ComponentPosition` per field, in key order. Where it goes depends on the
 number of tables (RecordSets with file-backed fields):
 
-- **One table:** dataset-level `cdif:hasPrimaryKey`. If the table also has a
+- **One table:** dataset-level `cdif:has_PrimaryKey`. If the table also has a
   data structure (a self-referencing foreign key), the dataset-level property is
   an `@id` reference to the structure's key.
 - **Several tables:** no dataset-level key, since no one key identifies every
@@ -227,7 +227,7 @@ number of tables (RecordSets with file-backed fields):
   structure (below).
 
 ```json
-"cdif:hasPrimaryKey": {
+"cdif:has_PrimaryKey": {
   "@type": ["cdif:Key"],
   "cdif:isComposedOf": [
     {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#patientid"}, "cdi:value": 1},

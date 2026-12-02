@@ -78,7 +78,7 @@ leave them in the Python.
   reads **1.0 or 1.1**.
 - Current **`cdif:` schema** (`https://w3id.org/cdif/`): `cdif:hasPhysicalMapping`,
   single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formats_InstanceVariable`,
-  `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:hasPrimaryKey`. Legacy `cdi:hasPhysicalMapping` /
+  `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:has_PrimaryKey` (legacy `cdif:hasPrimaryKey` also read). Legacy `cdi:hasPhysicalMapping` /
   `cdi:hasValueDomain` / `cdi:locator` / `cdi:hasIndex` are neither produced nor read.
 
 ## Inverse converter (`ConvertFromCroissant.py`) — key invariants

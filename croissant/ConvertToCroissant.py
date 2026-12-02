@@ -594,7 +594,8 @@ def _convert_record_sets(tabular_files, var_index, cdif, verbose=False):
       cdif:hasPhysicalMapping[] with cdif:index, cdif:formats_InstanceVariable,
       cdif:physicalDataType; InstanceVariable carries cdi:hasIntendedDataType.
     Emits cr:RecordSet.key from the primary key on the file's data structure
-    (cdif:has_PrimaryKey), else from the dataset-level cdif:hasPrimaryKey.
+    (cdif:has_PrimaryKey), else from the dataset-level cdif:has_PrimaryKey
+    (or its pre-2026-12-01 spelling cdif:hasPrimaryKey, still read).
 
     Does NOT emit cr:Field.references. It once claimed to, from a variable's
     cdif:qualifies (then cdi:qualifies), and that was wrong twice over: it says a
@@ -606,7 +607,8 @@ def _convert_record_sets(tabular_files, var_index, cdif, verbose=False):
     record_sets = []
 
     index = _node_index(cdif)
-    pk_var_ids = _key_variable_ids(_get(cdif, "cdif:hasPrimaryKey"), index)
+    pk_var_ids = _key_variable_ids(
+        _get(cdif, "cdif:has_PrimaryKey", "cdif:hasPrimaryKey"), index)
 
     for file_id, part_obj in tabular_files:
         mappings = _as_list(_get(part_obj, "cdif:hasPhysicalMapping", default=[]))
@@ -1092,7 +1094,7 @@ def convert_cdif_to_croissant(cdif, verbose=False):
         "schema:keywords", "schema:inLanguage", "schema:sameAs",
         "schema:publisher", "schema:funding", "schema:distribution",
         "schema:variableMeasured", "schema:additionalType",
-        "cdif:hasPrimaryKey",
+        "cdif:has_PrimaryKey", "cdif:hasPrimaryKey",
     }
     _HANDLED_PREFIXES.update(_PASSTHROUGH_PROPS)
     _HANDLED_PREFIXES.update({"@schema", "@context", "@id", "@type"})
