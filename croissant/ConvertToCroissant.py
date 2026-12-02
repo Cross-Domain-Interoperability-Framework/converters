@@ -14,7 +14,8 @@ Mapping summary (current CDIF DataDescription / DataStructure schema, cdif: name
                                      cdif:formats_InstanceVariable)
   CDIF cdif:physicalDataType /     → cr:Field.dataType
        cdi:hasIntendedDataType
-  CDIF schema:propertyID / cdif:uses → cr:Field.equivalentProperty
+  CDIF schema:propertyID /        → cr:Field.equivalentProperty
+       cdif:uses_Concept (cdif:uses)
   CDIF cdif:has_PrimaryKey /       → cr:RecordSet.key
        cdif:hasPrimaryKey
   CDIF cdif:qualifies              → not mapped (metadata about another variable,
@@ -488,7 +489,7 @@ def _build_variable_index(cdif):
 
 
 def _extract_equivalent_property(var_obj):
-    """Pull an equivalentProperty URL from schema:propertyID or cdif:uses."""
+    """Pull an equivalentProperty URL from schema:propertyID or cdif:uses_Concept."""
     # schema:propertyID
     for pid in _as_list(_get(var_obj, "schema:propertyID", default=[])):
         if isinstance(pid, dict):
@@ -498,9 +499,12 @@ def _extract_equivalent_property(var_obj):
         elif isinstance(pid, str) and pid != "missing" and pid.startswith("http"):
             return pid
 
-    # cdif:uses (concept reference) -- may be a URI string, a {@id} object, or
-    # a DefinedTerm; take the first resolvable IRI.
-    for use in _as_list(_get(var_obj, "cdif:uses", default=[])):
+    # cdif:uses_Concept (concept reference) -- may be a URI string, a {@id}
+    # object, or a DefinedTerm; take the first resolvable IRI. CDIF 2.0 renamed
+    # the InstanceVariable's cdif:uses to cdif:uses_Concept (mBB review F4,
+    # 2026-12-01); CDIF 1.1 records, including cdifnexmetadata output, still
+    # carry cdif:uses, so both are read.
+    for use in _as_list(_get(var_obj, "cdif:uses_Concept", "cdif:uses", default=[])):
         if isinstance(use, dict):
             uid = _get(use, "@id", "schema:identifier")
             if uid and isinstance(uid, str) and uid.startswith("http"):

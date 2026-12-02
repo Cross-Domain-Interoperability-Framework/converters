@@ -15,7 +15,7 @@ profile) typed components; Croissant uses `RecordSet`/`Field` with extract pipel
 > **Schema versions.** The converters target **Croissant 1.1** and the current
 > **`cdif:` CDIF schema** (`https://w3id.org/cdif/`): `cdif:hasPhysicalMapping`,
 > single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formats_InstanceVariable`,
-> `cdif:uses`, `cdif:hasPrimaryKey`. The Croissant→CDIF inverse accepts Croissant
+> `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:hasPrimaryKey`. The Croissant→CDIF inverse accepts Croissant
 > **1.0 or 1.1** on input. Legacy `cdi:hasPhysicalMapping` / `cdi:hasValueDomain`
 > / `cdi:locator` / `cdi:hasIndex` forms are no longer produced or read.
 
@@ -185,7 +185,7 @@ pip install mlcroissant          # optional, for validating Croissant output
   `cr:RecordSet.key`.
 - **Data types** map with the variable's logical type preferred over the
   mapping's storage token (`xsd:decimal`/`Numeric` → `sc:Float`, etc.).
-- **`schema:propertyID` / `cdif:uses`** → `cr:Field.equivalentProperty`.
+- **`schema:propertyID` / `cdif:uses_Concept`** (or CDIF 1.1 `cdif:uses`) → `cr:Field.equivalentProperty`.
 - **`cdif:qualifies`** (formerly `cdi:qualifies`) is *not* mapped to `cr:Field.references` (it is
   metadata-about-data, not a foreign key; the true FK analog is `cdif:ForeignKey`).
 
