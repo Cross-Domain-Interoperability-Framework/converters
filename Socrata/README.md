@@ -38,7 +38,7 @@ Only the view describes the columns, and only the view carries the portal's own 
   - `cardinality` is a `cdi:Statistics` `distinct count`;
   - `smallest` and `largest` of a numeric column are `schema:minValue` and `schema:maxValue`. Those of a text or date column go in the collection's `schema:description`, labelled, because a `cdi:Statistic` value is a number;
   - when every column gives the same `count`, it is the dataset's `row count` under `cdif:statistics`.
-- **The row identifier** (`rowIdentifierColumnId`) is the `cdif:hasPrimaryKey`, and its variable has `cdif:role` `UnitIdentifier`.
+- **The row identifier** (`rowIdentifierColumnId`) is the `cdif:has_PrimaryKey`, and its variable has `cdif:role` `UnitIdentifier`.
 - **Agents:**
   - `schema:creator` lists the `attribution` organisation, then the `tableAuthor` account unless it has the same name;
   - `owner`, the account that owns the asset on the portal and can edit it, is `schema:maintainer` of the catalog record;
@@ -78,7 +78,7 @@ Each portal defines its own metadata fields, in groups, under `metadata.custom_f
 | `viewLastModified` | `schema:dateModified` of the catalog record |
 | `metadata.attachments` | `schema:relatedLink`: LinkRole `attachment` |
 | `columns` | `schema:variableMeasured`, with statistics; the CSV and SODA `schema:distribution`s; `cdif:statistics` (above) |
-| `rowIdentifierColumnId` | `cdif:hasPrimaryKey` |
+| `rowIdentifierColumnId` | `cdif:has_PrimaryKey` |
 | `metadata.rowLabel` | `schema:additionalProperty` `Row label` |
 | `blobId`, `metadata.accessPoints` | `schema:distribution` (above) |
 | Custom fields `Publisher`, `Nombre de la Entidad` | `schema:publisher` |
