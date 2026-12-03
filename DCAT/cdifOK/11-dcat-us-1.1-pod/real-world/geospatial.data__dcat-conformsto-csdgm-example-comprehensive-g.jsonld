@@ -13,6 +13,12 @@
   "schema:description": "Currently, there are many datasets describing landslides caused by individual earthquakes, and global inventories of earthquake-induced landslides (EQIL). However, until recently, there were no datasets that provide a comprehensive description of the impacts of earthquake-induced landslide events. In this data release, we present an up-to-date, comprehensive global database containing all literature-documented earthquake-induced landslide events for the 244-year period from 1772 through May 2020.The database represents an update of the catalog developed by Nowicki Jessee et al. (2020), which summarized events through 2016. The revised catalog contains 264 historical earthquakes, 153 of which include documented landslide fatality counts. The database includes (where available) information on earthquake size (moment magnitude (Mw), surface-wave magnitude (Ms), and body-wave magnitude (mb)), depth, earthquake fault type, date and time, location, the availability of a ShakeMap, which estimates the spatial distribution of ground shaking from the USGS ShakeMap system (Worden and Wald, 2016), the availability of a geospatial landslide inventory, information about landslide occurrence (number of landslides, area or volume of landsliding, area affected by landsliding, landslide magnitude), earthquake/landslide impact (total fatalities, landslide fatalities, and number of injuries due to the effects of the earthquake), and USGS Ground Failure Tool estimates (estimated area and population exposed to landsliding). The full dataset of all known landslide-triggering events is provided as “EQIL Database 2020.csv,” including information on the data source(s) for each data component. A subset of the dataset, showing only those events for which landslide fatality counts are available, is provided as “EQIL Database LSFatality 2020.csv.”",
   "schema:identifier": "USGS:5ec70f9d82ce476925eddc9e",
   "schema:dateModified": "2020-07-13",
+  "schema:publisher": {
+    "@type": [
+      "schema:Organization"
+    ],
+    "schema:name": "U.S. Geological Survey"
+  },
   "schema:spatialCoverage": [
     {
       "@type": [
@@ -81,9 +87,6 @@
   "schema:conditionsOfAccess": [
     "pod:accessLevel: public"
   ],
-  "dcterms:publisher": {
-    "@id": "_:N5d4941949fdf495f9c7b979e80124172"
-  },
   "pod:bureauCode": "010:12",
   "pod:programCode": "010:171",
   "schema:license": [
@@ -107,10 +110,10 @@
     },
     "dcterms:conformsTo": [
       {
-        "@id": "https://w3id.org/cdif/core/1.1"
+        "@id": "https://w3id.org/cdif/core/2.0"
       },
       {
-        "@id": "https://w3id.org/cdif/discovery/1.1"
+        "@id": "https://w3id.org/cdif/discovery/2.0"
       }
     ],
     "schema:includedInDataCatalog": {
@@ -119,6 +122,6 @@
       ],
       "schema:name": "Unknown Catalog"
     },
-    "schema:description": "Converted from DCAT to CDIF discovery profile by dcat_to_cdif.py. Mappings applied: dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:modified to schema:dateModified; dcterms:spatial to schema:spatialCoverage; dcat:keyword to schema:keywords; dcat:theme to schema:keywords; dcat:contactPoint to schema:provider; dcat:distribution to schema:distribution; pod:accessLevel to schema:conditionsOfAccess. Unmapped DCAT properties preserved (open world)."
+    "schema:description": "Converted from DCAT to CDIF discovery profile by dcat_to_cdif.py. Mappings applied: dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:modified to schema:dateModified; dcterms:publisher to schema:publisher; dcterms:spatial to schema:spatialCoverage; dcat:keyword to schema:keywords; dcat:theme to schema:keywords; dcat:contactPoint to schema:provider; dcat:distribution to schema:distribution; pod:accessLevel to schema:conditionsOfAccess. Unmapped DCAT properties preserved (open world)."
   }
 }
