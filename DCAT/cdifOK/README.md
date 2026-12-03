@@ -18,7 +18,7 @@ rewrites it with its own naming for them, so restore those entries along with
 ```
 157 logical examples -> 239 records
    79 merged from more than one serialization
-  239 conformant  (47 core/1.1 + discovery/1.1, 192 core/1.1 only)
+  239 conformant  (47 core/2.0 + discovery/2.0, 192 core/2.0 only)
     0 -frag       (content does not meet core)
 
   0 source properties that reach no record
@@ -31,10 +31,12 @@ follows since validation 512ee58; most DCAT records carry none of them. The 50
 `psdi/` records are core only.
 
 Loss and the JSON Schema check are run by every rebuild — see **Regenerating**
-below. As of the 2026-10-24 build, no source property is lost and no conformant
-record fails the schema of the profile it declares. Both checks read
+below. As of the 2026-12-03 build, no source property is lost and one conformant
+record fails the schema of the profile it declares (see
+[Known remaining issues](#known-remaining-issues)). Both checks read
 `metadataBuildingBlocks` from a checkout beside this repo. The opt-in SHACL
-check (`--shacl`) was run for that build: 11 of 289 records have a Violation,
+check (`--shacl`) was not run for this build. It was last run for the
+2026-10-24 build: 11 of 289 records had a Violation,
 all "If a schema:EntryPoint carries schema:url, it must resolve over http(s)",
 the same as before it; the per-message [SHACL](#shacl) figures below date from
 an earlier build (90 conformant / 149 fragments).
@@ -109,6 +111,10 @@ One source, `11-dcat-us-1.1-pod/real-world/missing-catalog.data.json`, cannot
 be read at all: its `@context` names a relative IRI with no scheme
 (`project-open-data.cio.gov/v1.1/schema`), so nothing can resolve it. One other
 group parses but describes no `dcat:Dataset`.
+
+One record, `01-dcat-ap/real-world/dataset_deri__dcat-abandoned-vehicles.jsonld`,
+fails the core schema: its source gives a date as `06/05/2009`, which the
+converter passes through unchanged.
 
 ## SHACL
 
