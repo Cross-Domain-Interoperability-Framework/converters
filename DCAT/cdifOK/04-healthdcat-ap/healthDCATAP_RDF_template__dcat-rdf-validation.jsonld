@@ -6,8 +6,14 @@
     "prov": "http://www.w3.org/ns/prov#",
     "adms": "http://www.w3.org/ns/adms#",
     "dqv": "http://www.w3.org/ns/dqv#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "technicalfdp": "http://technical.fdp/",
-    "spdx": "http://spdx.org/rdf/terms#"
+    "spdx": "http://spdx.org/rdf/terms#",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "dpv": "https://w3id.org/dpv#",
+    "healthdcat": "http://healthdataportal.eu/ns/health#"
   },
   "@id": "http://fair.healthdataportal.eu:8080/dataset/c1aa4336-1037-42c2-8c31-013f42bdd3e0",
   "@type": [
@@ -517,7 +523,23 @@
     }
   ],
   "healthdcat:hdab": {
-    "@id": "_:na94af664c36b43aab4ecd771a542feb3b8"
+    "@id": "_:n881e0b73d5dd4c09b3153ae586d325c7b8",
+    "@type": [
+      "foaf:Agent",
+      "foaf:Organization"
+    ],
+    "foaf:homepage": {
+      "@id": "http://tab2-hdab-url.test"
+    },
+    "foaf:mbox": {
+      "@id": "mailto:tab2-hdab-mail@test.com"
+    },
+    "foaf:name": "tab2-hdab-name",
+    "locn:address": {
+      "@id": "_:n881e0b73d5dd4c09b3153ae586d325c7b9",
+      "@type": "locn:Address",
+      "locn:adminUnitL1": "http://publications.europa.eu/resource/authority/country/AUT"
+    }
   },
   "healthdcat:maxTypicalAge": {
     "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -546,7 +568,20 @@
     }
   ],
   "healthdcat:retentionPeriod": {
-    "@id": "_:na94af664c36b43aab4ecd771a542feb3b10"
+    "@id": "_:n881e0b73d5dd4c09b3153ae586d325c7b10",
+    "@type": "dcterms:PeriodOfTime",
+    "dcat:endDate": {
+      "@type": "http://www.w3.org/2001/XMLSchema#date",
+      "@value": "1990-12-31"
+    },
+    "dcat:startDate": {
+      "@type": "http://www.w3.org/2001/XMLSchema#date",
+      "@value": "1990-12-31"
+    },
+    "rdfs:comment": {
+      "@language": "en",
+      "@value": "tab1-retentionPeriod-note"
+    }
   },
   "technicalfdp:modified": {
     "@type": "http://www.w3.org/2001/XMLSchema#dateTime",

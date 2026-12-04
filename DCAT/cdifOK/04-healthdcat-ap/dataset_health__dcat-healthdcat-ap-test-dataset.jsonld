@@ -5,7 +5,13 @@
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
     "adms": "http://www.w3.org/ns/adms#",
-    "dqv": "http://www.w3.org/ns/dqv#"
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "dpv": "https://w3id.org/dpv#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "healthdcat": "http://healthdataportal.eu/ns/health#"
   },
   "@id": "http://example.healthdata.nl/set/dataset",
   "@type": [
@@ -54,7 +60,7 @@
     "2020-03-01/2024-12-31"
   ],
   "schema:additionalType": [
-    "_:n7f72c72dee0a46d2a7f888f71d318136b7"
+    "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b7"
   ],
   "schema:relatedLink": [
     {
@@ -102,7 +108,7 @@
         "@type": [
           "schema:EntryPoint"
         ],
-        "schema:url": "_:n7f72c72dee0a46d2a7f888f71d318136b5"
+        "schema:url": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b5"
       }
     },
     {
@@ -126,7 +132,7 @@
         "@type": [
           "schema:EntryPoint"
         ],
-        "schema:url": "_:n7f72c72dee0a46d2a7f888f71d318136b9"
+        "schema:url": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b9"
       }
     }
   ],
@@ -276,7 +282,7 @@
       },
       "schema:name": "http://dbpedia.org/resource/Record_linkage",
       "prov:used": [
-        "_:n7f72c72dee0a46d2a7f888f71d318136b3"
+        "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b3"
       ]
     }
   ],
@@ -322,7 +328,17 @@
     "@id": "dpv:AcademicResearch"
   },
   "dqv:hasQualityAnnotation": {
-    "@id": "_:n7f72c72dee0a46d2a7f888f71d318136b8"
+    "@id": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b8",
+    "@type": "dqv:QualityCertificate",
+    "oa:hasBody": {
+      "@id": "https://certificates.theodi.org/en/datasets/393/certificate"
+    },
+    "oa:hasTarget": {
+      "@id": "https://certificates.theodi.org/en/datasets/393"
+    },
+    "oa:motivatedBy": {
+      "@id": "dqv:qualityAssessment"
+    }
   },
   "healthdcat:analytics": {
     "@id": "http://example.com/analytics"
@@ -344,7 +360,18 @@
     }
   ],
   "healthdcat:hdab": {
-    "@id": "_:n7f72c72dee0a46d2a7f888f71d318136b1"
+    "@id": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b1",
+    "@type": "foaf:Organization",
+    "foaf:homepage": {
+      "@id": "https://www.example.com/hdab"
+    },
+    "foaf:mbox": {
+      "@id": "mailto:hdab@example.com"
+    },
+    "foaf:name": {
+      "@language": "en",
+      "@value": "EU Health Data Access Body"
+    }
   },
   "healthdcat:maxTypicalAge": {
     "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -368,7 +395,17 @@
     "@id": "http://example.com/publisherType/undefined"
   },
   "healthdcat:retentionPeriod": {
-    "@id": "_:n7f72c72dee0a46d2a7f888f71d318136b2"
+    "@id": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b2",
+    "@type": "dcterms:PeriodOfTime",
+    "dcat:endDate": {
+      "@type": "http://www.w3.org/2001/XMLSchema#date",
+      "@value": "2034-12-31"
+    },
+    "dcat:startDate": {
+      "@type": "http://www.w3.org/2001/XMLSchema#date",
+      "@value": "2020-03-01"
+    },
+    "rdfs:comment": "As stated in the CSI deliberation"
   },
   "healthdcat:trustedDataHolder": true,
   "schema:license": [
