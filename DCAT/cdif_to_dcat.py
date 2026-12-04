@@ -537,6 +537,42 @@ def tf_distribution(c, v, rule, src):
     return out
 
 
+def endpoint_of(template):
+    """The fixed URL a schema:urlTemplate starts with, or None.
+
+    A template with {variables} is not a URL. dcat:endpointURL is the root
+    location of the service, so the template is cut before its query string, or
+    at the last path segment that has no variable.
+    """
+    if not isinstance(template, str):
+        return None
+    if "{" in template:
+        head = template.split("{", 1)[0]
+        template = head.split("?", 1)[0] if "?" in head else head.rsplit("/", 1)[0]
+        if not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://[^/]", template):
+            return None                               # the variable was the host
+    return template if is_iri(template) else None
+
+
+def tf_endpoint(c, v, rule, src):
+    """A WebAPI's actions -> dcat:endpointURL, from the first action target.
+
+    CDIF gives the address of a web service as the target of a
+    schema:potentialAction, and schema:url on the WebAPI is optional. The
+    actions themselves have no DCAT form and are kept as they are.
+    """
+    if is_iri(src.get("schema:url")):
+        return None                                   # the schema:url row writes it
+    for action in as_list(v):
+        for target in as_list(action.get("schema:target")) if isinstance(action, dict) else []:
+            url = endpoint_of(target if isinstance(target, str) else
+                              target.get("schema:urlTemplate") or target.get("schema:url")
+                              if isinstance(target, dict) else None)
+            if url:
+                return {rule["object_id"]: [{"@id": url}], "schema:potentialAction": v}
+    return None
+
+
 def tf_download(c, v, rule, src):
     urls = [{"@id": u} for u in as_list(v) if is_iri(u)]
     if not urls and all(u == OGC_NIL for u in as_list(v)):
@@ -607,6 +643,7 @@ SHAPERS = {
     "citation": tf_citation, "distribution": tf_distribution, "download": tf_download,
     "mediatype": tf_mediatype, "bytes": tf_bytes, "mbox": tf_mbox, "record": tf_record,
     "catalogmember": tf_catalogmember, "catalogrecord": tf_catalogrecord,
+    "endpoint": tf_endpoint,
 }
 
 
