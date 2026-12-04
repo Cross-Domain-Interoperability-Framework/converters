@@ -87,7 +87,8 @@ def round_trip(doc):
     if not datasets:
         return dcat, None, problems + ["dcat_to_cdif found no dcat:Dataset"]
     with redirect_stdout(io.StringIO()):
-        back = d2c.convert_dcat_to_cdif(datasets[0], detect=False, graph=graph)
+        back = d2c.convert_dcat_to_cdif(datasets[0], detect=False, graph=graph,
+                                          context=dcat.get("@context"))
     return dcat, back, problems
 
 

@@ -4,7 +4,12 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "adms": "http://www.w3.org/ns/adms#"
+    "adms": "http://www.w3.org/ns/adms#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcatap": "http://data.europa.eu/r5r/"
   },
   "@id": "http://nsip.dcat-ap-es.ejemplo.org/dataset/datos-estadisticos-ejemplo",
   "@type": [
@@ -118,7 +123,7 @@
       "schema:endTime": "2024-02-28T23:59:59+01:00",
       "schema:name": "Proceso de generación de datos de ejemplo",
       "prov:used": [
-        "_:n2b478a7e144f46aa802d68c6a8983364b11"
+        "_:n2792058c74214d31b6c776aecaa16fb6b11"
       ]
     }
   ],
@@ -137,11 +142,158 @@
     }
   ],
   "adms:identifier": {
-    "@id": "_:n2b478a7e144f46aa802d68c6a8983364b8"
+    "@id": "_:n2792058c74214d31b6c776aecaa16fb6b8",
+    "@type": "adms:Identifier",
+    "skos:notation": "EST-EJEMPLO-002"
   },
-  "dcat:accessService": {
-    "@id": "http://nsip.dcat-ap-es.ejemplo.org/service/api-datos-protegidos"
-  },
+  "dcat:accessService": [
+    {
+      "@id": "http://nsip.dcat-ap-es.ejemplo.org/service/api-datos-protegidos",
+      "@type": "dcat:DataService",
+      "dcat:contactPoint": {
+        "@id": "_:n2792058c74214d31b6c776aecaa16fb6b15",
+        "@type": "vcard:Organization",
+        "vcard:fn": {
+          "@language": "es",
+          "@value": "Soporte Técnico API de Ejemplo"
+        },
+        "vcard:hasEmail": {
+          "@id": "mailto:api-soporte@ejemplo.org"
+        },
+        "vcard:hasTelephone": {
+          "@id": "tel:+34-900444444"
+        },
+        "vcard:hasUID": {
+          "@id": "http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"
+        },
+        "vcard:hasURL": {
+          "@id": "http://nsip.dcat-ap-es.ejemplo.org/soporte"
+        },
+        "vcard:organization-name": {
+          "@language": "es",
+          "@value": "Organización de Ejemplo"
+        }
+      },
+      "dcat:endpointDescription": {
+        "@id": "http://api.dcat-ap-es.ejemplo.org/v1/openapi.json"
+      },
+      "dcat:endpointURL": {
+        "@id": "http://api.dcat-ap-es.ejemplo.org/v1"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "API"
+        },
+        {
+          "@language": "es",
+          "@value": "ejemplo"
+        },
+        {
+          "@language": "en",
+          "@value": "OAuth2"
+        },
+        {
+          "@language": "en",
+          "@value": "NSIP"
+        },
+        {
+          "@language": "es",
+          "@value": "datos protegidos"
+        },
+        {
+          "@language": "en",
+          "@value": "protected data"
+        },
+        {
+          "@language": "en",
+          "@value": "example"
+        }
+      ],
+      "dcat:landingPage": {
+        "@id": "http://nsip.dcat-ap-es.ejemplo.org/api"
+      },
+      "dcat:servesDataset": [
+        {
+          "@id": "http://nsip.dcat-ap-es.ejemplo.org/dataset/datos-economicos-ejemplo"
+        },
+        {
+          "@id": "http://nsip.dcat-ap-es.ejemplo.org/dataset/datos-estadisticos-ejemplo"
+        },
+        {
+          "@id": "http://nsip.dcat-ap-es.ejemplo.org/dataset/datos-agregados-ejemplo"
+        }
+      ],
+      "dcat:theme": {
+        "@id": "http://datos.gob.es/kos/sector-publico/sector/sector-publico"
+      },
+      "dcatap:applicableLegislation": {
+        "@id": "http://data.europa.eu/eli/reg/2022/868/oj"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE"
+      },
+      "dcterms:accessRights": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED"
+      },
+      "dcterms:conformsTo": [
+        {
+          "@id": "https://www.openapis.org/"
+        },
+        {
+          "@id": "https://oauth.net/2/"
+        }
+      ],
+      "dcterms:description": [
+        {
+          "@language": "es",
+          "@value": "Servicio de API de ejemplo para acceso a conjuntos de datos protegidos ficticios. Demuestra cómo implementar un servicio conforme a DCAT-AP-ES para NSIP/ERPD.  Este servicio es únicamente para demostración y no proporciona acceso a datos reales."
+        },
+        {
+          "@language": "en",
+          "@value": "Example API service for access to fictitious protected datasets. Demonstrates how to implement a service compliant with DCAT-AP-ES for NSIP/ERPD. This service is for demonstration purposes only and does not provide access to real data."
+        }
+      ],
+      "dcterms:format": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/file-type/JSON_LD"
+        },
+        {
+          "@id": "http://publications.europa.eu/resource/authority/file-type/XML"
+        },
+        {
+          "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+        }
+      ],
+      "dcterms:issued": {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-01-01"
+      },
+      "dcterms:license": {
+        "@id": "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0"
+      },
+      "dcterms:modified": {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2025-12-18"
+      },
+      "dcterms:publisher": {
+        "@id": "http://datos.gob.es/recurso/sector-publico/org/Organismo/E0DAT0001"
+      },
+      "dcterms:title": [
+        {
+          "@language": "es",
+          "@value": "API de Ejemplo para Datos Protegidos"
+        },
+        {
+          "@language": "en",
+          "@value": "Example API for Protected Data"
+        }
+      ],
+      "foaf:page": {
+        "@id": "http://nsip.dcat-ap-es.ejemplo.org/docs/api-reference"
+      }
+    }
+  ],
   "dcat:temporalResolution": {
     "@type": "http://www.w3.org/2001/XMLSchema#duration",
     "@value": "P1M"

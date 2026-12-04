@@ -163,20 +163,31 @@ def _as_list(value):
     return value if isinstance(value, list) else [value]
 
 
-def _declare_prefix_of(curie, context):
-    """Declare the namespace for `curie`'s prefix, when we know it."""
+def _declare_prefix_of(curie, context, known=_NAMESPACE_FOR_PREFIX):
+    """Declare the namespace for `curie`'s prefix, when `known` has it."""
     if not isinstance(curie, str) or ":" not in curie:
         return
     if curie.startswith(("http://", "https://", "urn:", "_:", "@")):
         return
     prefix = curie.split(":", 1)[0]
     if prefix and prefix not in context:
-        ns = _NAMESPACE_FOR_PREFIX.get(prefix)
+        ns = known.get(prefix)
         if ns:
             context[prefix] = ns
 
 
-def _declare_used_prefixes(node, context, depth=0):
+def _source_prefixes(context):
+    """{prefix: namespace} from a source document's @context."""
+    out = {}
+    for c in _as_list(context):
+        if isinstance(c, dict):
+            for k, v in c.items():
+                if isinstance(v, str) and not k.startswith("@"):
+                    out.setdefault(k, v)
+    return out
+
+
+def _declare_used_prefixes(node, context, depth=0, known=_NAMESPACE_FOR_PREFIX):
     """Declare the namespace of every CURIE prefix used as a property key, or as
     an @type / @id value, anywhere in the built record.
 
@@ -195,15 +206,15 @@ def _declare_used_prefixes(node, context, depth=0):
             if k == "@context":
                 continue
             if not k.startswith("@"):
-                _declare_prefix_of(k, context)
+                _declare_prefix_of(k, context, known)
             if k in ("@type", "@id"):
                 for val in (v if isinstance(v, list) else [v]):
-                    _declare_prefix_of(val, context)
+                    _declare_prefix_of(val, context, known)
             else:
-                _declare_used_prefixes(v, context, depth + 1)
+                _declare_used_prefixes(v, context, depth + 1, known)
     elif isinstance(node, list):
         for x in node:
-            _declare_used_prefixes(x, context, depth + 1)
+            _declare_used_prefixes(x, context, depth + 1, known)
 
 
 def _prefix_keys(key, value, context, depth=0):
@@ -1905,7 +1916,7 @@ def convert_temporal(temporal):
 # ---------------------------------------------------------------------------
 
 def convert_dcat_to_cdif(ds, catalog_name="", catalog_url="", profile="core",
-                         detect=True, graph=None):
+                         detect=True, graph=None, context=None):
     """Convert a dcat:Dataset to CDIF schema.org JSON-LD.
 
     Args:
@@ -1913,6 +1924,10 @@ def convert_dcat_to_cdif(ds, catalog_name="", catalog_url="", profile="core",
         catalog_name: Name of the source catalog (for subjectOf).
         catalog_url: URL of the source catalog.
         profile: 'core' or 'discovery'.
+        graph: {@id: node} of the source document, to follow references.
+        context: The source document's @context. `ds` is written in its
+            prefixes, so the ones a passed-through property uses are declared
+            from it.
 
     Returns:
         Converted dict.
@@ -1993,9 +2008,21 @@ def convert_dcat_to_cdif(ds, catalog_name="", catalog_url="", profile="core",
                        "(no date in source)")
 
     # --- Preserve unmapped DCAT properties (open world) ---
+    # A blank-node label means nothing outside the source document, so a
+    # reference to one is followed: left as a reference it keeps the property
+    # and loses everything it said.
+    blank_nodes = {i: n for i, n in (graph or {}).items() if i.startswith("_:")}
     for k, v in ds.items():
         if k in ("@context", "@type", "@id") or k in consumed or k in doc:
             continue
+        if k == "dcat:accessService" and graph:
+            # A service given on the dataset rather than on a distribution has
+            # no mapping row. Its description is what says where the data is
+            # reached (dcat:endpointURL), so it is kept even when the service is
+            # named by IRI and described elsewhere in the catalogue.
+            v = [graph.get(x["@id"], x) if isinstance(x, dict) and len(x) == 1
+                 and isinstance(x.get("@id"), str) else x for x in _as_list(v)]
+        v = _resolve(v, blank_nodes)
         # Rewrite absolute-IRI keys at EVERY depth, not just this one. The
         # passed-through value carries whole sub-objects (qualifiedRelation,
         # provenance, sample), and their nested keys break framing just as
@@ -2074,8 +2101,11 @@ def convert_dcat_to_cdif(ds, catalog_name="", catalog_url="", profile="core",
 
     # Every CURIE prefix the record now uses -- including ones a shaper placed in
     # nested content (e.g. a distribution's spdx:checksum) -- must be in
-    # @context, or the record will not frame.
-    _declare_used_prefixes(doc, doc["@context"])
+    # @context, or the record will not frame. A passed-through property keeps
+    # the prefix the source wrote it in, so the source's own @context is where
+    # most of those namespaces are.
+    _declare_used_prefixes(doc, doc["@context"], known={
+        **_source_prefixes(context), **_NAMESPACE_FOR_PREFIX})
 
     # Derive dcterms:conformsTo from the record's actual content (overrides the
     # built-in default), preserving any non-cdif domain claims.
@@ -2202,6 +2232,7 @@ def main():
             profile=args.profile,
             detect=not args.static_conformance,
             graph=graph,
+            context=data.get("@context") if isinstance(data, dict) else None,
         )
 
         # Derive filename

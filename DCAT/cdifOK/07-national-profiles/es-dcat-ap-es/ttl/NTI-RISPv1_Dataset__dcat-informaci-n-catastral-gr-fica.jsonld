@@ -3,7 +3,9 @@
     "schema": "http://schema.org/",
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
-    "prov": "http://www.w3.org/ns/prov#"
+    "prov": "http://www.w3.org/ns/prov#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
   },
   "@id": "http://datos.gob.es/catalogo/2332",
   "@type": [
@@ -76,7 +78,13 @@
     }
   ],
   "dcterms:accrualPeriodicity": {
-    "@id": "_:na6ceacbe69c64f7d930ef50898ee6fe7b1"
+    "@id": "_:nb4cfd2f074804ff1aab29e93f49f73b0b1",
+    "@type": "dcterms:Frequency",
+    "rdf:value": {
+      "@type": "http://www.w3.org/2001/XMLSchema#timePeriod",
+      "@value": "P0Y3M0DT0H0M0S"
+    },
+    "rdfs:label": "Cada trimestre"
   },
   "dcterms:spatial": {
     "@id": "http://datos.gob.es/recurso/sector-publico/territorio/Pais/España"
