@@ -53,6 +53,7 @@ CONTEXT = {
     "gsp": "http://www.opengis.net/ont/geosparql#",
     "spdx": "http://spdx.org/rdf/terms#",
     "schema": "http://schema.org/",
+    "time": "http://www.w3.org/2006/time#",
 }
 # Keys that are never copied as open-world leftovers.
 STRUCTURAL = {"@context", "@id", "@type"}
@@ -451,6 +452,14 @@ def tf_place(c, v, rule, src):
     return out
 
 
+def instant(i):
+    """A time:Instant with its reference system as an IRI, as OWL-Time has it."""
+    position = i.get("time:inTimePosition")
+    if isinstance(position, dict) and is_iri(position.get("time:hasTRS")):
+        i = {**i, "time:inTimePosition": {**position, "time:hasTRS": {"@id": position["time:hasTRS"]}}}
+    return i
+
+
 def tf_period(c, v, rule, src):
     out = []
     for t in as_list(v):
@@ -465,6 +474,13 @@ def tf_period(c, v, rule, src):
             node["dcat:startDate"] = date_literal(start)
         if end and end != "..":
             node["dcat:endDate"] = date_literal(end)
+        if isinstance(t, dict):
+            # A bound that is not a calendar date -- a numeric position in some
+            # temporal reference system -- has no dcat:startDate form. DCAT lets
+            # a period give its bounds in OWL-Time, which is what CDIF wrote.
+            for bound, dated in (("time:hasBeginning", "dcat:startDate"), ("time:hasEnd", "dcat:endDate")):
+                if dated not in node and isinstance(t.get(bound), dict):
+                    node[bound] = instant(t[bound])
         if len(node) == 1:
             node["rdfs:label"] = t if isinstance(t, str) else json.dumps(t)
         if isinstance(t, dict) and t.get("schema:description"):
