@@ -481,6 +481,12 @@ def tf_period(c, v, rule, src):
             for bound, dated in (("time:hasBeginning", "dcat:startDate"), ("time:hasEnd", "dcat:endDate")):
                 if dated not in node and isinstance(t.get(bound), dict):
                     node[bound] = instant(t[bound])
+            # A bound that is a named era (a geologic age, say) is an IRI, and
+            # stays the OWL-Time relation CDIF gave it.
+            for era in ("time:intervalStartedBy", "time:intervalFinishedBy"):
+                iri = t[era].get("@id") if isinstance(t.get(era), dict) else t.get(era)
+                if is_iri(iri):
+                    node[era] = {"@id": iri}
         if len(node) == 1:
             node["rdfs:label"] = t if isinstance(t, str) else json.dumps(t)
         if isinstance(t, dict) and t.get("schema:description"):
