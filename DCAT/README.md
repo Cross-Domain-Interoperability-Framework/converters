@@ -364,7 +364,8 @@ The reverse converter writes a CDIF record as W3C DCAT 3 JSON-LD: one `@graph` w
   dataset's `schema:includedInDataCatalog`), with `dcat:dataset`.
 
 Distributions (`dcat:Distribution`; a `schema:WebAPI` becomes one whose
-`dcat:accessService` is a `dcat:DataService`), agents (`foaf:Person` /
+`dcat:accessService` is a `dcat:DataService`, with `dcat:endpointURL` from
+`schema:url` or else from the first action target), agents (`foaf:Person` /
 `foaf:Organization`; a `schema:Role` a `prov:qualifiedAttribution`), contacts
 (`vcard:Kind`), places (`dcterms:Location` with `dcat:bbox` / `dcat:centroid` as WKT),
 periods (`dcterms:PeriodOfTime`), licences (`dcterms:LicenseDocument`), access rights
