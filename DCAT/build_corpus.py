@@ -378,7 +378,8 @@ def build(source_root, out_root, limit=None, verify=True, write=True):
                     PUBLIC_BASE, (rel_dir / stem).as_posix(), n)
             try:
                 record = C.convert_dcat_to_cdif(
-                    json.loads(json.dumps(dataset)), graph=node_index)
+                    json.loads(json.dumps(dataset)), graph=node_index,
+                    context=context)
             except Exception as exc:
                 parse_failures.append((directory / stem,
                                        "convert: %s: %s" % (type(exc).__name__, exc)))
