@@ -32,6 +32,7 @@ import argparse
 import datetime
 import json
 import pathlib
+import re
 import sys
 from urllib.parse import parse_qs, urlsplit
 
@@ -87,6 +88,15 @@ def prefix_type(value):
     return out
 
 
+def property_id(value):
+    """A URI or CURIE propertyID is an IRI reference; a label stays a string."""
+    if isinstance(value, list):
+        return [property_id(v) for v in value]
+    if isinstance(value, str) and re.match(r'^[A-Za-z][A-Za-z0-9+.\-]*:[^\s"]+$', value):
+        return {"@id": value}
+    return convert(value)
+
+
 def convert(node):
     """Recursively convert a source node: prefix bare schema.org keys/types."""
     if isinstance(node, list):
@@ -100,6 +110,8 @@ def convert(node):
             out["@type"] = prefix_type(val)
         elif key in KEYWORDS:
             out[key] = val
+        elif key in ("propertyID", "schema:propertyID"):
+            out["schema:propertyID"] = property_id(val)
         elif ":" in key or key.startswith("@"):
             # Already-prefixed (e.g. qudt:dataType) or keyword-ish: keep as-is.
             out[key] = convert(val)
