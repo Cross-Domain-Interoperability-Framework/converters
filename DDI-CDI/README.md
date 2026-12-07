@@ -40,15 +40,15 @@ python ddicdi_jsonld_to_cdif.py Examples/107910_DVN_CWOZTP.jsonLD -o Examples/cd
 | header `schema:contentSize` / `schema:checksum` | distribution `schema:contentSize` / `spdx:checksum` |
 | `InstanceVariable` name, `definition` (when it is not just the name) | `schema:variableMeasured` `schema:name` / `schema:description` |
 | `SubstantiveValueDomain/recommendedDataType` | variable `cdif:physicalDataType` (the `xsd:` IRI) |
-| `ValueAndConceptDescription/classificationLevel` | `cdi:classificationLevel` |
+| `ValueAndConceptDescription/classificationLevel` | `cdif:classificationLevel` |
 | `MeasureComponent` etc. `isDefinedBy_RepresentedVariable` | `cdif:role` |
 | `TabularTextDataSet` `isDelimited` / `delimiter` / `hasHeader` / `headerRowCount` / `recordCount` | distribution `cdi:TabularTextDataSet` properties; `countRows` / `countColumns` |
 | `TextMapping` + `PhysicalMappingPosition` | `cdif:hasPhysicalMapping` (`cdif:TextMapping`: index, format, `physicalDataType`, `maximumLength`) |
-| `WideDataStructure` + components + `ComponentPosition` | `cdi:isStructuredBy` |
+| `WideDataStructure` + components + `ComponentPosition` | `cdif:isStructuredBy` |
 
 Not carried over: the data sample (`DataPoint` / `InstanceValue`); the
 `nullSequence` list, which the export writes identically on every column and
-CDIF's `cdi:nullSequence` holds only one string; the character encoding. The
+CDIF's `cdif:nullSequence` holds only one string; the character encoding. The
 source has no date, so `schema:dateModified` is the `1900-01-01` placeholder.
 
 ### RepresentedVariables for the CODATA variableindex
@@ -67,15 +67,15 @@ python extract_represented_variables.py Examples/107910_DVN_CWOZTP.jsonLD page.j
 | DDI-CDI JSON-LD | `cdi:RepresentedVariable` |
 |---|---|
 | `InstanceVariable` name / displayLabel / definition | `cdif:name` / `cdif:displayLabel` / `cdif:definition` |
-| `SubstantiveValueDomain/recommendedDataType` | `cdi:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` `cdif:recommendedDataType` (`xsd:*`) |
-| `ValueAndConceptDescription/classificationLevel` | … `cdi:isDescribedBy` → `cdi:classificationLevel` |
+| `SubstantiveValueDomain/recommendedDataType` | `cdif:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` `cdif:recommendedDataType` (`xsd:*`) |
+| `ValueAndConceptDescription/classificationLevel` | … `cdif:isDescribedBy` → `cdif:classificationLevel` |
 
 `Examples/representedVariables/` holds the 100 the index's first page lists, all
 from `V-Dem-CY-Full+Others-v13.csv`. Each `@id` is
 `<export URL>#representedVariable-<name>`, following the export's
 `#instanceVariable-<name>` pattern; the export does not contain these nodes, so
 the `@id` does not yet dereference to them. The export gives no concept links,
-so none carries the `cdif:uses_Concept` the building block's SHACL recommends.
+so none carries the `cdif:usesConcept` the building block's SHACL recommends.
 
 Profile scope is decided **per content** via
 [`detect_conformance`](../validation/detect_conformance.py).
@@ -110,7 +110,7 @@ encoded in the sibling **`ucmism2m`** project
 | `InstanceVariable` | `schema:variableMeasured` / `cdi:InstanceVariable` |
 | `…/name/name` | `schema:name` |
 | `…/displayLabel/…/content` | `schema:description` |
-| `…/hasIntendedDataType/name` (SPSS/Stata format) | `cdi:hasIntendedDataType` (`xsd:*`) |
+| `…/hasIntendedDataType/name` (SPSS/Stata format) | `cdif:hasIntendedDataType` (`xsd:*`) |
 | `Measure`/`Identifier`/`Dimension`/`AttributeComponent` `_isDefinedBy_` the variable | `cdif:role` |
 | `PhysicalDataSet` (no download URL) | `schema:distribution` (`DataDownload`, `nil:missing`) |
 
@@ -118,10 +118,10 @@ encoded in the sibling **`ucmism2m`** project
 
 | DDI-CDI | CDIF |
 |---------|------|
-| `WideDataStructure` / `LongDataStructure` / `DimensionalDataStructure` | `cdi:isStructuredBy` → `cdi:<X>DataStructure` on the distribution (no extra `@type`: `cdi:StructuredDataSet` marks a hierarchical XML/JSON file in CDIF) |
-| `DataStructure_has_DataStructureComponent` → `Identifier`/`Measure`/`Dimension`/`AttributeComponent` | `cdi:has_DataStructureComponent` → `cdi:<Component>` |
-| `DataStructureComponent_isDefinedBy_RepresentedVariable` | `cdif:isDefinedBy_Variable` → `{@id}` of the variable |
-| `DataStructure_has_PrimaryKey` → `PrimaryKeyComponent` → component → variable | `cdif:has_PrimaryKey` → inline `cdif:PrimaryKey` (`cdif:isComposedOf` → `cdi:ComponentPosition` with `cdi:indexes` the variable, `cdi:value` its 1-based position) |
+| `WideDataStructure` / `LongDataStructure` / `DimensionalDataStructure` | `cdif:isStructuredBy` → `cdi:<X>DataStructure` on the distribution (no extra `@type`: `cdi:StructuredDataSet` marks a hierarchical XML/JSON file in CDIF) |
+| `DataStructure_has_DataStructureComponent` → `Identifier`/`Measure`/`Dimension`/`AttributeComponent` | `cdif:hasDataStructureComponent` → `cdi:<Component>` |
+| `DataStructureComponent_isDefinedBy_RepresentedVariable` | `cdif:isDefinedByRepresentedVariable` → `{@id}` of the variable |
+| `DataStructure_has_PrimaryKey` → `PrimaryKeyComponent` → component → variable | `cdif:hasPrimaryKey` → inline `cdif:PrimaryKey` (`cdif:isComposedOf` → `cdi:ComponentPosition` with `cdif:indexes` the variable, `cdif:value` its 1-based position) |
 
 `detect_conformance` now adds **`data_structure/2.0`** to the declared profiles.
 
@@ -129,13 +129,13 @@ encoded in the sibling **`ucmism2m`** project
 
 | DDI-CDI | CDIF |
 |---------|------|
-| `InstanceVariable` -takesSubstantiveValuesFrom-> `SubstantiveValueDomain` | `cdi:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` (on the variable) |
+| `InstanceVariable` -takesSubstantiveValuesFrom-> `SubstantiveValueDomain` | `cdif:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` (on the variable) |
 | `SubstantiveValueDomain` -takesValuesFrom-> `EnumerationDomain`/`CodeList` | `cdif:takesValuesFrom` → `cdif:EnumerationDomain` → `cdif:references` → `skos:ConceptScheme` |
 | `CodeList_has_Code` → `Code` -denotes-> `Category`, -uses-> `Notation` | `skos:hasTopConcept` → `skos:Concept` (`skos:notation` = notation, `skos:prefLabel` = category label) |
 | `CodeList` identifier triple / `name` | `schema:identifier` (DDI URN `urn:ddi:<agency>:<id>:<version>`) / `skos:prefLabel` (the name, leading `#` dropped) |
 | _(no date or licence in DDI-CDI)_ | `schema:dateModified` `1900-01-01` and `schema:license` OGC `nil/missing`, the dataset's unknown values — CDIF requires both on a code list |
-| `CodeList` with no codes | not emitted (a CDIF code list needs at least one concept); the variable keeps its `cdi:classificationLevel` |
-| `ValueAndConceptDescription/classificationLevel` (Nominal/Continuous/…) | `cdi:classificationLevel` |
+| `CodeList` with no codes | not emitted (a CDIF code list needs at least one concept); the variable keeps its `cdif:classificationLevel` |
+| `ValueAndConceptDescription/classificationLevel` (Nominal/Continuous/…) | `cdif:classificationLevel` |
 
 Coded (Nominal) variables get their full concept list (e.g. `maritalb`:
 `1.0`→"Legally married", …); Continuous/identifier variables carry the
@@ -161,8 +161,8 @@ Lights up `Process_Example_CDI.xml` (58 steps, 13 inputs, agent, environment) �
 
 | DDI-CDI | CDIF |
 |---------|------|
-| `PhysicalSegmentLayout` `isDelimited` / `isFixedWidth` | `cdi:isDelimited` / `cdi:isFixedWidth` on the distribution |
-| `InstanceVariable_has_ValueMapping` → `ValueMapping`, positioned by `ValueMappingPosition/value` | `cdif:hasPhysicalMapping` entry: `cdif:index` (column), `schema:name`, `cdif:physicalDataType`, `cdif:formats_InstanceVariable` → the variable |
+| `PhysicalSegmentLayout` `isDelimited` / `isFixedWidth` | `cdif:isDelimited` / `cdif:isFixedWidth` on the distribution |
+| `InstanceVariable_has_ValueMapping` → `ValueMapping`, positioned by `ValueMappingPosition/value` | `cdif:hasPhysicalMapping` entry: `cdif:index` (column), `schema:name`, `cdif:physicalDataType`, `cdif:formatsInstanceVariable` → the variable |
 
 **Phase 6 (done — discovery enrichment + sentinel value domains):**
 
@@ -171,10 +171,10 @@ Lights up `Process_Example_CDI.xml` (58 steps, 13 inputs, agent, environment) �
 | `catalogDetails/title` (dataset-level, when present) | `schema:name` (else the DDI-CDI name / activity name / file stem) |
 | `PhysicalDataSet/physicalFileName` | `schema:name` of the distribution |
 | `DataStore/recordCount` | `schema:additionalProperty` ("record count") on the distribution |
-| `InstanceVariable` -takesSentinelValuesFrom-> `SentinelValueDomain` → CodeList | `cdi:takesSentinelValuesFrom` → `cdif:SentinelValueDomain` → `cdif:takesValuesFrom` → `cdif:EnumerationDomain` |
+| `InstanceVariable` -takesSentinelValuesFrom-> `SentinelValueDomain` → CodeList | `cdif:takesSentinelValuesFrom` → `cdif:SentinelValueDomain` → `cdif:takesValuesFrom` → `cdif:EnumerationDomain` |
 
 The two domains hang off different properties —
-`cdi:takesSubstantiveValuesFrom` and `cdi:takesSentinelValuesFrom` — so each
+`cdif:takesSubstantiveValuesFrom` and `cdif:takesSentinelValuesFrom` — so each
 variable can list *both*, and which is which is in the property name — e.g.
 Continuous `nwspol` has no substantive code list (DDI-CDI gives it an empty one,
 which is not carried over) but a 3-code sentinel list

@@ -11,13 +11,12 @@ Mapping summary (current CDIF DataDescription / DataStructure schema, cdif: name
                                      component with containedIn
   CDIF schema:variableMeasured     → cr:RecordSet + cr:Field (when physicalMapping present)
   CDIF cdif:hasPhysicalMapping     → cr:Field.source.extract.column (via cdif:index +
-                                     cdif:formats_InstanceVariable)
+                                     cdif:formatsInstanceVariable)
   CDIF cdif:physicalDataType /     → cr:Field.dataType
-       cdi:hasIntendedDataType
+       cdif:hasIntendedDataType
   CDIF schema:propertyID /        → cr:Field.equivalentProperty
-       cdif:uses_Concept (cdif:uses)
-  CDIF cdif:has_PrimaryKey /       → cr:RecordSet.key
-       cdif:hasPrimaryKey
+       cdif:usesConcept (cdif:uses)
+  CDIF cdif:hasPrimaryKey         → cr:RecordSet.key
   CDIF cdif:qualifies              → not mapped (metadata about another variable,
                                      not a foreign key; see _convert_record_sets)
 
@@ -489,7 +488,7 @@ def _build_variable_index(cdif):
 
 
 def _extract_equivalent_property(var_obj):
-    """Pull an equivalentProperty URL from schema:propertyID or cdif:uses_Concept."""
+    """Pull an equivalentProperty URL from schema:propertyID or cdif:usesConcept."""
     # schema:propertyID
     for pid in _as_list(_get(var_obj, "schema:propertyID", default=[])):
         if isinstance(pid, dict):
@@ -499,12 +498,12 @@ def _extract_equivalent_property(var_obj):
         elif isinstance(pid, str) and pid != "missing" and pid.startswith("http"):
             return pid
 
-    # cdif:uses_Concept (concept reference) -- may be a URI string, a {@id}
+    # cdif:usesConcept (concept reference) -- may be a URI string, a {@id}
     # object, or a DefinedTerm; take the first resolvable IRI. CDIF 2.0 renamed
-    # the InstanceVariable's cdif:uses to cdif:uses_Concept (mBB review F4,
+    # the InstanceVariable's cdif:uses to cdif:usesConcept (mBB review F4,
     # 2026-12-01); CDIF 1.1 records, including cdifnexmetadata output, still
     # carry cdif:uses, so both are read.
-    for use in _as_list(_get(var_obj, "cdif:uses_Concept", "cdif:uses", default=[])):
+    for use in _as_list(_get(var_obj, "cdif:usesConcept", "cdif:uses", default=[])):
         if isinstance(use, dict):
             uid = _get(use, "@id", "schema:identifier")
             if uid and isinstance(uid, str) and uid.startswith("http"):
@@ -515,7 +514,7 @@ def _extract_equivalent_property(var_obj):
 
 
 def _datatype_token(val):
-    """Normalize a cdif:physicalDataType / cdi:hasIntendedDataType value (string,
+    """Normalize a cdif:physicalDataType / cdif:hasIntendedDataType value (string,
     {@id} reference, or DefinedTerm) to a token for DATATYPE_MAP lookup."""
     ref = None
     if isinstance(val, str):
@@ -568,10 +567,10 @@ def _key_variable_ids(key, index):
     key = index.get(key.get("@id"), key)
     positions = sorted(
         _as_list(_get(key, "cdif:isComposedOf", default=[])),
-        key=lambda c: c.get("cdi:value", 0) if isinstance(c, dict) else 0)
+        key=lambda c: c.get("cdif:value", 0) if isinstance(c, dict) else 0)
     ids = []
     for position in positions:
-        ref = (position.get("cdi:indexes", position)
+        ref = (position.get("cdif:indexes", position)
                if isinstance(position, dict) else position)
         var_id = ref.get("@id") if isinstance(ref, dict) else ref
         if var_id:
@@ -581,34 +580,33 @@ def _key_variable_ids(key, index):
 
 def _structure_keys(part_obj, index):
     """The primary key of each data structure attached to this file."""
-    for structure in _as_list(_get(part_obj, "cdi:isStructuredBy", default=[])):
+    for structure in _as_list(_get(part_obj, "cdif:isStructuredBy", default=[])):
         if isinstance(structure, dict):
             structure = index.get(structure.get("@id"), structure)
-            yield _key_variable_ids(structure.get("cdif:has_PrimaryKey"), index)
+            yield _key_variable_ids(structure.get("cdif:hasPrimaryKey"), index)
 
 
 def _convert_record_sets(tabular_files, var_index, cdif, verbose=False):
     """Build Croissant RecordSets from tabular files + physical mappings.
 
     Reads the current CDIF DataDescription shape:
-      cdif:hasPhysicalMapping[] with cdif:index, cdif:formats_InstanceVariable,
-      cdif:physicalDataType; InstanceVariable carries cdi:hasIntendedDataType.
+      cdif:hasPhysicalMapping[] with cdif:index, cdif:formatsInstanceVariable,
+      cdif:physicalDataType; InstanceVariable carries cdif:hasIntendedDataType.
     Emits cr:RecordSet.key from the primary key on the file's data structure
-    (cdif:has_PrimaryKey), else from the dataset-level cdif:has_PrimaryKey
-    (or its pre-2026-12-01 spelling cdif:hasPrimaryKey, still read).
+    (cdif:hasPrimaryKey), else from the dataset-level cdif:hasPrimaryKey.
 
     Does NOT emit cr:Field.references. It once claimed to, from a variable's
-    cdif:qualifies (then cdi:qualifies), and that was wrong twice over: it says a
+    cdif:qualifies, and that was wrong twice over: it says a
     variable is metadata ABOUT another, not that its values reference them,
     and mapping it crashed mlcroissant. The real foreign key is
-    cdif:has_ForeignKey on the data structure, which this converter does not
-    read -- see the cdif:has_ForeignKey row in cdif-to-croissant.sssom.tsv.
+    cdif:hasForeignKey on the data structure, which this converter does not
+    read -- see the cdif:hasForeignKey row in cdif-to-croissant.sssom.tsv.
     """
     record_sets = []
 
     index = _node_index(cdif)
     pk_var_ids = _key_variable_ids(
-        _get(cdif, "cdif:has_PrimaryKey", "cdif:hasPrimaryKey"), index)
+        _get(cdif, "cdif:hasPrimaryKey"), index)
 
     for file_id, part_obj in tabular_files:
         mappings = _as_list(_get(part_obj, "cdif:hasPhysicalMapping", default=[]))
@@ -634,7 +632,7 @@ def _convert_record_sets(tabular_files, var_index, cdif, verbose=False):
                 continue
 
             # Resolve the linked InstanceVariable
-            var_ref = _get(mapping, "cdif:formats_InstanceVariable")
+            var_ref = _get(mapping, "cdif:formatsInstanceVariable")
             var_id = var_ref.get("@id") if isinstance(var_ref, dict) else var_ref
             var_obj = var_index.get(var_id, {}) if var_id else {}
 
@@ -650,7 +648,7 @@ def _convert_record_sets(tabular_files, var_index, cdif, verbose=False):
             # own cdif:physicalDataType) over the mapping's physical storage
             # token. All are single-valued in the current schema.
             intended = _datatype_token(
-                _get(var_obj, "cdi:hasIntendedDataType", "cdi:intendedDataType"))
+                _get(var_obj, "cdif:hasIntendedDataType"))
             var_phys = _datatype_token(_get(var_obj, "cdif:physicalDataType"))
             map_phys = _datatype_token(_get(mapping, "cdif:physicalDataType"))
             cr_dtype = _map_datatype(intended or var_phys or map_phys)
@@ -1094,7 +1092,7 @@ def convert_cdif_to_croissant(cdif, verbose=False):
         "schema:keywords", "schema:inLanguage", "schema:sameAs",
         "schema:publisher", "schema:funding", "schema:distribution",
         "schema:variableMeasured", "schema:additionalType",
-        "cdif:has_PrimaryKey", "cdif:hasPrimaryKey",
+        "cdif:hasPrimaryKey",
     }
     _HANDLED_PREFIXES.update(_PASSTHROUGH_PROPS)
     _HANDLED_PREFIXES.update({"@schema", "@context", "@id", "@type"})

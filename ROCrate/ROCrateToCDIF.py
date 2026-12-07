@@ -84,7 +84,7 @@ ARRAY_PROPERTIES = {
     "prov:used",
     "dqv:hasQualityMeasurement",
     "dcterms:conformsTo",
-    "cdi:hasPhysicalMapping",
+    "cdif:hasPhysicalMapping",
     "cdi:uses",
 }
 

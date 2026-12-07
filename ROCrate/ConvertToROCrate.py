@@ -39,6 +39,7 @@ ROCRATE_CONTEXT = [
         "geosparql": "http://www.opengis.net/ont/geosparql#",
         "spdx": "http://spdx.org/rdf/terms#",
         "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+        "cdif": "https://w3id.org/cdif/",
         "csvw": "http://www.w3.org/ns/csvw#",
         "time": "http://www.w3.org/2006/time#",
         "nxs": "https://manual.nexusformat.org/classes/",
@@ -83,44 +84,44 @@ ROCRATE_CONTEXT = [
         "InstanceVariable": "cdi:InstanceVariable",
         "StructuredDataSet": "cdi:StructuredDataSet",
         "TabularTextDataSet": "cdi:TabularTextDataSet",
-        "intendedDataType": "cdi:intendedDataType",
+        "intendedDataType": "cdif:hasIntendedDataType",
         "role": "cdi:role",
-        "describedUnitOfMeasure": "cdi:describedUnitOfMeasure",
-        "simpleUnitOfMeasure": "cdi:simpleUnitOfMeasure",
-        "unitOfMeasureKind": "cdi:unitOfMeasureKind",
+        "describedUnitOfMeasure": "cdif:describedUnitOfMeasure",
+        "simpleUnitOfMeasure": "cdif:simpleUnitOfMeasure",
+        "unitOfMeasureKind": "cdif:unitOfMeasureKind",
         "uses": {"@id": "cdi:uses", "@container": "@set"},
-        "characterSet": "cdi:characterSet",
+        "characterSet": "cdif:characterSet",
         "fileSize": "cdi:fileSize",
         "fileSizeUofM": "cdi:fileSizeUofM",
-        "hasPhysicalMapping": {"@id": "cdi:hasPhysicalMapping",
+        "hasPhysicalMapping": {"@id": "cdif:hasPhysicalMapping",
                                "@container": "@set"},
-        "decimalPositions": "cdi:decimalPositions",
-        "defaultValue": "cdi:defaultValue",
+        "decimalPositions": "cdif:decimalPositions",
+        "defaultValue": "cdif:defaultValue",
         "format": "cdi:format",
-        "isRequired": "cdi:isRequired",
-        "maximumLength": "cdi:maximumLength",
-        "minimumLength": "cdi:minimumLength",
-        "nullSequence": "cdi:nullSequence",
-        "physicalDataType": "cdi:physicalDataType",
-        "scale": "cdi:scale",
+        "isRequired": "cdif:isRequired",
+        "maximumLength": "cdif:maximumLength",
+        "minimumLength": "cdif:minimumLength",
+        "nullSequence": "cdif:nullSequence",
+        "physicalDataType": "cdif:physicalDataType",
+        "scale": "cdif:scale",
         "index": "cdi:index",
-        "locator": "cdi:locator",
-        "formats_InstanceVariable": {"@id": "cdi:formats_InstanceVariable",
+        "locator": "cdif:locator",
+        "formatsInstanceVariable": {"@id": "cdif:formatsInstanceVariable",
                                      "@type": "@id"},
-        "arrayBase": "cdi:arrayBase",
-        "escapeCharacter": "cdi:escapeCharacter",
-        "headerIsCaseSensitive": "cdi:headerIsCaseSensitive",
-        "isDelimited": "cdi:isDelimited",
-        "isFixedWidth": "cdi:isFixedWidth",
+        "arrayBase": "cdif:arrayBase",
+        "escapeCharacter": "cdif:escapeCharacter",
+        "headerIsCaseSensitive": "cdif:headerIsCaseSensitive",
+        "isDelimited": "cdif:isDelimited",
+        "isFixedWidth": "cdif:isFixedWidth",
         "treatConsecutiveDelimitersAsOne":
-            "cdi:treatConsecutiveDelimitersAsOne",
-        "defaultDecimalSeparator": "cdi:defaultDecimalSeparator",
+            "cdif:treatConsecutiveDelimitersAsOne",
+        "defaultDecimalSeparator": "cdif:defaultDecimalSeparator",
         "defaultDigitalGroupSeparator": "cdi:defaultDigitalGroupSeparator",
         "displayLabel": "cdi:displayLabel",
-        "length": "cdi:length",
+        "length": "cdif:length",
         "allowsDuplicates": "cdi:allowsDuplicates",
-        "isStructuredBy": {"@id": "cdi:isStructuredBy", "@type": "@id"},
-        "has_DataStructureComponent": {"@id": "cdi:has_DataStructureComponent",
+        "isStructuredBy": {"@id": "cdif:isStructuredBy", "@type": "@id"},
+        "hasDataStructureComponent": {"@id": "cdif:hasDataStructureComponent",
                                        "@container": "@set"},
         "isDefinedBy_InstanceVariable": {"@id": "cdi:isDefinedBy_InstanceVariable",
                                          "@type": "@id"},
@@ -131,7 +132,7 @@ ROCRATE_CONTEXT = [
         "IdentifierComponent": "cdi:IdentifierComponent",
         "MeasureComponent": "cdi:MeasureComponent",
         "ValueMapping": "cdi:ValueMapping",
-        "cdiIdentifier": "cdi:identifier",
+        "cdiIdentifier": "cdif:identifier",
         "cdiName": "cdi:name",
 
         # --- CSVW term mappings ---
@@ -176,10 +177,23 @@ CDIF_NAMESPACES = {
     "geosparql": "http://www.opengis.net/ont/geosparql#",
     "spdx": "http://spdx.org/rdf/terms#",
     "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
     "time": "http://www.w3.org/2006/time#",
     "nxs": "https://manual.nexusformat.org/classes/",
 }
+
+
+def _full_cdif_ids(node):
+    """The cdif prefix is declared for property names. Profile and concept URIs
+    in the same namespace stay whole (a property name has no slash)."""
+    if isinstance(node, dict):
+        return {k: _full_cdif_ids(v) for k, v in node.items()}
+    if isinstance(node, list):
+        return [_full_cdif_ids(v) for v in node]
+    if isinstance(node, str) and node.startswith("cdif:") and "/" in node:
+        return "https://w3id.org/cdif/" + node[len("cdif:"):]
+    return node
 
 
 def _enrich_context(doc):
@@ -236,7 +250,7 @@ def convert_to_rocrate(doc):
     compacted = jsonld.compact(flattened, ROCRATE_CONTEXT)
 
     # Ensure @graph is a list
-    graph = compacted.get("@graph", [])
+    graph = _full_cdif_ids(compacted.get("@graph", []))
     if isinstance(graph, dict):
         graph = [graph]
 

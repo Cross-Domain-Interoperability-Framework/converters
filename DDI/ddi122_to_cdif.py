@@ -39,11 +39,11 @@ Mapping highlights (all element text is whitespace-trimmed):
 Coded variables (<var><catgry>) are emitted as CDIF enumerated value domains:
 the valid categories become a shared skos:ConceptScheme code list referenced
 (cdif:references, by @id) from a cdif:EnumerationDomain under
-cdi:takesSubstantiveValuesFrom, missing categories (missing="Y") become a
-SentinelValueDomain under cdi:takesSentinelValuesFrom, and the
-<sumStat>/<catStat> counts become a cdif:isDescribedBy_StatisticsCollection
-(cdi:Statistics split by cdi:computationBase, plus per-category
-cdi:CategoryStatistics whose cdi:for points at the shared code-list concept).
+cdif:takesSubstantiveValuesFrom, missing categories (missing="Y") become a
+SentinelValueDomain under cdif:takesSentinelValuesFrom, and the
+<sumStat>/<catStat> counts become a cdif:isDescribedByStatisticsCollection
+(cdi:Statistics split by cdif:computationBase, plus per-category
+cdi:CategoryStatistics whose cdif:for points at the shared code-list concept).
 When any code list is emitted the document is a flattened @graph with the
 dataset first and each distinct (deduplicated) code list as a sibling node.
 
@@ -464,7 +464,7 @@ def _value_domains(base, cats, registry):
     missing = [c for c in cats if c["missing"]]
     clid, m = registry.get(valid, "subst")
     if clid:
-        props["cdi:takesSubstantiveValuesFrom"] = {
+        props["cdif:takesSubstantiveValuesFrom"] = {
             "@id": f"#{base}/valueDomain/substantive",
             "@type": ["cdif:SubstantiveValueDomain"],
             "cdif:takesValuesFrom": {
@@ -474,7 +474,7 @@ def _value_domains(base, cats, registry):
         idmap.update(m)
     sclid, sm = registry.get(missing, "sent")
     if sclid:
-        props["cdi:takesSentinelValuesFrom"] = [{
+        props["cdif:takesSentinelValuesFrom"] = [{
             "@id": f"#{base}/valueDomain/sentinel",
             "@type": ["cdif:SentinelValueDomain"],
             "cdif:takesValuesFrom": {
@@ -486,30 +486,30 @@ def _value_domains(base, cats, registry):
 
 
 def _statistics_collection(base, var_id, stats, cats, idmap):
-    """cdif:isDescribedBy_StatisticsCollection from <sumStat> and <catStat>."""
+    """cdif:isDescribedByStatisticsCollection from <sumStat> and <catStat>."""
     has = []
     vald, invd = _num(stats.get("vald")), _num(stats.get("invd"))
     if vald is not None or invd is not None:
         entries = []
         if vald is not None:
-            entries.append({"cdi:computationBase": "ValidOnly", "cdi:content": vald,
-                            "cdi:typeOfNumericValue": "decimal"})
+            entries.append({"cdif:computationBase": "ValidOnly", "cdif:content": vald,
+                            "cdif:typeOfNumericValue": "decimal"})
         if invd is not None:
-            entries.append({"cdi:computationBase": "MissingOnly", "cdi:content": invd,
-                            "cdi:typeOfNumericValue": "decimal"})
+            entries.append({"cdif:computationBase": "MissingOnly", "cdif:content": invd,
+                            "cdif:typeOfNumericValue": "decimal"})
         if vald is not None and invd is not None:
-            entries.append({"cdi:computationBase": "Total", "cdi:content": vald + invd,
-                            "cdi:typeOfNumericValue": "decimal"})
+            entries.append({"cdif:computationBase": "Total", "cdif:content": vald + invd,
+                            "cdif:typeOfNumericValue": "decimal"})
         has.append({"@id": f"#{base}/stats/count", "@type": ["cdi:Statistics"],
-                    "cdi:typeOfStatistic": "count", "cdi:statistic": entries})
+                    "cdif:typeOfStatistic": "count", "cdif:statistic": entries})
     for sk, kind in _SUMSTAT_KIND.items():
         val = _num(stats.get(sk))
         if val is not None:
             has.append({"@id": f"#{base}/stats/{kind}", "@type": ["cdi:Statistics"],
-                        "cdi:typeOfStatistic": kind,
-                        "cdi:statistic": [{"cdi:computationBase": "ValidOnly",
-                                           "cdi:content": val,
-                                           "cdi:typeOfNumericValue": "decimal"}]})
+                        "cdif:typeOfStatistic": kind,
+                        "cdif:statistic": [{"cdif:computationBase": "ValidOnly",
+                                           "cdif:content": val,
+                                           "cdif:typeOfNumericValue": "decimal"}]})
     cat_entries = []
     for c in cats:
         f = _num(c["freq"])
@@ -518,24 +518,24 @@ def _statistics_collection(base, var_id, stats, cats, idmap):
         concept_id = idmap.get(c["value"], f"#{base}/code/{c['value']}")
         cat_entries.append({
             "@type": ["cdi:CategoryStatistics"],
-            "cdi:for": {"@id": concept_id},
-            "cdi:typeOfStatistic": "frequency",
-            "cdi:statistic": [{
-                "cdi:computationBase": "MissingOnly" if c["missing"] else "ValidOnly",
-                "cdi:content": f, "cdi:typeOfNumericValue": "decimal"}],
+            "cdif:for": {"@id": concept_id},
+            "cdif:typeOfStatistic": "frequency",
+            "cdif:statistic": [{
+                "cdif:computationBase": "MissingOnly" if c["missing"] else "ValidOnly",
+                "cdif:content": f, "cdif:typeOfNumericValue": "decimal"}],
         })
     if cat_entries:
-        total = sum(e["cdi:statistic"][0]["cdi:content"] for e in cat_entries)
+        total = sum(e["cdif:statistic"][0]["cdif:content"] for e in cat_entries)
         has.append({"@id": f"#{base}/stats/frequencies", "@type": ["cdi:Statistics"],
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [{"cdi:computationBase": "Total",
-                                       "cdi:content": total,
-                                       "cdi:typeOfNumericValue": "decimal"}],
-                    "cdif:has_CategoryStatistics": cat_entries})
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [{"cdif:computationBase": "Total",
+                                       "cdif:content": total,
+                                       "cdif:typeOfNumericValue": "decimal"}],
+                    "cdif:hasCategoryStatistics": cat_entries})
     if not has:
         return None
     return {"@id": f"#{base}/statistics", "@type": ["cdi:StatisticsCollection"],
-            "cdif:indexedBy": [{"@id": var_id}], "cdif:has_Statistics": has}
+            "cdif:indexedBy": [{"@id": var_id}], "cdif:hasStatistics": has}
 
 
 def build_variables(unique, registry):
@@ -551,7 +551,7 @@ def build_variables(unique, registry):
               "@id": var_id, "schema:name": v["name"]}
         if v["label"]:
             vm["schema:description"] = v["label"]
-        vm["cdi:hasIntendedDataType"] = XSD_TYPE_MAP.get(v["format"], "xsd:string")
+        vm["cdif:hasIntendedDataType"] = XSD_TYPE_MAP.get(v["format"], "xsd:string")
         if v["intrvl"] == "contin":
             vm["cdif:role"] = "Measure"
         elif v["intrvl"] == "discrete":
@@ -568,7 +568,7 @@ def build_variables(unique, registry):
         vm.update(vdoms)
         coll = _statistics_collection(base, var_id, v["stats"], v["cats"], idmap)
         if coll is not None:
-            vm["cdif:isDescribedBy_StatisticsCollection"] = coll
+            vm["cdif:isDescribedByStatisticsCollection"] = coll
         out.append(vm)
     return out
 
@@ -613,7 +613,7 @@ def build_distributions(files, variables, sig_to_id):
     appear in column order; <location> carries only a field width (no byte
     offsets), so the layout is treated as delimited rather than fixed-width.
     DDI states no explicit column->variable link, so each column's
-    cdif:formats_InstanceVariable is recovered from the var's identity: it
+    cdif:formatsInstanceVariable is recovered from the var's identity: it
     points at the deduplicated InstanceVariable (sig_to_id) the column realizes.
     """
     by_file = {}
@@ -640,14 +640,14 @@ def build_distributions(files, variables, sig_to_id):
             dist["schema:additionalProperty"] = props
         if cols:
             # assume delimited (no fixed-width offsets are present in DDI)
-            dist["cdi:isDelimited"] = True
+            dist["cdif:isDelimited"] = True
             mappings = []
             for idx, v in enumerate(cols):
                 m = {"@type": ["cdif:PhysicalMapping"], "cdif:index": idx,
                      "cdif:physicalDataType": XSD_TYPE_MAP.get(v["format"], "xsd:string")}
                 ivid = sig_to_id.get(_var_signature(v))
                 if ivid:
-                    m["cdif:formats_InstanceVariable"] = {"@id": ivid}
+                    m["cdif:formatsInstanceVariable"] = {"@id": ivid}
                 mappings.append(m)
             dist["cdif:hasPhysicalMapping"] = mappings
         out.append(dist)
@@ -817,11 +817,11 @@ def build_catalog_record(docd, dataset_id, name, id_no, coded_vars,
 
     coded_note = (f" {coded_vars} variable(s) carry a DDI code list "
                   f"(<catgry>), emitted as CDIF enumerated value domains "
-                  f"(cdi:takesSubstantiveValuesFrom -> cdif:EnumerationDomain -> "
+                  f"(cdif:takesSubstantiveValuesFrom -> cdif:EnumerationDomain -> "
                   f"cdif:references a shared skos:ConceptScheme code list; "
-                  f"missing categories -> cdi:takesSentinelValuesFrom) with "
+                  f"missing categories -> cdif:takesSentinelValuesFrom) with "
                   f"category and summary statistics "
-                  f"(cdif:isDescribedBy_StatisticsCollection). Distinct code "
+                  f"(cdif:isDescribedByStatisticsCollection). Distinct code "
                   f"lists are deduplicated into sibling @graph nodes.") \
         if coded_vars else ""
     note = (
@@ -834,7 +834,7 @@ def build_catalog_record(docd, dataset_id, name, id_no, coded_vars,
         f"<fileDscr> mapped to schema:distribution (schema:DataDownload, treated "
         f"as delimited cdi:TabularTextDataSet; contentUrl set to the OGC nil "
         f"'missing' value where the source provides no resolvable download URL) "
-        f"with cdif:hasPhysicalMapping columns whose cdif:formats_InstanceVariable "
+        f"with cdif:hasPhysicalMapping columns whose cdif:formatsInstanceVariable "
         f"links each column (by the DDI `files` attribute + var identity) to its "
         f"shared InstanceVariable.{coded_note}"
     )

@@ -8,7 +8,7 @@ Both formats describe datasets as `schema:Dataset` documents with distributions,
 
 `ConvertToCroissant.py` converts CDIF JSON-LD to **Croissant 1.1** JSON-LD (`dct:conformsTo = http://mlcommons.org/croissant/1.1`). It reads the current `cdif:`-namespaced CDIF Discovery / Data Description / Data Structure schema. CDIF properties with no native Croissant equivalent are passed through verbatim with their namespace prefixes added to the `@context`, preserving full CDIF semantics in the output.
 
-> **Schema version.** This converter targets the **current `cdif:` schema** (the `cdif:` namespace `https://w3id.org/cdif/`), in which `cdif:physicalDataType` is single-valued, physical mappings use `cdif:index` / `cdif:formats_InstanceVariable`, and datasets may declare `cdif:has_PrimaryKey` (the pre-2026-12-01 `cdif:hasPrimaryKey` is also read). Earlier `cdi:`-prefixed forms (`cdi:hasPhysicalMapping`, `cdi:hasValueDomain`, `cdi:locator`, `cdi:hasIndex`) are no longer read.
+> **Schema version.** This converter targets the **current `cdif:` schema** (the `cdif:` namespace `https://w3id.org/cdif/`), in which `cdif:physicalDataType` is single-valued, physical mappings use `cdif:index` / `cdif:formatsInstanceVariable`, and datasets may declare `cdif:hasPrimaryKey` (the pre-2026-12-01 `cdif:hasPrimaryKey` is also read). Earlier `cdi:`-prefixed forms (`cdi:hasPhysicalMapping`, `cdi:hasValueDomain`, `cdif:locator`, `cdi:hasIndex`) are no longer read.
 
 ## Usage
 
@@ -113,8 +113,8 @@ Croissant requires `contentUrl`, `encodingFormat`, and `sha256`/`md5` on every `
 |-------------|-------------------|-------------|
 | `cdi:TabularTextDataSet` distribution + `cdif:hasPhysicalMapping` | `cr:RecordSet` | Both describe structured tabular data |
 | `cdi:InstanceVariable` (item of `schema:variableMeasured`) | `cr:Field` | Both describe a named data element with type and description |
-| `cdif:hasPhysicalMapping[]` entry (`cdif:index`, `cdif:formats_InstanceVariable`) | `cr:Field.source.extract.column` | Connects a variable to its physical column (ordinal `cdif:index`, link `cdif:formats_InstanceVariable`) |
-| `cdif:has_PrimaryKey` (data structure or dataset; legacy `cdif:hasPrimaryKey` also read) → `cdif:PrimaryKey` / `cdif:isComposedOf` | `cr:RecordSet.key` | The key variables map to the RecordSet's key field `@id`s |
+| `cdif:hasPhysicalMapping[]` entry (`cdif:index`, `cdif:formatsInstanceVariable`) | `cr:Field.source.extract.column` | Connects a variable to its physical column (ordinal `cdif:index`, link `cdif:formatsInstanceVariable`) |
+| `cdif:hasPrimaryKey` (data structure or dataset; legacy `cdif:hasPrimaryKey` also read) → `cdif:PrimaryKey` / `cdif:isComposedOf` | `cr:RecordSet.key` | The key variables map to the RecordSet's key field `@id`s |
 
 ### RecordSet generation
 
@@ -124,10 +124,10 @@ Croissant requires `contentUrl`, `encodingFormat`, and `sha256`/`md5` on every `
    - `@id` / `name`: `<recordset>/<column>` (column = the linked InstanceVariable's `cdif:name`/`schema:name`)
    - `source.fileObject`: the FileObject `@id` for this file
    - `source.extract.column`: the column label
-   - `dataType`: mapped from the variable's `cdi:hasIntendedDataType`, then its `cdif:physicalDataType`, then the mapping's `cdif:physicalDataType`
+   - `dataType`: mapped from the variable's `cdif:hasIntendedDataType`, then its `cdif:physicalDataType`, then the mapping's `cdif:physicalDataType`
    - `description`: from the linked InstanceVariable (`schema:description`/`cdif:definition`)
-   - `equivalentProperty`: from `schema:propertyID` or `cdif:uses_Concept` (CDIF 1.1: `cdif:uses`)
-4. The RecordSet's `key` comes from `cdif:has_PrimaryKey` on the file's data structure (`cdi:isStructuredBy`) when all its variables are fields of this file; otherwise from the dataset-level `cdif:has_PrimaryKey` (inline or by `@id` reference), limited to the variables in this file. Variables are read from each `cdi:ComponentPosition` (`cdi:indexes`, ordered by `cdi:value`) and resolved to field `@id`s.
+   - `equivalentProperty`: from `schema:propertyID` or `cdif:usesConcept` (CDIF 1.1: `cdif:uses`)
+4. The RecordSet's `key` comes from `cdif:hasPrimaryKey` on the file's data structure (`cdif:isStructuredBy`) when all its variables are fields of this file; otherwise from the dataset-level `cdif:hasPrimaryKey` (inline or by `@id` reference), limited to the variables in this file. Variables are read from each `cdi:ComponentPosition` (`cdif:indexes`, ordered by `cdif:value`) and resolved to field `@id`s.
 
 ### Data type mapping
 
@@ -149,21 +149,21 @@ Datatype IRIs (e.g. `https://www.w3.org/TR/xmlschema-2/#decimal`) and `{"@id": �
 | CDIF mechanism | Croissant mechanism | Notes |
 |---------------|-------------------|-------|
 | `schema:propertyID` (URI on the PropertyValue) | `equivalentProperty` (URL) | Both identify what the variable measures |
-| `cdif:uses_Concept`, or CDIF 1.1 `cdif:uses` (concept reference: URI, `{@id}`, or DefinedTerm) | `equivalentProperty` (URL) | Converter extracts the first resolvable IRI |
+| `cdif:usesConcept`, or CDIF 1.1 `cdif:uses` (concept reference: URI, `{@id}`, or DefinedTerm) | `equivalentProperty` (URL) | Converter extracts the first resolvable IRI |
 
 ## Property Mapping: Data Structure profile
 
-The CDIF **Data Structure profile** (`https://w3id.org/cdif/data_structure/1.0`) adds the full DDI-CDI structural model on each distribution via `cdi:isStructuredBy`. Croissant has no equivalent structural layer, so most of it is documented here as a conceptual crosswalk; the converter realizes the parts that map cleanly onto RecordSet/Field.
+The CDIF **Data Structure profile** (`https://w3id.org/cdif/data_structure/1.0`) adds the full DDI-CDI structural model on each distribution via `cdif:isStructuredBy`. Croissant has no equivalent structural layer, so most of it is documented here as a conceptual crosswalk; the converter realizes the parts that map cleanly onto RecordSet/Field.
 
 | CDIF (Data Structure profile) | Croissant | Handling |
 |---|---|---|
-| `cdi:isStructuredBy` → `cdi:WideDataStructure` / `cdi:LongDataStructure` / `cdi:DimensionalDataStructure` (`cdi:DataStructure` is abstract and never appears in a record) | `cr:RecordSet` (one per structured file) | The structure flavour is not represented in Croissant; the RecordSet is generated from the physical mappings, not the component list |
-| `cdi:has_DataStructureComponent` → `IdentifierComponent` / `MeasureComponent` / `AttributeComponent` / `DimensionComponent` (the `cdif:role`) | _(no equivalent)_ | Croissant `cr:Field` has no role concept; component role is carried only in passed-through CDIF properties |
-| `cdif:has_PrimaryKey` (data structure level) and dataset-level `cdif:has_PrimaryKey` | `cr:RecordSet.key` | Realized: key variables → key field `@id`s; the file's structure key takes precedence |
-| `cdif:has_ForeignKey` → `cdif:ForeignKey` (`cdif:isComposedOf`, `cdif:references_PrimaryKey`) | `cr:Field.references` | The closest analog; not implemented |
-| InstanceVariable `cdif:isDefinedBy_RepresentedVariable` → `cdi:RepresentedVariable` (not the components' `cdif:isDefinedBy_Variable`) | _(not followed)_ | Not implemented: a `cr:Field` takes its name, description and data type from the InstanceVariable alone. When a variable defers those to its RepresentedVariable (the CDIF rule once this link is set), the field is generated without them; the RepresentedVariable node is not reproduced |
+| `cdif:isStructuredBy` → `cdi:WideDataStructure` / `cdi:LongDataStructure` / `cdi:DimensionalDataStructure` (`cdi:DataStructure` is abstract and never appears in a record) | `cr:RecordSet` (one per structured file) | The structure flavour is not represented in Croissant; the RecordSet is generated from the physical mappings, not the component list |
+| `cdif:hasDataStructureComponent` → `IdentifierComponent` / `MeasureComponent` / `AttributeComponent` / `DimensionComponent` (the `cdif:role`) | _(no equivalent)_ | Croissant `cr:Field` has no role concept; component role is carried only in passed-through CDIF properties |
+| `cdif:hasPrimaryKey` (data structure level) and dataset-level `cdif:hasPrimaryKey` | `cr:RecordSet.key` | Realized: key variables → key field `@id`s; the file's structure key takes precedence |
+| `cdif:hasForeignKey` → `cdif:ForeignKey` (`cdif:isComposedOf`, `cdif:references`) | `cr:Field.references` | The closest analog; not implemented |
+| InstanceVariable `cdif:isDefinedByRepresentedVariable` → `cdi:RepresentedVariable` (not the components' `cdif:isDefinedByRepresentedVariable`) | _(not followed)_ | Not implemented: a `cr:Field` takes its name, description and data type from the InstanceVariable alone. When a variable defers those to its RepresentedVariable (the CDIF rule once this link is set), the field is generated without them; the RepresentedVariable node is not reproduced |
 
-> **`cdif:qualifies` (formerly `cdi:qualifies`) is not a foreign key.** A variable's `cdif:qualifies` (attribute-qualifies-measure, i.e. metadata-about-data such as a quality flag) is **not** mapped to `cr:Field.references`. `references` is reserved for true foreign keys (`cdif:ForeignKey`). `cdif:qualifies` has no clean Croissant equivalent and is passed through in the CDIF properties.
+> **`cdif:qualifies` (formerly `cdif:qualifies`) is not a foreign key.** A variable's `cdif:qualifies` (attribute-qualifies-measure, i.e. metadata-about-data such as a quality flag) is **not** mapped to `cr:Field.references`. `references` is reserved for true foreign keys (`cdif:ForeignKey`). `cdif:qualifies` has no clean Croissant equivalent and is passed through in the CDIF properties.
 
 ## Properties with No Croissant Equivalent (Passed Through)
 
@@ -197,7 +197,7 @@ These are not part of the Croissant vocabulary but do not break `mlcroissant` va
 
 ## CSVW Table Metadata (Not Converted)
 
-CDIF tabular distributions may carry CSVW parsing properties (`csvw:delimiter`, `csvw:header`, `csvw:quoteChar`, `csvw:lineTerminators`, `csvw:skipRows`, …) and `cdi:numberPattern` / `cdi:nullSequence` on physical mappings. Croissant handles CSV parsing implicitly through its extract/transform pipeline rather than declaring these as properties, so they are present in the CDIF source but not mapped to Croissant output.
+CDIF tabular distributions may carry CSVW parsing properties (`csvw:delimiter`, `csvw:header`, `csvw:quoteChar`, `csvw:lineTerminators`, `csvw:skipRows`, …) and `cdif:numberPattern` / `cdif:nullSequence` on physical mappings. Croissant handles CSV parsing implicitly through its extract/transform pipeline rather than declaring these as properties, so they are present in the CDIF source but not mapped to Croissant output.
 
 ## Validation
 

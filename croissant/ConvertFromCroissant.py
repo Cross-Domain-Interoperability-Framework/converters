@@ -8,7 +8,7 @@ Handles the lossless subset:
   - Discovery-level metadata (name, description, creators, license, ...)
   - Distribution / FileObject inventory (flat + archive with containedIn)
   - Tabular RecordSet / Field -> cdi:InstanceVariable + cdif:hasPhysicalMapping
-  - RecordSet key -> cdif:has_PrimaryKey, or per table on its data structure
+  - RecordSet key -> cdif:hasPrimaryKey, or per table on its data structure
   - Field references -> cdi:WideDataStructure with primary and foreign keys
 
 See CroissantToCDIF.md for the full mapping and limitations.
@@ -18,13 +18,13 @@ Mapping summary (current CDIF cdif: schema):
   Croissant cr:FileObject (containedIn)-> CDIF schema:hasPart item of archive DataDownload
   Croissant cr:RecordSet               -> attaches cdif:hasPhysicalMapping to the source file
   Croissant cr:Field                   -> CDIF schema:variableMeasured InstanceVariable
-  Croissant cr:Field.dataType          -> cdif:physicalDataType (+ cdi:hasIntendedDataType)
+  Croissant cr:Field.dataType          -> cdif:physicalDataType (+ cdif:hasIntendedDataType)
   Croissant equivalentProperty         -> CDIF schema:propertyID
-  Croissant cr:RecordSet.key           -> CDIF cdif:has_PrimaryKey (one table) or
-                                          cdif:has_PrimaryKey on each table's
+  Croissant cr:RecordSet.key           -> CDIF cdif:hasPrimaryKey (one table) or
+                                          cdif:hasPrimaryKey on each table's
                                           cdi:WideDataStructure (several)
   Croissant cr:Field.references        -> cdif:ForeignKey on a cdi:WideDataStructure
-                                          (distribution cdi:isStructuredBy)
+                                          (distribution cdif:isStructuredBy)
   Croissant citeAs (DOI)               -> CDIF schema:identifier PropertyValue
 
 Usage:
@@ -99,7 +99,7 @@ DATATYPE_INVERSE = {
     "sc:URL": "xsd:anyURI",
 }
 
-# xsd token -> XMLSchema datatype IRI (for cdi:hasIntendedDataType)
+# xsd token -> XMLSchema datatype IRI (for cdif:hasIntendedDataType)
 _XSD_IRI = {
     "xsd:decimal": "https://www.w3.org/TR/xmlschema-2/#decimal",
     "xsd:integer": "https://www.w3.org/TR/xmlschema-2/#integer",
@@ -733,13 +733,13 @@ def _file_object_basic(fobj, is_archive_component=False):
 
 
 def _mark_tabular(node, fobj):
-    """A cdi:TabularTextDataSet must declare a physical layout (cdi:isDelimited
-    OR cdi:isFixedWidth). Croissant tabular sources are delimited text, so set
-    cdi:isDelimited and a csvw:delimiter inferred from encodingFormat (tab for
+    """A cdi:TabularTextDataSet must declare a physical layout (cdif:isDelimited
+    OR cdif:isFixedWidth). Croissant tabular sources are delimited text, so set
+    cdif:isDelimited and a csvw:delimiter inferred from encodingFormat (tab for
     TSV, comma otherwise)."""
     if "cdi:TabularTextDataSet" not in (node.get("@type") or []):
         return node
-    node.setdefault("cdi:isDelimited", True)
+    node.setdefault("cdif:isDelimited", True)
     enc = " ".join(_as_list(fobj.get("encodingFormat") or [])).lower()
     node.setdefault("csvw:delimiter", "\t" if ("tsv" in enc or "tab" in enc) else ",")
     return node
@@ -1170,18 +1170,18 @@ def _convert_fields_to_cdif(record_sets_by_file, node_for_file_id, verbose=False
                     dtype = dtype[0] if dtype else None
                 xsd_type = DATATYPE_INVERSE.get(dtype, "xsd:string")
                 var_node["cdif:physicalDataType"] = xsd_type
-                var_node["cdi:hasIntendedDataType"] = {
+                var_node["cdif:hasIntendedDataType"] = {
                     "@id": _XSD_IRI.get(xsd_type, "https://www.w3.org/TR/xmlschema-2/#string")
                 }
 
             variables.append(var_node)
 
             # Current physical-mapping shape: cdif:index (column ordinal),
-            # cdif:physicalDataType (storage token), cdif:formats_InstanceVariable
-            # (link to the variable). No cdi:locator / cdi:ValueMapping type.
+            # cdif:physicalDataType (storage token), cdif:formatsInstanceVariable
+            # (link to the variable). No cdif:locator / cdi:ValueMapping type.
             mapping = {
                 "cdif:index": ordinal,
-                "cdif:formats_InstanceVariable": {"@id": var_id},
+                "cdif:formatsInstanceVariable": {"@id": var_id},
             }
             if dtype:
                 mapping["cdif:physicalDataType"] = DATATYPE_INVERSE.get(dtype, "xsd:string")
@@ -1213,8 +1213,8 @@ def _foreign_key_target(value):
 
 def _component_position(var_id, position):
     return {"@type": ["cdi:ComponentPosition"],
-            "cdi:indexes": {"@id": var_id},
-            "cdi:value": position}
+            "cdif:indexes": {"@id": var_id},
+            "cdif:value": position}
 
 
 def _primary_key_id(variables):
@@ -1240,7 +1240,7 @@ def _table_columns(record_sets_by_file, mappings_by_file_id):
         fields = [(rs, f) for rs, flds in record_sets_by_file[fid] for f in flds]
         for (rs, fld), mapping in zip(fields, mappings):
             columns.append((fid, rs, fld,
-                            mapping["cdif:formats_InstanceVariable"]["@id"]))
+                            mapping["cdif:formatsInstanceVariable"]["@id"]))
     return columns
 
 
@@ -1291,11 +1291,11 @@ def _convert_data_structures(record_sets_by_file, columns, verbose=False):
 
     Croissant states a foreign key flat, on the field: these values reference
     that field's. CDIF states it on the data structure, and the target is a key
-    rather than a field: cdif:has_ForeignKey holds a cdif:ForeignKey whose
+    rather than a field: cdif:hasForeignKey holds a cdif:ForeignKey whose
     cdif:isComposedOf lists the referencing variable and whose
-    cdif:references_PrimaryKey names a cdif:PrimaryKey. So both ends need a structure
+    cdif:references names a cdif:PrimaryKey. So both ends need a structure
     -- the referencing file, and the referenced one, whose structure holds that
-    key as cdif:has_PrimaryKey. In a dataset of several tables a declared key
+    key as cdif:hasPrimaryKey. In a dataset of several tables a declared key
     has no other place either (see _convert_primary_key), so every keyed file
     gets a structure.
 
@@ -1370,7 +1370,7 @@ def _convert_data_structures(record_sets_by_file, columns, verbose=False):
         foreign.setdefault(source[0], []).append({
             "@type": ["cdif:ForeignKey"],
             "cdif:isComposedOf": [_component_position(source[3], 1)],
-            "cdif:references_PrimaryKey": {"@id": _primary_key_id(key)},
+            "cdif:references": {"@id": _primary_key_id(key)},
         })
 
     if len(record_sets) > 1:
@@ -1387,24 +1387,24 @@ def _convert_data_structures(record_sets_by_file, columns, verbose=False):
         identifiers = {var_id for key in file_keys for var_id in key}
         structure = {
             "@type": ["cdi:WideDataStructure"],
-            "cdi:has_DataStructureComponent": [{
+            "cdif:hasDataStructureComponent": [{
                 "@type": ["cdi:IdentifierComponent" if column[3] in identifiers
                           else "cdi:MeasureComponent"],
-                "cdif:isDefinedBy_Variable": {"@id": column[3]},
+                "cdif:isDefinedByRepresentedVariable": {"@id": column[3]},
             } for column in columns if column[0] == fid],
         }
         key = primary.get(fid) or (file_keys[0] if file_keys else None)
         if key:
-            structure["cdif:has_PrimaryKey"] = {
+            structure["cdif:hasPrimaryKey"] = {
                 "@id": _primary_key_id(key), **_key_node(key)}
         if fid in foreign:
-            structure["cdif:has_ForeignKey"] = foreign[fid]
+            structure["cdif:hasForeignKey"] = foreign[fid]
         structures[fid] = structure
     return structures
 
 
 def _convert_primary_key(columns, structures):
-    """Croissant cr:RecordSet.key -> dataset-level cdif:has_PrimaryKey.
+    """Croissant cr:RecordSet.key -> dataset-level cdif:hasPrimaryKey.
 
     That key identifies each data instance of the dataset, so it is written only
     when the dataset is a single table. With several, each key sits on its own
@@ -1638,13 +1638,13 @@ def convert(croissant, verbose=False):
             node["cdif:hasPhysicalMapping"] = mappings
 
     # Foreign keys live on a data structure, which the file's node attaches via
-    # cdi:isStructuredBy. The record gains data_structure conformance --
+    # cdif:isStructuredBy. The record gains data_structure conformance --
     # detect_conformance reads that from the content; nothing declares it here.
     columns = _table_columns(record_sets_by_file, mappings_by_file)
     structures = _convert_data_structures(
         record_sets_by_file, columns, verbose=verbose)
     for fid, structure in structures.items():
-        node_for_file_id[fid]["cdi:isStructuredBy"] = structure
+        node_for_file_id[fid]["cdif:isStructuredBy"] = structure
 
     # A FileObject that no RecordSet draws data from is not a distribution of
     # this dataset — a distribution is another downloadable form of the same
@@ -1679,10 +1679,10 @@ def convert(croissant, verbose=False):
     if variables:
         out["schema:variableMeasured"] = variables
 
-    # RecordSet primary key -> cdif:has_PrimaryKey
+    # RecordSet primary key -> cdif:hasPrimaryKey
     primary_key = _convert_primary_key(columns, structures)
     if primary_key:
-        out["cdif:has_PrimaryKey"] = primary_key
+        out["cdif:hasPrimaryKey"] = primary_key
 
     # ---- Pass-through properties (preserved by the forward converter) ----
     PASS_THROUGH = [

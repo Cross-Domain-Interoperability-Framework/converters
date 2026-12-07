@@ -20,13 +20,13 @@ STATUS — phased build toward the "broadest end-to-end" goal. Mapped so far:
   DataStore / WideDataSet / PhysicalDataSet -> schema:Dataset                (phase 1)
   InstanceVariable                          -> schema:variableMeasured        (phase 1)
     name, displayLabel, hasIntendedDataType, cdif:role (from its Component)
-    Substantive + Sentinel ValueDomain -> CodeList -> cdi:takesSubstantiveValuesFrom / cdi:takesSentinelValuesFrom /
+    Substantive + Sentinel ValueDomain -> CodeList -> cdif:takesSubstantiveValuesFrom / cdif:takesSentinelValuesFrom /
                                                cdif:EnumerationDomain (valueType)
                                                -> skos:ConceptScheme/Concept (phase 2, 6)
     ValueAndConceptDescription/classificationLevel -> cdif:classificationLevel(phase 2)
     catalogDetails/title, physicalFileName, recordCount -> discovery enrichment (phase 6)
-  WideDataStructure + components + PrimaryKey -> distribution cdi:isStructuredBy /
-                                               cdi:has_DataStructureComponent  (phase 3)
+  WideDataStructure + components + PrimaryKey -> distribution cdif:isStructuredBy /
+                                               cdif:hasDataStructureComponent  (phase 3)
 
   Activity (Sequence-invoked) + Step/Parameter/Organization/ProductionEnvironment
                                             -> prov:wasGeneratedBy (schema:Action/
@@ -34,7 +34,7 @@ STATUS — phased build toward the "broadest end-to-end" goal. Mapped so far:
                                                agent, location, used, result)     (phase 5)
 
   PhysicalSegmentLayout / ValueMapping / ValueMappingPosition
-                                            -> distribution cdi:isDelimited /
+                                            -> distribution cdif:isDelimited /
                                                cdif:hasPhysicalMapping (index,
                                                physicalDataType, formats var)   (phase 4)
 
@@ -275,19 +275,19 @@ def build_variable(iv, roles, index):
     label = text_at(iv, "displayLabel", "languageSpecificString", "content")
     if label:
         vm["schema:description"] = label
-    vm["cdi:hasIntendedDataType"] = map_intended_type(text_at(iv, "hasIntendedDataType", "name"))
+    vm["cdif:hasIntendedDataType"] = map_intended_type(text_at(iv, "hasIntendedDataType", "name"))
     if var_id in roles:
         vm["cdif:role"] = roles[var_id]
 
     # Phase 2 + 6 - substantive and sentinel value domains / code lists.
     # CDIF draws the substantive/sentinel line with two declared properties
-    # rather than a discriminator on one list: cdi:takesSubstantiveValuesFrom
-    # (single) and cdi:takesSentinelValuesFrom (array), each holding a
+    # rather than a discriminator on one list: cdif:takesSubstantiveValuesFrom
+    # (single) and cdif:takesSentinelValuesFrom (array), each holding a
     # ValueDomain whose cdif:takesValuesFrom is the EnumerationDomain.
     sentinels = []
     for codelist, vtype, level in value_domains(iv, index):
         if vtype == "substantive" and level:
-            vm["cdi:classificationLevel"] = level
+            vm["cdif:classificationLevel"] = level
         scheme = build_concept_scheme(codelist, index) if codelist is not None else None
         if scheme is None:
             continue
@@ -301,22 +301,22 @@ def build_variable(iv, roles, index):
             },
         }
         if substantive:
-            vm["cdi:takesSubstantiveValuesFrom"] = domain
+            vm["cdif:takesSubstantiveValuesFrom"] = domain
         else:
             sentinels.append(domain)
     if sentinels:
-        vm["cdi:takesSentinelValuesFrom"] = sentinels
+        vm["cdif:takesSentinelValuesFrom"] = sentinels
     return vm
 
 
 def build_data_structure(objects, index):
     """Map the DDI-CDI DataStructure + its components + primary key to a CDIF
-    cdi:isStructuredBy node. Returns the node, or None.
+    cdif:isStructuredBy node. Returns the node, or None.
 
     DDI-CDI:  <WideDataStructure> has DataStructure_has_DataStructureComponent ->
               <MeasureComponent> isDefinedBy_RepresentedVariable -> <InstanceVariable>
-    CDIF:     cdi:<X>DataStructure { cdi:has_DataStructureComponent: [
-                  cdi:<Component> { cdif:isDefinedBy_Variable: {@id: var} } ] }
+    CDIF:     cdi:<X>DataStructure { cdif:hasDataStructureComponent: [
+                  cdi:<Component> { cdif:isDefinedByRepresentedVariable: {@id: var} } ] }
     """
     struct = next((o for o in objects if local(o) in STRUCTURE_TYPES), None)
     if struct is None:
@@ -333,29 +333,29 @@ def build_data_structure(objects, index):
         var_id = ref_target(
             child(cobj, "DataStructureComponent_isDefinedBy_RepresentedVariable"))
         if var_id:
-            comp["cdif:isDefinedBy_Variable"] = {"@id": as_id(var_id)}
+            comp["cdif:isDefinedByRepresentedVariable"] = {"@id": as_id(var_id)}
         components.append(comp)
 
     node = {"@type": ["cdi:" + stype], "@id": as_id(object_id(struct))}
     if components:
-        node["cdi:has_DataStructureComponent"] = components
+        node["cdif:hasDataStructureComponent"] = components
 
     key = build_primary_key(index.get(ref_target(
         child(struct, "DataStructure_has_PrimaryKey"))), index)
     if key is not None:
-        node["cdif:has_PrimaryKey"] = key
+        node["cdif:hasPrimaryKey"] = key
 
     return node
 
 
 def build_primary_key(pk, index):
-    """Map a DDI-CDI PrimaryKey to an inline cdif:PrimaryKey (cdif:has_PrimaryKey takes
+    """Map a DDI-CDI PrimaryKey to an inline cdif:PrimaryKey (cdif:hasPrimaryKey takes
     the Key itself, not a reference to it).
 
     DDI-CDI:  PrimaryKey isComposedOf -> PrimaryKeyComponent correspondsTo ->
               DataStructureComponent isDefinedBy_RepresentedVariable -> variable
     CDIF:     cdif:PrimaryKey { cdif:isComposedOf: [ cdi:ComponentPosition
-                  { cdi:indexes: {@id: variable}, cdi:value: 1-based position } ] }
+                  { cdif:indexes: {@id: variable}, cdif:value: 1-based position } ] }
 
     Positions follow the order of the PrimaryKeyComponents in the source.
     Returns None when no component resolves to a variable.
@@ -371,8 +371,8 @@ def build_primary_key(pk, index):
             child(comp, "DataStructureComponent_isDefinedBy_RepresentedVariable"))
         if var_id:
             positions.append({"@type": ["cdi:ComponentPosition"],
-                              "cdi:indexes": {"@id": as_id(var_id)},
-                              "cdi:value": len(positions) + 1})
+                              "cdif:indexes": {"@id": as_id(var_id)},
+                              "cdif:value": len(positions) + 1})
     if not positions:
         return None
     return {"@type": ["cdif:PrimaryKey"], "@id": as_id(object_id(pk)),
@@ -526,7 +526,7 @@ def build_physical_mappings(objects, index):
         entry = {"schema:name": text_at(iv, "name", "name"),
                  "cdif:physicalDataType": map_intended_type(
                      text_at(iv, "hasIntendedDataType", "name")),
-                 "cdif:formats_InstanceVariable": {"@id": as_id(object_id(iv))}}
+                 "cdif:formatsInstanceVariable": {"@id": as_id(object_id(iv))}}
         if vm in vm_index:
             entry["cdif:index"] = vm_index[vm]
         mappings.append(entry)
@@ -659,19 +659,19 @@ def convert(xml_path, explicit_id=None, base_uri="urn:ddi-cdi", detect=True):
             "@type": ["schema:PropertyValue"],
             "schema:name": "record count", "schema:value": rc}]
     # Phase 3 - data structure: attach the DDI-CDI DataStructure + components
-    # via cdi:isStructuredBy. No extra @type: data_structure asks only for a
-    # DataDownload with cdi:isStructuredBy, and cdi:StructuredDataSet would be
+    # via cdif:isStructuredBy. No extra @type: data_structure asks only for a
+    # DataDownload with cdif:isStructuredBy, and cdi:StructuredDataSet would be
     # wrong -- in CDIF it marks a hierarchical (XML/JSON) file whose mappings
     # are LocatorMappings, not column mappings.
     structure = build_data_structure(objects, index)
     if structure is not None:
-        dist["cdi:isStructuredBy"] = structure
+        dist["cdif:isStructuredBy"] = structure
     # Phase 4 - physical mappings: variable -> column position/format.
     mappings, is_delim, is_fixed = build_physical_mappings(objects, index)
     if is_delim:
-        dist["cdi:isDelimited"] = (is_delim == "true")
+        dist["cdif:isDelimited"] = (is_delim == "true")
     if is_fixed:
-        dist["cdi:isFixedWidth"] = (is_fixed == "true")
+        dist["cdif:isFixedWidth"] = (is_fixed == "true")
     if mappings:
         dist["cdif:hasPhysicalMapping"] = mappings
     doc["schema:distribution"] = [dist]

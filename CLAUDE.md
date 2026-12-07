@@ -71,7 +71,7 @@ different roles — check which before editing either side:
 - `detect_conformance` fetches its SHACL shapes from metadataBuildingBlocks
   **main on GitHub**, so a converter's detected `conformsTo` can change with no
   change in this repo — e.g. when a term moves namespace there
-  (`cdi:qualifies` became `cdif:qualifies`, and every DDI record silently lost
+  (`cdif:qualifies` became `cdif:qualifies`, and every DDI record silently lost
   `data_description` until the engine followed). When a regenerated corpus
   drops a profile, run detection verbosely on the committed record too before
   blaming your change.

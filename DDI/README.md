@@ -121,10 +121,10 @@ resolve to **core + discovery + data_description**).
 | `dataAccs/useStmt/citReq` | `dcterms:bibliographicCitation` |
 | `prodDate` / `version[@date]` / `collDate` end | `schema:dateModified` / `datePublished` |
 | `dataDscr/var` (+`labl`,`varFormat`,`intrvl`) | `schema:variableMeasured` / `cdi:InstanceVariable` (deduplicated by signature; `@id` = `#var/<name>[~N]`) |
-| `var[@intrvl]` | `cdif:role`: `contin` → Measure, `discrete` → Attribute. An Attribute must name what it qualifies (`cdif:qualifies`, formerly `cdi:qualifies`); DDI Codebook does not say, so it is the OGC nil "missing" IRI |
-| `var/catgry` (`catValu`/`labl`) | enumerated value domain → `cdi:takesSubstantiveValuesFrom` → `cdif:EnumerationDomain` → `cdif:references` a shared `skos:ConceptScheme` code list |
-| `var/catgry[@missing]` | `cdi:takesSentinelValuesFrom` → `cdif:SentinelValueDomain` |
-| `var/sumStat`, `var/catgry/catStat` | `cdif:isDescribedBy_StatisticsCollection` → `cdi:Statistics` (count/min/max, split by `cdi:computationBase`) + `cdi:CategoryStatistics` |
+| `var[@intrvl]` | `cdif:role`: `contin` → Measure, `discrete` → Attribute. An Attribute must name what it qualifies (`cdif:qualifies`, formerly `cdif:qualifies`); DDI Codebook does not say, so it is the OGC nil "missing" IRI |
+| `var/catgry` (`catValu`/`labl`) | enumerated value domain → `cdif:takesSubstantiveValuesFrom` → `cdif:EnumerationDomain` → `cdif:references` a shared `skos:ConceptScheme` code list |
+| `var/catgry[@missing]` | `cdif:takesSentinelValuesFrom` → `cdif:SentinelValueDomain` |
+| `var/sumStat`, `var/catgry/catStat` | `cdif:isDescribedByStatisticsCollection` → `cdi:Statistics` (count/min/max, split by `cdif:computationBase`) + `cdi:CategoryStatistics` |
 | `var/sumStat[@type=min\|max]` | also `schema:minValue` / `schema:maxValue` |
 | `fileDscr` (+`fileName`,`dimensns`) | `schema:distribution` (`schema:DataDownload`) |
 | `fileTxt/fileType` | MIME types (e.g. Dataverse's `text/tab-separated-values`) → `schema:encodingFormat`; anything else (e.g. Nesstar's `Nesstar 200801`) → `schema:additionalType`. Both arrays |
@@ -157,8 +157,8 @@ resolve to **core + discovery + data_description**).
   the data files as tabular text, but the `<var files="…">` → `<fileDscr ID>`
   linkage lets the converter build a physical column-to-variable mapping, and it
   is that mapping which justifies the `cdi:TabularTextDataSet` typing.
-  `build_distributions` emits `cdi:isDelimited` plus a `cdif:hasPhysicalMapping`
-  column list whose `cdif:formats_InstanceVariable` links each column (in
+  `build_distributions` emits `cdif:isDelimited` plus a `cdif:hasPhysicalMapping`
+  column list whose `cdif:formatsInstanceVariable` links each column (in
   document order) to its deduplicated InstanceVariable. **Both engines produce
   it**: the data-driven engine borrows this same builder for the column mapping
   and supplies the file-level fields (name, descriptive title, row/column counts)
@@ -174,10 +174,10 @@ Categorical variables carry an inline DDI code list (`<var><catgry>` with
 fully emitted:
 
 - **Value domain.** The valid categories become an enumerated substantive value
-  domain: `cdi:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` →
+  domain: `cdif:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` →
   `cdif:takesValuesFrom` → `cdif:EnumerationDomain` whose `cdif:references`
   points, **by `@id`**, at a shared `skos:ConceptScheme` code list. Categories
-  flagged `missing="Y"` route instead to `cdi:takesSentinelValuesFrom` →
+  flagged `missing="Y"` route instead to `cdif:takesSentinelValuesFrom` →
   `cdif:SentinelValueDomain`.
 - **Shared, deduplicated code lists.** Each distinct set of categories is
   emitted **once** as a `skos:ConceptScheme` node (with the `cdifCodelist`
@@ -192,10 +192,10 @@ fully emitted:
   embedded where it is first referenced and stays a bare `{"@id"}` reference
   everywhere else. The RDF is the same either way.
 - **Statistics.** `<sumStat>` and `<catStat>` become
-  `cdif:isDescribedBy_StatisticsCollection` → `cdi:StatisticsCollection`:
+  `cdif:isDescribedByStatisticsCollection` → `cdi:StatisticsCollection`:
   `cdi:Statistics` for `count` (valid/invalid/total split by
-  `cdi:computationBase`), `minimum`, `maximum`, `mean`, `standardDeviation`,
-  `median`, `mode`; and one `cdi:CategoryStatistics` per category (`cdi:for`
+  `cdif:computationBase`), `minimum`, `maximum`, `mean`, `standardDeviation`,
+  `median`, `mode`; and one `cdi:CategoryStatistics` per category (`cdif:for`
   pointing at the shared code-list concept), so per-category frequencies
   reconcile with the valid count.
 
@@ -265,7 +265,7 @@ and live under `../DDICodebook/Examples/XML/`.)
 
 - **JSON Schema:** each dataset validates 0-error against the
   `cdifDataDescription` profile and every code list against `cdifCodelist`; all
-  `cdi:for` / `cdif:references` cross-references resolve within the `@graph`.
+  `cdif:for` / `cdif:references` cross-references resolve within the `@graph`.
   (Both engines' outputs validate; their structured variable content is
   identical.)
 - **SHACL** (`../validation/ShaclValidation/CDIF-Discovery-Shapes.ttl`): **0 violations**;

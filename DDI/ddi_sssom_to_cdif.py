@@ -16,13 +16,13 @@ Contexts implemented
 
 Structured constructions (NOT flat-mappable) are delegated to the hand-coded
 engine ddi122_to_cdif.py so they are built identically and never re-implemented:
-the enumerated value domains from <catgry> (cdi:takesSubstantiveValuesFrom /
+the enumerated value domains from <catgry> (cdif:takesSubstantiveValuesFrom /
 takesSentinelValuesFrom referencing deduplicated skos:ConceptScheme code lists
 emitted as sibling @graph nodes) and the per-variable statistics from
-<sumStat>/<catStat> (cdif:isDescribedBy_StatisticsCollection). Every OTHER
+<sumStat>/<catStat> (cdif:isDescribedByStatisticsCollection). Every OTHER
 mapping in the worksheets is still applied data-driven; only these deep targets
-(cdi:takesSubstantiveValuesFrom, cdi:takesSentinelValuesFrom,
-cdif:isDescribedBy_StatisticsCollection, schema:min/maxValue) are delegated.
+(cdif:takesSubstantiveValuesFrom, cdif:takesSentinelValuesFrom,
+cdif:isDescribedByStatisticsCollection, schema:min/maxValue) are delegated.
 
 Concatenation convention (from the worksheet)
 ---------------------------------------------
@@ -654,8 +654,8 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
                                 doc.get("schema:dateModified") or "1900-01-01")
     # leafs the structured builder owns -- skip them in the flat pass so it does
     # not try to set the deep value-domain/statistics paths (or mis-read sumStat).
-    struct_leaf = ("cdi:takesSubstantiveValuesFrom", "cdi:takesSentinelValuesFrom",
-                   "cdif:isDescribedBy_StatisticsCollection", "schema:minValue",
+    struct_leaf = ("cdif:takesSubstantiveValuesFrom", "cdif:takesSentinelValuesFrom",
+                   "cdif:isDescribedByStatisticsCollection", "schema:minValue",
                    "schema:maxValue")
 
     vitems, seen_sig = [], set()
@@ -672,7 +672,7 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
                 "@id": ivid}
         for (leaf, oid), paths in var_by_leaf.items():
             # skip leafs the structured builder owns (match the first segment,
-            # stripped of any [*], so e.g. cdi:takesSentinelValuesFrom[*] is caught)
+            # stripped of any [*], so e.g. cdif:takesSentinelValuesFrom[*] is caught)
             if leaf.split(".")[0].replace("[*]", "") in struct_leaf:
                 continue
             if oid == "cdif:role":
@@ -680,8 +680,8 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
                 if role:
                     item["cdif:role"] = role
                 continue
-            if oid == "cdi:hasIntendedDataType":
-                item["cdi:hasIntendedDataType"] = XSD_TYPE.get(var.get("intrvl", ""), "xsd:string")
+            if oid == "cdif:hasIntendedDataType":
+                item["cdif:hasIntendedDataType"] = XSD_TYPE.get(var.get("intrvl", ""), "xsd:string")
                 continue
             val = shape_dataset(leaf, oid, gather(var, paths, maps, anchor="dataDscr.var"))
             if val is not None:
@@ -702,9 +702,9 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
         item.update(vdoms)
         coll = _statistics_collection(base, item["@id"], pv["stats"], pv["cats"], idmap)
         if coll is not None:
-            item["cdif:isDescribedBy_StatisticsCollection"] = coll
+            item["cdif:isDescribedByStatisticsCollection"] = coll
         # An Attribute component qualifies some other component -- CDIF requires
-        # cdif:qualifies on one (cdi:qualifies until metadataBuildingBlocks
+        # cdif:qualifies on one (cdif:qualifies until metadataBuildingBlocks
         # 25378b9baf), and DDI Codebook carries no such relationship,
         # so the role (derived from intrvl=discrete) arrives without a target.
         # Say the target is knowably absent rather than emitting an Attribute
@@ -719,8 +719,8 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
     # distributions. DDI never declares the files as tabular text, but the
     # <var files="..."> -> <fileDscr ID> linkage lets us build the physical
     # column-to-variable mapping, which is what justifies the cdi:TabularTextDataSet
-    # typing. ddi122.build_distributions constructs that mapping (cdi:isDelimited +
-    # cdif:hasPhysicalMapping, each column's cdif:formats_InstanceVariable pointing
+    # typing. ddi122.build_distributions constructs that mapping (cdif:isDelimited +
+    # cdif:hasPhysicalMapping, each column's cdif:formatsInstanceVariable pointing
     # at the shared InstanceVariable); it runs over the fileDscr elements in
     # document order, so it aligns one-to-one with the loop below. The SSSOM
     # mappings supply the file-level fields (name, descriptive title, counts).
@@ -772,7 +772,7 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
         # merge in the structured column mapping for this file (delimited layout +
         # per-column links); files with no columns get neither, as they should.
         if i < len(struct_dists):
-            for k in ("cdi:isDelimited", "cdif:hasPhysicalMapping"):
+            for k in ("cdif:isDelimited", "cdif:hasPhysicalMapping"):
                 if k in struct_dists[i]:
                     item[k] = struct_dists[i][k]
         ditems.append(item)

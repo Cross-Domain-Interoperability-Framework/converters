@@ -349,7 +349,7 @@ def tf_variables(values, ctx):
                     var[target] = _num(cached[key])
         stats = _column_statistics(cached)
         if stats:
-            collection = {"@type": ["cdi:StatisticsCollection"], "cdif:has_Statistics": stats}
+            collection = {"@type": ["cdi:StatisticsCollection"], "cdif:hasStatistics": stats}
             # smallest and largest of a non-numeric column cannot be a cdi:Statistic
             # (whose value is a number), so carry them as a labelled description.
             if not numeric:
@@ -358,7 +358,7 @@ def tf_variables(values, ctx):
                                                ("Largest value", "largest")) if text(cached.get(key))]
                 if extremes:
                     collection["schema:description"] = ". ".join(extremes)
-            var["cdif:isDescribedBy_StatisticsCollection"] = collection
+            var["cdif:isDescribedByStatisticsCollection"] = collection
         out.append(var)
     return out
 
@@ -367,28 +367,28 @@ def _column_statistics(cached):
     """A column's cachedContents -> cdi:Statistics bundles.
 
     'count': the number of rows, of rows with a value and of rows without one,
-    told apart by cdi:computationBase; the most frequent values (top) break it
+    told apart by cdif:computationBase; the most frequent values (top) break it
     down as cdi:CategoryStatistics. 'distinct count': the cardinality."""
     out = []
-    counts = [{"cdi:content": _num(cached.get(key)), "cdi:computationBase": base}
+    counts = [{"cdif:content": _num(cached.get(key)), "cdif:computationBase": base}
               for key, base in (("count", "Total"), ("non_null", "ValidOnly"), ("null", "MissingOnly"))
               if _num(cached.get(key)) is not None]
     if counts:
-        bundle = {"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "count", "cdi:statistic": counts}
+        bundle = {"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "count", "cdif:statistic": counts}
         top = [{"@type": ["cdi:CategoryStatistics"],
-                "cdi:for": {"@type": ["cdi:Category"], "cdif:name": str(t["item"])},
+                "cdif:for": {"@type": ["cdi:Category"], "cdif:name": str(t["item"])},
                 "cdif:typeOfStatistic": "count",
-                "cdi:statistic": [{"cdi:content": _num(t.get("count"))}]}
+                "cdif:statistic": [{"cdif:content": _num(t.get("count"))}]}
                for t in cached.get("top") or []
                if isinstance(t, dict) and isinstance(t.get("item"), (str, int, float))
                and not isinstance(t.get("item"), bool) and str(t["item"]).strip()
                and _num(t.get("count")) is not None]
         if top:
-            bundle["cdif:has_CategoryStatistics"] = top
+            bundle["cdif:hasCategoryStatistics"] = top
         out.append(bundle)
     if _num(cached.get("cardinality")) is not None:
         out.append({"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "distinct count",
-                    "cdi:statistic": [{"cdi:content": _num(cached["cardinality"])}]})
+                    "cdif:statistic": [{"cdif:content": _num(cached["cardinality"])}]})
     return out
 
 
@@ -401,7 +401,7 @@ def tf_rowcount(values, ctx):
     if len(counts) != 1:
         return None
     return [{"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "row count",
-             "cdi:statistic": [{"cdi:content": counts.pop()}]}]
+             "cdif:statistic": [{"cdif:content": counts.pop()}]}]
 
 
 def tf_primarykey(values, ctx):
@@ -409,8 +409,8 @@ def tf_primarykey(values, ctx):
     for col in _columns(ctx["view"]):
         if col.get("id") in values:
             return {"@type": ["cdif:PrimaryKey"], "cdif:isComposedOf": [
-                {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": _var_id(col)},
-                 "cdi:value": 1}]}
+                {"@type": ["cdi:ComponentPosition"], "cdif:indexes": {"@id": _var_id(col)},
+                 "cdif:value": 1}]}
     return None
 
 
@@ -508,12 +508,12 @@ def tf_csv(values, ctx):
             "schema:contentUrl": "https://%s/api/views/%s/rows.csv?accessType=DOWNLOAD"
                                  % (ctx["host"], view["id"]),
             "schema:encodingFormat": ["text/csv"],
-            "cdi:isDelimited": True, "csvw:delimiter": ",", "csvw:quoteChar": "\"",
+            "cdif:isDelimited": True, "csvw:delimiter": ",", "csvw:quoteChar": "\"",
             "csvw:headerRowCount": 1,
             "cdif:hasPhysicalMapping": [
                 {"@type": ["cdif:PhysicalMapping"], "cdif:index": i,
                  "cdif:physicalDataType": _xsd(c),
-                 "cdif:formats_InstanceVariable": {"@id": _var_id(c)}}
+                 "cdif:formatsInstanceVariable": {"@id": _var_id(c)}}
                 for i, c in enumerate(cols)]}
     return [dist]
 

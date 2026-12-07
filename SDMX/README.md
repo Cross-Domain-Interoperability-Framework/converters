@@ -45,14 +45,14 @@ python SDMX/sdmx_to_cdif.py structure.xml -o out/ --endpoint https://registry.sd
 - `schema:name` is the component id, which is the column name in SDMX-CSV.
 - The concept's name and description become `schema:alternateName` and `schema:description`. The concept URN is the `schema:propertyID`.
 - `cdif:role` is `Dimension`, `Measure` or `Attribute`.
-- A coded component has `cdif:physicalDataType` `xsd:string`, and a `cdi:takesSubstantiveValuesFrom` value domain. That domain's `cdif:EnumerationDomain` names the codelist, gives its URN and how many codes it has, and references the codelist's REST URL. The codes themselves are not copied.
+- A coded component has `cdif:physicalDataType` `xsd:string`, and a `cdif:takesSubstantiveValuesFrom` value domain. That domain's `cdif:EnumerationDomain` names the codelist, gives its URN and how many codes it has, and references the codelist's REST URL. The codes themselves are not copied.
 - An uncoded component maps its SDMX text type to an XSD type. SDMX time periods such as `2020-Q1` have no XSD type and keep the SDMX name, `ObservationalTimePeriod`.
 - An attribute `cdif:qualifies` the first dimension it is attached to, else the primary measure.
 
-**Structure.** The distribution is the data query `{endpoint}data/{agency},{id},{version}/all`, a `schema:DataDownload` in SDMX-ML. Its `cdi:isStructuredBy` is the DSD as a `cdi:DimensionalDataStructure`:
-- Each component is defined by its variable (`cdif:isDefinedBy_Variable`).
+**Structure.** The distribution is the data query `{endpoint}data/{agency},{id},{version}/all`, a `schema:DataDownload` in SDMX-ML. Its `cdif:isStructuredBy` is the DSD as a `cdi:DimensionalDataStructure`:
+- Each component is defined by its variable (`cdif:isDefinedByRepresentedVariable`).
 - Each attribute component qualifies the components it is attached to.
-- `cdif:has_PrimaryKey` is the dimensions in key order, which is the SDMX series key plus the time period.
+- `cdif:hasPrimaryKey` is the dimensions in key order, which is the SDMX series key plus the time period.
 
 SDMX's dimensional model is the one DDI-CDI's DimensionalDataStructure describes.
 

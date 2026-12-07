@@ -9,9 +9,9 @@ current **CDIF** `cdif:`-namespaced schema (a profile of schema.org extended wit
 DDI-CDI, CSVW, PROV, and DQV).
 
 `ConvertFromCroissant.py` emits the current CDIF shape:
-`cdif:hasPhysicalMapping` (with `cdif:index` / `cdif:formats_InstanceVariable`),
-single-valued `cdif:physicalDataType`, `cdi:hasIntendedDataType`, and
-`cdif:has_PrimaryKey` (dataset or structure level; renamed from `cdif:hasPrimaryKey` on 2026-12-01). The legacy `cdi:hasValueDomain` / `cdi:locator` /
+`cdif:hasPhysicalMapping` (with `cdif:index` / `cdif:formatsInstanceVariable`),
+single-valued `cdif:physicalDataType`, `cdif:hasIntendedDataType`, and
+`cdif:hasPrimaryKey` (dataset or structure level; renamed from `cdif:hasPrimaryKey` on 2026-12-01). The legacy `cdi:hasValueDomain` / `cdif:locator` /
 `cdi:hasIndex` / `cdi:ValueMapping` forms are no longer produced.
 
 The conversion is **lossy in the Croissant→CDIF direction** because Croissant
@@ -28,7 +28,7 @@ does not carry information that CDIF requires or commonly expects:
   `measurementTechnique`, PROV `wasGeneratedBy`) have no Croissant equivalents.
   The inverse leaves these absent; downstream curation is required.
 - Croissant has no data-structure layer. The inverse builds a
-  `cdi:isStructuredBy` structure only where keys call for one (see
+  `cdif:isStructuredBy` structure only where keys call for one (see
   [Data structure and foreign keys](#data-structure-and-foreign-keys)).
 
 The inverse handles the **lossless subset**: discovery-level dataset metadata,
@@ -96,7 +96,7 @@ hardcoded list. In practice this means:
 - `manifest/2.0` — when an archive distribution carries member files (a
   `schema:DataDownload` with `schema:hasPart`), as Kaggle zip datasets do. Detected
   automatically; no source-specific special-casing.
-- `data_structure/2.0` — when keys gave a file a `cdi:isStructuredBy` structure.
+- `data_structure/2.0` — when keys gave a file a `cdif:isStructuredBy` structure.
 
 ```json
 "schema:subjectOf": {
@@ -162,10 +162,10 @@ collects the components as `schema:MediaObject`s.
 | `cr:Field` | `cdi:InstanceVariable` (added to top-level `schema:variableMeasured`) + a `cdif:hasPhysicalMapping` entry | Field name → variable name + column |
 | `cr:Field.source.fileObject` **or** `cr:Field.source.fileSet` | the anchor file/file-set the mapping attaches to | Both are resolved (CSV via `fileObject`; Hugging Face parquet shards via `fileSet`) |
 | `cr:Field.source.extract.column` | the field's column identity | Reflected in the variable name and mapping order |
-| `cr:Field.dataType` | `cdif:physicalDataType` (single value) + `cdi:hasIntendedDataType` (IRI) on the variable, and `cdif:physicalDataType` on the mapping | Reverse-mapped via the table below |
+| `cr:Field.dataType` | `cdif:physicalDataType` (single value) + `cdif:hasIntendedDataType` (IRI) on the variable, and `cdif:physicalDataType` on the mapping | Reverse-mapped via the table below |
 | `cr:Field.description` | `schema:description` on the InstanceVariable | Direct |
 | `cr:Field.equivalentProperty` (URL) | `schema:propertyID` on the InstanceVariable | Direct |
-| `cr:RecordSet.key` | `cdif:PrimaryKey` / `cdif:isComposedOf`, as `cdif:has_PrimaryKey` | See [Primary key](#primary-key) |
+| `cr:RecordSet.key` | `cdif:PrimaryKey` / `cdif:isComposedOf`, as `cdif:hasPrimaryKey` | See [Primary key](#primary-key) |
 | `cr:Field.references` | `cdif:ForeignKey` on a `cdi:WideDataStructure` | See [Data structure and foreign keys](#data-structure-and-foreign-keys) |
 
 ### Data type mapping (inverse)
@@ -194,7 +194,7 @@ For each `cr:Field` the inverse emits a `schema:variableMeasured` entry:
   "schema:description": "<field description>",
   "schema:propertyID": "<equivalentProperty URL, if present>",
   "cdif:physicalDataType": "<xsd:type>",
-  "cdi:hasIntendedDataType": {"@id": "<XMLSchema datatype IRI>"}
+  "cdif:hasIntendedDataType": {"@id": "<XMLSchema datatype IRI>"}
 }
 ```
 
@@ -205,11 +205,11 @@ item, or the `DataDownload` directly for a non-archive single file):
 {
   "cdif:index": <ordinal, 1..N in field order>,
   "cdif:physicalDataType": "<xsd:type>",
-  "cdif:formats_InstanceVariable": {"@id": "#<sluggified field name>"}
+  "cdif:formatsInstanceVariable": {"@id": "#<sluggified field name>"}
 }
 ```
 
-There is no per-mapping `cdi:locator` in the current schema; the column identity
+There is no per-mapping `cdif:locator` in the current schema; the column identity
 is the variable name and the `cdif:index` ordinal.
 
 ### Primary key
@@ -219,19 +219,19 @@ fields' InstanceVariable `@id`s and written as a `cdif:PrimaryKey`: one
 `cdi:ComponentPosition` per field, in key order. Where it goes depends on the
 number of tables (RecordSets with file-backed fields):
 
-- **One table:** dataset-level `cdif:has_PrimaryKey`. If the table also has a
+- **One table:** dataset-level `cdif:hasPrimaryKey`. If the table also has a
   data structure (a self-referencing foreign key), the dataset-level property is
   an `@id` reference to the structure's key.
 - **Several tables:** no dataset-level key, since no one key identifies every
-  data instance. Each key is the `cdif:has_PrimaryKey` of its own file's data
+  data instance. Each key is the `cdif:hasPrimaryKey` of its own file's data
   structure (below).
 
 ```json
-"cdif:has_PrimaryKey": {
+"cdif:hasPrimaryKey": {
   "@type": ["cdif:PrimaryKey"],
   "cdif:isComposedOf": [
-    {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#patientid"}, "cdi:value": 1},
-    {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#measurename"}, "cdi:value": 2}
+    {"@type": ["cdi:ComponentPosition"], "cdif:indexes": {"@id": "#patientid"}, "cdif:value": 1},
+    {"@type": ["cdi:ComponentPosition"], "cdif:indexes": {"@id": "#measurename"}, "cdif:value": 2}
   ]
 }
 ```
@@ -242,7 +242,7 @@ of its RecordSet in one file.
 ## Data structure and foreign keys
 
 CDIF states a foreign key on a data structure, so a resolvable
-`cr:Field.references` gives a `cdi:isStructuredBy` structure to both the
+`cr:Field.references` gives a `cdif:isStructuredBy` structure to both the
 referencing file and the referenced file. In a dataset of several tables, every
 file with a declared key gets one too. Other files get none.
 
@@ -251,30 +251,30 @@ The structure is a `cdi:WideDataStructure` (a Croissant table is wide).
 
 | Part of the structure | Source |
 |-----------------------|--------|
-| `cdi:has_DataStructureComponent` | One component per variable of the file: `cdi:IdentifierComponent` for a key field, `cdi:MeasureComponent` for every other field, foreign key columns included. Each names its variable with `cdif:isDefinedBy_Variable` |
-| `cdif:has_PrimaryKey` | The file's key as a `cdif:PrimaryKey` with an `@id`; `cdif:isComposedOf` holds one `cdi:ComponentPosition` (`cdi:indexes`, `cdi:value`) per key field |
-| `cdif:has_ForeignKey` | One `cdif:ForeignKey` per referencing field: `cdif:isComposedOf` (that variable, position 1) and `cdif:references_PrimaryKey` (the target key's `@id`) |
+| `cdif:hasDataStructureComponent` | One component per variable of the file: `cdi:IdentifierComponent` for a key field, `cdi:MeasureComponent` for every other field, foreign key columns included. Each names its variable with `cdif:isDefinedByRepresentedVariable` |
+| `cdif:hasPrimaryKey` | The file's key as a `cdif:PrimaryKey` with an `@id`; `cdif:isComposedOf` holds one `cdi:ComponentPosition` (`cdif:indexes`, `cdif:value`) per key field |
+| `cdif:hasForeignKey` | One `cdif:ForeignKey` per referencing field: `cdif:isComposedOf` (that variable, position 1) and `cdif:references` (the target key's `@id`) |
 
 ```json
-"cdi:isStructuredBy": {
+"cdif:isStructuredBy": {
   "@type": ["cdi:WideDataStructure"],
-  "cdi:has_DataStructureComponent": [
-    {"@type": ["cdi:IdentifierComponent"], "cdif:isDefinedBy_Variable": {"@id": "#userid"}},
-    {"@type": ["cdi:MeasureComponent"], "cdif:isDefinedBy_Variable": {"@id": "#movieid"}}
+  "cdif:hasDataStructureComponent": [
+    {"@type": ["cdi:IdentifierComponent"], "cdif:isDefinedByRepresentedVariable": {"@id": "#userid"}},
+    {"@type": ["cdi:MeasureComponent"], "cdif:isDefinedByRepresentedVariable": {"@id": "#movieid"}}
   ],
-  "cdif:has_PrimaryKey": {
+  "cdif:hasPrimaryKey": {
     "@type": ["cdif:PrimaryKey"],
     "@id": "#userid-primarykey",
     "cdif:isComposedOf": [
-      {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#userid"}, "cdi:value": 1}
+      {"@type": ["cdi:ComponentPosition"], "cdif:indexes": {"@id": "#userid"}, "cdif:value": 1}
     ]
   },
-  "cdif:has_ForeignKey": [{
+  "cdif:hasForeignKey": [{
     "@type": ["cdif:ForeignKey"],
     "cdif:isComposedOf": [
-      {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#movieid"}, "cdi:value": 1}
+      {"@type": ["cdi:ComponentPosition"], "cdif:indexes": {"@id": "#movieid"}, "cdif:value": 1}
     ],
-    "cdif:references_PrimaryKey": {"@id": "#movieid_2-primarykey"}
+    "cdif:references": {"@id": "#movieid_2-primarykey"}
   }]
 }
 ```
@@ -317,8 +317,8 @@ A warning is printed when any of these is encountered.
 | `prov:wasDerivedFrom` | Populated only with the source Croissant reference (traceability), not science-data lineage. |
 | `dqv:hasQualityMeasurement` | No Croissant DQV equivalent. |
 | CSVW table block (`csvw:delimiter`, `csvw:header`, …) | Croissant carries CSV semantics implicitly via Transform. |
-| `cdi:isStructuredBy` for files that need no key structure; Attribute and Dimension component roles | Croissant fields have no role/structure concept. |
-| `cdif:uses_Concept` (concept reference; `cdif:uses` in CDIF 1.1) | Croissant has only `equivalentProperty` URL → emitted as `schema:propertyID`; a SKOS concept scheme is unknown. |
+| `cdif:isStructuredBy` for files that need no key structure; Attribute and Dimension component roles | Croissant fields have no role/structure concept. |
+| `cdif:usesConcept` (concept reference; `cdif:uses` in CDIF 1.1) | Croissant has only `equivalentProperty` URL → emitted as `schema:propertyID`; a SKOS concept scheme is unknown. |
 
 ## Pass-through Properties
 

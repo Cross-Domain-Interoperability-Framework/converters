@@ -740,7 +740,7 @@ def tf_featurecatalogue(values, ctx):
             ("unitCode", unit_code), ("unitText", unit_text if unit_text != uom else "")) if x)
         prop = ctx["doc"].resolve(next(iter(as_list(v.get("schema:propertyID"))), ""))
         prop_code = (text(prop.get("@id")) or field(prop, "schema:value")) if isinstance(prop, dict) else text(prop)
-        dtype = field(v, "cdif:hasIntendedDataType") or field(v, "cdi:intendedDataType")
+        dtype = field(v, "cdif:hasIntendedDataType")
         attrs.append(E("gfc:carrierOfCharacteristics", E("gfc:FC_FeatureAttribute",
             E("gfc:constrainedBy", E("gfc:FC_Constraint", E("gfc:description", cs(facets)))) if facets else None,
             E("gfc:memberName", name),
@@ -801,7 +801,7 @@ def tf_transfer(values, ctx):
         scheme = url.split(":", 1)[0].lower()
         protocol = scheme if scheme in ("https", "http", "ftp") else "https"
         desc = field(d, "schema:description")
-        charset = field(d, "cdi:characterSet") or field(d, "cdif:characterSet")
+        charset = field(d, "cdif:characterSet") or field(d, "cdif:characterSet")
         if charset:
             desc = (desc + " " if desc else "") + "[characterSet: %s]" % charset
         parts = [p for p in (ctx["doc"].resolve(x) for x in as_list(d.get("schema:hasPart")))

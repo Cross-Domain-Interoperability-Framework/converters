@@ -570,7 +570,7 @@ def tf_variables(values, ctx):
             unit = _unit(a)
             if unit:
                 var["schema:unitText"] = unit
-            var["cdi:hasIntendedDataType"] = _xsd(a)
+            var["cdif:hasIntendedDataType"] = _xsd(a)
             out.append(var)
     return out
 
@@ -596,7 +596,7 @@ def tf_datatable(values, ctx):
         delimited = phys.find("dataFormat/textFormat/simpleDelimited") if phys is not None else None
         if delimited is not None:
             fd = _delimiter(delimited.findtext("fieldDelimiter") or "")
-            dist["cdi:isDelimited"] = True
+            dist["cdif:isDelimited"] = True
             if fd:
                 dist["csvw:delimiter"] = fd
                 fmt = {",": "text/csv", "\t": "text/tab-separated-values"}.get(fd)
@@ -614,7 +614,7 @@ def tf_datatable(values, ctx):
             if name:
                 mappings.append({"@type": ["cdif:PhysicalMapping"], "cdif:index": j,
                                  "cdif:physicalDataType": _xsd(a),
-                                 "cdif:formats_InstanceVariable": {"@id": _var_id(ctx, i, name)}})
+                                 "cdif:formatsInstanceVariable": {"@id": _var_id(ctx, i, name)}})
         if mappings:
             dist["cdif:hasPhysicalMapping"] = mappings
         out.append(dist)

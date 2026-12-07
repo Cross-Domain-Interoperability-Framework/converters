@@ -14,10 +14,10 @@ profile) typed components; Croissant uses `RecordSet`/`Field` with extract pipel
 
 > **Schema versions.** The converters target **Croissant 1.1** and the current
 > **`cdif:` CDIF schema** (`https://w3id.org/cdif/`): `cdif:hasPhysicalMapping`,
-> single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formats_InstanceVariable`,
-> `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:has_PrimaryKey` (legacy `cdif:hasPrimaryKey` also read). The Croissant→CDIF inverse accepts Croissant
+> single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formatsInstanceVariable`,
+> `cdif:usesConcept` (CDIF 1.1 `cdif:uses` is also read), `cdif:hasPrimaryKey` (legacy `cdif:hasPrimaryKey` also read). The Croissant→CDIF inverse accepts Croissant
 > **1.0 or 1.1** on input. Legacy `cdi:hasPhysicalMapping` / `cdi:hasValueDomain`
-> / `cdi:locator` / `cdi:hasIndex` forms are no longer produced or read.
+> / `cdif:locator` / `cdi:hasIndex` forms are no longer produced or read.
 
 ## Files
 
@@ -117,12 +117,12 @@ list. The converter:
 - Maps Croissant `isBasedOn` sources → `prov:wasDerivedFrom`
   (`schema:CreativeWork` entries, or bare `@id` references for string sources)
 - Generates `schema:variableMeasured` (`cdi:InstanceVariable`) + per-file
-  `cdif:hasPhysicalMapping` entries (`cdif:index`, `cdif:formats_InstanceVariable`,
+  `cdif:hasPhysicalMapping` entries (`cdif:index`, `cdif:formatsInstanceVariable`,
   `cdif:physicalDataType`) from `cr:RecordSet` / `cr:Field`
-- Maps `cr:RecordSet.key` → a `cdif:PrimaryKey`: dataset-level `cdif:has_PrimaryKey` for a
-  single table, `cdif:has_PrimaryKey` on each table's data structure for several
+- Maps `cr:RecordSet.key` → a `cdif:PrimaryKey`: dataset-level `cdif:hasPrimaryKey` for a
+  single table, `cdif:hasPrimaryKey` on each table's data structure for several
 - Maps `cr:Field.references` → `cdif:ForeignKey` on a `cdi:WideDataStructure`
-  (`cdi:isStructuredBy` on both files; see
+  (`cdif:isStructuredBy` on both files; see
   [CroissantToCDIF.md](CroissantToCDIF.md#data-structure-and-foreign-keys))
 - Emits the current `schema:subjectOf` catalog-record shape:
   `schema:additionalType: [{"@id": "dcat:CatalogRecord"}]` — an **IRI reference**, not a
@@ -181,12 +181,12 @@ pip install mlcroissant          # optional, for validating Croissant output
 - **`cdi:TabularTextDataSet` + `cdif:hasPhysicalMapping`** → `cr:RecordSet` with
   `cr:Field` entries (`source.extract.column`). The RecordSet `@id` is kept
   distinct from the source FileObject `@id` (else JSON-LD merges the nodes).
-- **`cdif:has_PrimaryKey`** (data structure), else dataset-level **`cdif:has_PrimaryKey`** (or legacy `cdif:hasPrimaryKey`) →
+- **`cdif:hasPrimaryKey`** (data structure), else dataset-level **`cdif:hasPrimaryKey`** (or legacy `cdif:hasPrimaryKey`) →
   `cr:RecordSet.key`.
 - **Data types** map with the variable's logical type preferred over the
   mapping's storage token (`xsd:decimal`/`Numeric` → `sc:Float`, etc.).
-- **`schema:propertyID` / `cdif:uses_Concept`** (or CDIF 1.1 `cdif:uses`) → `cr:Field.equivalentProperty`.
-- **`cdif:qualifies`** (formerly `cdi:qualifies`) is *not* mapped to `cr:Field.references` (it is
+- **`schema:propertyID` / `cdif:usesConcept`** (or CDIF 1.1 `cdif:uses`) → `cr:Field.equivalentProperty`.
+- **`cdif:qualifies`** (formerly `cdif:qualifies`) is *not* mapped to `cr:Field.references` (it is
   metadata-about-data, not a foreign key; the true FK analog is `cdif:ForeignKey`).
 
 CDIF properties with no Croissant equivalent (`prov:*`, `dqv:*`,
@@ -195,7 +195,7 @@ CDIF properties with no Croissant equivalent (`prov:*`, `dqv:*`,
 verbatim with their prefixes added to `@context`; Croissant consumers ignore them.
 
 See [`CDIFtoCroissant.md`](CDIFtoCroissant.md) for the complete mapping including
-the Data Structure profile (`cdi:isStructuredBy`, component roles, PrimaryKey /
+the Data Structure profile (`cdif:isStructuredBy`, component roles, PrimaryKey /
 ForeignKey, RepresentedVariable).
 
 ## Example corpus (`croissantExamples/`)

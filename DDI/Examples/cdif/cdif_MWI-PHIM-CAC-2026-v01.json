@@ -113,7 +113,7 @@
             "Participant ID"
           ],
           "schema:name": "Participant_ID",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -130,9 +130,9 @@
             "Age of Participant"
           ],
           "schema:name": "Age_of_Participant",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Age_of_Participant/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -147,7 +147,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Age_of_Participant/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -157,28 +157,28 @@
                 "@id": "#var/Age_of_Participant"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Age_of_Participant/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -187,28 +187,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 50,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 50,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -216,15 +216,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 42,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 42,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -232,15 +232,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 45,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 45,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -248,15 +248,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 42,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 42,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -264,15 +264,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/5"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 20,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 20,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -280,15 +280,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/6"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 17,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 17,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -296,15 +296,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/1/7"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 24,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 24,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -327,9 +327,9 @@
             "Sex"
           ],
           "schema:name": "Sex",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Sex/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -344,7 +344,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Sex/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -354,28 +354,28 @@
                 "@id": "#var/Sex"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Sex/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -384,28 +384,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/2/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 127,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 127,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -413,15 +413,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/2/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 111,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 111,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -429,15 +429,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/2/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 2,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 2,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -460,9 +460,9 @@
             "District"
           ],
           "schema:name": "District",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/District/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -477,7 +477,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/District/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -487,28 +487,28 @@
                 "@id": "#var/District"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/District/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -517,28 +517,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/3/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 78,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 78,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -546,15 +546,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/3/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 26,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 26,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -562,15 +562,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/3/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 18,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 18,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -578,15 +578,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/3/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 118,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 118,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -609,9 +609,9 @@
             "Participant Type"
           ],
           "schema:name": "Participant_Type",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Participant_Type/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -626,7 +626,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Participant_Type/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -636,28 +636,28 @@
                 "@id": "#var/Participant_Type"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Participant_Type/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -666,28 +666,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/4/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 85,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 85,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -695,15 +695,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/4/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 155,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 155,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -726,9 +726,9 @@
             "Marital Status"
           ],
           "schema:name": "Marital_Status",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Marital_Status/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -743,7 +743,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Marital_Status/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -753,28 +753,28 @@
                 "@id": "#var/Marital_Status"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Marital_Status/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -783,28 +783,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/5/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 104,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 104,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -812,15 +812,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/5/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 115,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 115,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -828,15 +828,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/5/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 20,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 20,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -859,9 +859,9 @@
             "Employment Status"
           ],
           "schema:name": "Employment_Status",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Employment_Status/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -876,7 +876,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Employment_Status/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -886,28 +886,28 @@
                 "@id": "#var/Employment_Status"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Employment_Status/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -916,28 +916,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/6/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 9,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 9,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -945,15 +945,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/6/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 21,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 21,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -961,15 +961,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/6/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 39,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 39,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -977,15 +977,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/6/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 46,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 46,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -993,15 +993,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/6/5"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 125,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 125,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1024,7 +1024,7 @@
             "Date of Admission"
           ],
           "schema:name": "Date_of_Admission",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1041,7 +1041,7 @@
             "Residential Location (Traditional Authority)"
           ],
           "schema:name": "Residential_LocationTraditional",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1058,7 +1058,7 @@
             "location"
           ],
           "schema:name": "location",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1075,7 +1075,7 @@
             "Latitude"
           ],
           "schema:name": "location_latitude",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1092,7 +1092,7 @@
             "Longitude"
           ],
           "schema:name": "location_longitude",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1109,7 +1109,7 @@
             "Altitude"
           ],
           "schema:name": "location_altitude",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1126,7 +1126,7 @@
             "Location precision"
           ],
           "schema:name": "location_precision",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1143,9 +1143,9 @@
             "Vaccine Status"
           ],
           "schema:name": "Vaccine_Status",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Vaccine_Status/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1160,7 +1160,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Vaccine_Status/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -1170,28 +1170,28 @@
                 "@id": "#var/Vaccine_Status"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Vaccine_Status/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -1200,28 +1200,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/7/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 2,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 2,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1229,15 +1229,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/7/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 135,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 135,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1245,15 +1245,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/7/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 103,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 103,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1276,9 +1276,9 @@
             "Time to Presentation"
           ],
           "schema:name": "Time_to_Presentation",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Time_to_Presentation/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1293,7 +1293,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Time_to_Presentation/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -1303,28 +1303,28 @@
                 "@id": "#var/Time_to_Presentation"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Time_to_Presentation/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -1333,28 +1333,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 240,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 240,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/8/"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 2,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 2,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1362,15 +1362,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/8/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 16,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 16,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1378,15 +1378,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/8/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 58,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 58,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1394,15 +1394,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/8/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 115,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 115,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1410,15 +1410,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/8/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 49,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 49,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1441,7 +1441,7 @@
             "Diagnosis"
           ],
           "schema:name": "Diagnosis",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -1458,9 +1458,9 @@
             "Status on Arrival"
           ],
           "schema:name": "Status_on_Arrival",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Status_on_Arrival/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1475,7 +1475,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Status_on_Arrival/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -1485,28 +1485,28 @@
                 "@id": "#var/Status_on_Arrival"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Status_on_Arrival/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -1515,28 +1515,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/9/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 70,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 70,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1544,15 +1544,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/9/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 169,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 169,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1575,9 +1575,9 @@
             "HIV Status"
           ],
           "schema:name": "HIV_Status",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/HIV_Status/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1592,7 +1592,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/HIV_Status/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -1602,28 +1602,28 @@
                 "@id": "#var/HIV_Status"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/HIV_Status/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -1632,28 +1632,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/10/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 12,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 12,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1661,15 +1661,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/10/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 3,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 3,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1677,15 +1677,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/10/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 0,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 0,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1693,15 +1693,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/10/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 224,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 224,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1724,9 +1724,9 @@
             "Hydration Status"
           ],
           "schema:name": "Hydration_Status",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Hydration_Status/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1741,7 +1741,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Hydration_Status/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -1751,28 +1751,28 @@
                 "@id": "#var/Hydration_Status"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Hydration_Status/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -1781,28 +1781,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/11/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 9,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 9,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1810,15 +1810,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/11/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 90,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 90,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1826,15 +1826,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/11/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 135,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 135,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -1842,15 +1842,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/11/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 5,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 5,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1873,9 +1873,9 @@
             "Vital Signs"
           ],
           "schema:name": "Vital_Signs",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Vital_Signs/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1890,7 +1890,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Vital_Signs/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -1900,28 +1900,28 @@
                 "@id": "#var/Vital_Signs"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Vital_Signs/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -1930,28 +1930,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/12/"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 239,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 239,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -1974,9 +1974,9 @@
             "Fluid Management"
           ],
           "schema:name": "Fluid_Management",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Fluid_Management/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -1991,7 +1991,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Fluid_Management/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -2001,28 +2001,28 @@
                 "@id": "#var/Fluid_Management"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Fluid_Management/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -2031,28 +2031,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/13/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 193,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 193,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -2060,15 +2060,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/13/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 46,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 46,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -2091,9 +2091,9 @@
             "Antibiotic Management"
           ],
           "schema:name": "Antibiotic_Management",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Antibiotic_Management/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -2108,7 +2108,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Antibiotic_Management/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -2118,28 +2118,28 @@
                 "@id": "#var/Antibiotic_Management"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Antibiotic_Management/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -2148,28 +2148,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/14/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 16,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 16,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -2177,15 +2177,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/14/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 223,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 223,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -2208,7 +2208,7 @@
             "Other Comorbidity"
           ],
           "schema:name": "Other_Comorbidity",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2225,9 +2225,9 @@
             "Outcome"
           ],
           "schema:name": "Outcome",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Outcome/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -2242,7 +2242,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Outcome/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -2252,28 +2252,28 @@
                 "@id": "#var/Outcome"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Outcome/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -2282,28 +2282,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/15/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 152,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 152,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -2311,15 +2311,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/15/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 87,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 87,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -2342,9 +2342,9 @@
             "Time in ward"
           ],
           "schema:name": "Time_in_ward",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
-          "cdi:takesSubstantiveValuesFrom": {
+          "cdif:takesSubstantiveValuesFrom": {
             "@id": "#var/Time_in_ward/valueDomain/substantive",
             "@type": [
               "cdif:SubstantiveValueDomain"
@@ -2359,7 +2359,7 @@
               }
             }
           },
-          "cdif:isDescribedBy_StatisticsCollection": {
+          "cdif:isDescribedByStatisticsCollection": {
             "@id": "#var/Time_in_ward/statistics",
             "@type": [
               "cdi:StatisticsCollection"
@@ -2369,28 +2369,28 @@
                 "@id": "#var/Time_in_ward"
               }
             ],
-            "cdif:has_Statistics": [
+            "cdif:hasStatistics": [
               {
                 "@id": "#var/Time_in_ward/stats/count",
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "count",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "count",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "MissingOnly",
-                    "cdi:content": 0,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "MissingOnly",
+                    "cdif:content": 0,
+                    "cdif:typeOfNumericValue": "decimal"
                   },
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               },
@@ -2399,28 +2399,28 @@
                 "@type": [
                   "cdi:Statistics"
                 ],
-                "cdi:typeOfStatistic": "frequency",
-                "cdi:statistic": [
+                "cdif:typeOfStatistic": "frequency",
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "Total",
-                    "cdi:content": 239,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "Total",
+                    "cdif:content": 239,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ],
-                "cdif:has_CategoryStatistics": [
+                "cdif:hasCategoryStatistics": [
                   {
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/16/1"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 19,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 19,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -2428,15 +2428,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/16/2"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 87,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 87,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -2444,15 +2444,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/16/3"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 103,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 103,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   },
@@ -2460,15 +2460,15 @@
                     "@type": [
                       "cdi:CategoryStatistics"
                     ],
-                    "cdi:for": {
+                    "cdif:for": {
                       "@id": "#codelist/16/4"
                     },
-                    "cdi:typeOfStatistic": "frequency",
-                    "cdi:statistic": [
+                    "cdif:typeOfStatistic": "frequency",
+                    "cdif:statistic": [
                       {
-                        "cdi:computationBase": "ValidOnly",
-                        "cdi:content": 30,
-                        "cdi:typeOfNumericValue": "decimal"
+                        "cdif:computationBase": "ValidOnly",
+                        "cdif:content": 30,
+                        "cdif:typeOfNumericValue": "decimal"
                       }
                     ]
                   }
@@ -2491,7 +2491,7 @@
             "Time of Discharge"
           ],
           "schema:name": "Time_of_Discharge",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2508,7 +2508,7 @@
             "Primary cause of death"
           ],
           "schema:name": "Primary_COD",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2525,7 +2525,7 @@
             "Other cause of Death"
           ],
           "schema:name": "Other_COD",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2542,7 +2542,7 @@
             "Time of Death"
           ],
           "schema:name": "Time_of_Death",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2559,7 +2559,7 @@
             "_uuid"
           ],
           "schema:name": "uuid",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2576,7 +2576,7 @@
             "_submitted_by"
           ],
           "schema:name": "submitted_by",
-          "cdi:hasIntendedDataType": "xsd:string",
+          "cdif:hasIntendedDataType": "xsd:string",
           "cdif:role": "Attribute",
           "cdif:qualifies": {
             "@id": "http://www.opengis.net/def/nil/OGC/0/missing"
@@ -2611,7 +2611,7 @@
           "schema:additionalType": [
             "Nesstar 200801"
           ],
-          "cdi:isDelimited": true,
+          "cdif:isDelimited": true,
           "cdif:hasPhysicalMapping": [
             {
               "@type": [
@@ -2619,7 +2619,7 @@
               ],
               "cdif:index": 0,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Participant_ID"
               }
             },
@@ -2629,7 +2629,7 @@
               ],
               "cdif:index": 1,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Age_of_Participant"
               }
             },
@@ -2639,7 +2639,7 @@
               ],
               "cdif:index": 2,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Sex"
               }
             },
@@ -2649,7 +2649,7 @@
               ],
               "cdif:index": 3,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/District"
               }
             },
@@ -2659,7 +2659,7 @@
               ],
               "cdif:index": 4,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Participant_Type"
               }
             },
@@ -2669,7 +2669,7 @@
               ],
               "cdif:index": 5,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Marital_Status"
               }
             },
@@ -2679,7 +2679,7 @@
               ],
               "cdif:index": 6,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Employment_Status"
               }
             },
@@ -2689,7 +2689,7 @@
               ],
               "cdif:index": 7,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Date_of_Admission"
               }
             },
@@ -2699,7 +2699,7 @@
               ],
               "cdif:index": 8,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Residential_LocationTraditional"
               }
             },
@@ -2709,7 +2709,7 @@
               ],
               "cdif:index": 9,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/location"
               }
             },
@@ -2719,7 +2719,7 @@
               ],
               "cdif:index": 10,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/location_latitude"
               }
             },
@@ -2729,7 +2729,7 @@
               ],
               "cdif:index": 11,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/location_longitude"
               }
             },
@@ -2739,7 +2739,7 @@
               ],
               "cdif:index": 12,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/location_altitude"
               }
             },
@@ -2749,7 +2749,7 @@
               ],
               "cdif:index": 13,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/location_precision"
               }
             },
@@ -2759,7 +2759,7 @@
               ],
               "cdif:index": 14,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Vaccine_Status"
               }
             },
@@ -2769,7 +2769,7 @@
               ],
               "cdif:index": 15,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Time_to_Presentation"
               }
             },
@@ -2779,7 +2779,7 @@
               ],
               "cdif:index": 16,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Diagnosis"
               }
             },
@@ -2789,7 +2789,7 @@
               ],
               "cdif:index": 17,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Status_on_Arrival"
               }
             },
@@ -2799,7 +2799,7 @@
               ],
               "cdif:index": 18,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/HIV_Status"
               }
             },
@@ -2809,7 +2809,7 @@
               ],
               "cdif:index": 19,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Hydration_Status"
               }
             },
@@ -2819,7 +2819,7 @@
               ],
               "cdif:index": 20,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Vital_Signs"
               }
             },
@@ -2829,7 +2829,7 @@
               ],
               "cdif:index": 21,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Fluid_Management"
               }
             },
@@ -2839,7 +2839,7 @@
               ],
               "cdif:index": 22,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Antibiotic_Management"
               }
             },
@@ -2849,7 +2849,7 @@
               ],
               "cdif:index": 23,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Other_Comorbidity"
               }
             },
@@ -2859,7 +2859,7 @@
               ],
               "cdif:index": 24,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Outcome"
               }
             },
@@ -2869,7 +2869,7 @@
               ],
               "cdif:index": 25,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Time_in_ward"
               }
             },
@@ -2879,7 +2879,7 @@
               ],
               "cdif:index": 26,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Time_of_Discharge"
               }
             },
@@ -2889,7 +2889,7 @@
               ],
               "cdif:index": 27,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Primary_COD"
               }
             },
@@ -2899,7 +2899,7 @@
               ],
               "cdif:index": 28,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Other_COD"
               }
             },
@@ -2909,7 +2909,7 @@
               ],
               "cdif:index": 29,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/Time_of_Death"
               }
             },
@@ -2919,7 +2919,7 @@
               ],
               "cdif:index": 30,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/uuid"
               }
             },
@@ -2929,7 +2929,7 @@
               ],
               "cdif:index": 31,
               "cdif:physicalDataType": "xsd:string",
-              "cdif:formats_InstanceVariable": {
+              "cdif:formatsInstanceVariable": {
                 "@id": "#var/submitted_by"
               }
             }

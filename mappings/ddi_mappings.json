@@ -781,42 +781,42 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "cdi:CategoryStatistics",
       "object_label": "CategoryStatistics",
-      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedBy_StatisticsCollection.cdif:has_Statistics[*].cdif:has_CategoryStatistics[*]",
-      "comment": "DDI 2.5 <catStat>: Category-level statistical information such as frequencies, percentages, or crosstabulation results. | per-category count/frequency -> cdi:CategoryStatistics (cdi:for -> the concept; cdi:statistic.cdi:content -> the value; catStat@type=freq -> cdi:typeOfStatistic 'frequency')"
+      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*].cdif:hasCategoryStatistics[*]",
+      "comment": "DDI 2.5 <catStat>: Category-level statistical information such as frequencies, percentages, or crosstabulation results. | per-category count/frequency -> cdi:CategoryStatistics (cdif:for -> the concept; cdif:statistic.cdif:content -> the value; catStat@type=freq -> cdif:typeOfStatistic 'frequency')"
     },
     "ddicb:dataDscr.var.catgry@missing": {
       "predicate_id": "skos:closeMatch",
       "object_id": "cdif:SentinelValueDomain",
       "object_label": "SentinelValueDomain",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSentinelValuesFrom[*].cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*]",
-      "comment": "DDI 2.5 <catgry missing='Y'>: a category flagged as a missing / invalid value. | routes to the sentinel value domain rather than the substantive one: cdi:takesSentinelValuesFrom -> cdif:SentinelValueDomain -> EnumerationDomain concept; its <catStat> -> cdi:CategoryStatistics with cdi:computationBase MissingOnly"
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSentinelValuesFrom[*].cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*]",
+      "comment": "DDI 2.5 <catgry missing='Y'>: a category flagged as a missing / invalid value. | routes to the sentinel value domain rather than the substantive one: cdif:takesSentinelValuesFrom -> cdif:SentinelValueDomain -> EnumerationDomain concept; its <catStat> -> cdi:CategoryStatistics with cdif:computationBase MissingOnly"
     },
     "ddicb:dataDscr.var.catgry.catValu": {
       "predicate_id": "skos:closeMatch",
       "object_id": "skos:notation",
       "object_label": "notation",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*].skos:notation",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*].skos:notation",
       "comment": "DDI 2.5 <catValu>: The explicit response option (value) within a categorical variable. | category code -> skos:notation of the enumerated-value-domain concept (skos:Concept in the ConceptScheme referenced by cdif:EnumerationDomain)"
     },
     "ddicb:dataDscr.var.catgry.labl": {
       "predicate_id": "skos:closeMatch",
       "object_id": "skos:prefLabel",
       "object_label": "prefLabel",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*].skos:prefLabel",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*].skos:prefLabel",
       "comment": "DDI 2.5 <labl>: A short description or label for the parent element. | category label -> skos:prefLabel of the enumerated-value-domain concept"
     },
     "ddicb:dataDscr.var.catgry.txt": {
       "predicate_id": "skos:closeMatch",
       "object_id": "skos:definition",
       "object_label": "definition",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*].skos:definition",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*].skos:definition",
       "comment": "DDI 2.5 <txt>: Lengthier description of the parent element. | category description -> skos:definition of the enumerated-value-domain concept"
     },
     "ddicb:dataDscr.var.catgryGrp.catStat": {
       "predicate_id": "skos:closeMatch",
       "object_id": "cdi:CategoryStatistics",
       "object_label": "CategoryStatistics",
-      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedBy_StatisticsCollection.cdif:has_Statistics[*].cdif:has_CategoryStatistics[*]",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*].cdif:hasCategoryStatistics[*]",
       "comment": "DDI 2.5 <catStat>: Category-level statistical information such as frequencies, percentages, or crosstabulation results. | DDI Codebook: category-group statistics (e.g. frequency across grouped categories). | mapped -> category-group frequency/statistics -> cdi:CategoryStatistics in the variable's StatisticsCollection"
     },
     "ddicb:dataDscr.var.catgryGrp.labl": {
@@ -837,8 +837,8 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "skos:Concept",
       "object_label": "Concept",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*]",
-      "comment": "DDI 2.5 <catgry>: A category (response value) of a categorical variable. | the set of <catgry> defines an enumerated substantive value domain; each catgry -> a skos:Concept (also typed cdi:Category) in the ConceptScheme referenced by cdif:EnumerationDomain, reached via cdi:takesSubstantiveValuesFrom -> SubstantiveValueDomain -> cdif:takesValuesFrom -> cdif:EnumerationDomain -> cdif:references"
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.skos:hasTopConcept[*]",
+      "comment": "DDI 2.5 <catgry>: A category (response value) of a categorical variable. | the set of <catgry> defines an enumerated substantive value domain; each catgry -> a skos:Concept (also typed cdi:Category) in the ConceptScheme referenced by cdif:EnumerationDomain, reached via cdif:takesSubstantiveValuesFrom -> SubstantiveValueDomain -> cdif:takesValuesFrom -> cdif:EnumerationDomain -> cdif:references"
     },
     "ddicb:dataDscr.var.codInstr": {
       "predicate_id": "skos:closeMatch",
@@ -970,15 +970,15 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "cdif:references",
       "object_label": "references",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references",
       "comment": "DDI 2.5 <stdCatgry>: Standard category codes used in variables, such as industry, employment, or social class codes. | DDI Codebook: standard categories (a reference categorization) used by the variable | mapped -> standard/reference categorization the variable uses -> its substantive value domain references that shared skos:ConceptScheme code list via cdif:references (vs an inline catgry code list)"
     },
     "ddicb:dataDscr.var.sumStat": {
       "predicate_id": "skos:closeMatch",
       "object_id": "cdi:Statistics",
       "object_label": "Statistics",
-      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedBy_StatisticsCollection.cdif:has_Statistics[*]",
-      "comment": "DDI 2.5 <sumStat>: One or more statistical measures describing the responses to a particular variable. | summary statistics (vald/invd/mean/stdev/medn/mode, and min/max) -> cdi:Statistics in the variable's StatisticsCollection; sumStat@type -> cdi:typeOfStatistic, vald/invd -> cdi:statistic split by cdi:computationBase (ValidOnly/MissingOnly/Total). Complements the min/max -> schema:minValue/maxValue discovery mapping."
+      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*]",
+      "comment": "DDI 2.5 <sumStat>: One or more statistical measures describing the responses to a particular variable. | summary statistics (vald/invd/mean/stdev/medn/mode, and min/max) -> cdi:Statistics in the variable's StatisticsCollection; sumStat@type -> cdif:typeOfStatistic, vald/invd -> cdif:statistic split by cdif:computationBase (ValidOnly/MissingOnly/Total). Complements the min/max -> schema:minValue/maxValue discovery mapping."
     },
     "ddicb:dataDscr.var.TotlResp": {
       "predicate_id": "skos:closeMatch",
@@ -1248,9 +1248,9 @@
     },
     "ddicb:dataDscr.var.varFormat": {
       "predicate_id": "skos:closeMatch",
-      "object_id": "cdi:hasIntendedDataType",
+      "object_id": "cdif:hasIntendedDataType",
       "object_label": "hasIntendedDataType",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:hasIntendedDataType",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:hasIntendedDataType",
       "comment": "DDI 2.5 <varFormat>: The technical format of the variable in question. | mapped -> xsd type"
     },
     "ddicb:dataDscr.var.varFormat@type": {
@@ -1994,14 +1994,14 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "schema:publisher",
       "object_label": "publisher",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.schema:publisher",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.schema:publisher",
       "comment": "DDI 2.5 <codeListAgencyName>: Agency maintaining the code list. | DDI 2.5 (SDMX-aligned): name of the agency that maintains the controlled vocabulary/code list. | mapped -> controlled-vocabulary agency -> code-list schema:publisher"
     },
     "ddi:docDscr.controlledVocabUsed.codeListVersionID": {
       "predicate_id": "skos:closeMatch",
       "object_id": "schema:version",
       "object_label": "version",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.schema:version",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.schema:version",
       "comment": "DDI 2.5 <codeListVersionID>: Version of the code list. | DDI 2.5 (SDMX-aligned): version identifier of the controlled vocabulary/code list. | mapped -> controlled-vocabulary version -> code-list schema:version"
     },
     "ddi:docDscr.controlledVocabUsed.codeListURN": {
@@ -2015,28 +2015,28 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "schema:sameAs",
       "object_label": "sameAs",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.schema:sameAs",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references.schema:sameAs",
       "comment": "DDI 2.5 <codeListSchemeURN>: Identifies the code list scheme using a URN. | DDI 2.5 (SDMX-aligned): URN of the scheme/agency scheme that contains the code list. | mapped -> controlled-vocabulary scheme URN -> code-list schema:sameAs"
     },
     "ddi:docDscr.controlledVocabUsed.usage.selector": {
       "predicate_id": "skos:closeMatch",
       "object_id": "cdif:references",
       "object_label": "references",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references",
       "comment": "DDI 2.5 <selector>: Identifies a collection of elements in which a controlled vocabulary is used. | DDI 2.5: an XPath selector identifying where in the document the controlled vocabulary is applied | mapped -> XPath where the vocab is applied -> the value domain of the variable there references the code list via cdif:references"
     },
     "ddi:docDscr.controlledVocabUsed.usage.attribute": {
       "predicate_id": "skos:closeMatch",
       "object_id": "cdif:references",
       "object_label": "references",
-      "object_json_path": "$.schema:variableMeasured[*].cdi:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:takesSubstantiveValuesFrom.cdif:takesValuesFrom.cdif:references",
       "comment": "DDI 2.5 <attribute>: Identifies an attribute within the element(s) identified by the selector or specificElements in which the controlled vocabulary is used. | DDI 2.5: the attribute (at the selected location) to which the controlled vocabulary applies | mapped -> attribute the vocab applies to -> the referencing value domain (cdif:references)"
     },
     "ddi:dataDscr.nCube": {
       "predicate_id": "skos:closeMatch",
       "object_id": "cdi:DimensionalDataStructure",
       "object_label": "DimensionalDataStructure",
-      "object_json_path": "$.schema:distribution[*].cdi:isStructuredBy",
+      "object_json_path": "$.schema:distribution[*].cdif:isStructuredBy",
       "comment": "DDI 2.5 <nCube>: Describes the logical structure of an n-dimensional array for the markup of aggregate data. | aggregate data cube (2.5 only)"
     }
   },

@@ -78,7 +78,7 @@ the full set are catalogued in
 each variable's categories become an enumerated value domain referencing a
 shared, deduplicated `skos:ConceptScheme` code list (a sibling `@graph` node),
 missing categories become a sentinel value domain, and the summary /
-per-category statistics become a `cdif:isDescribedBy_StatisticsCollection`. The
+per-category statistics become a `cdif:isDescribedByStatisticsCollection`. The
 construction is documented once in
 [`../DDI/README.md`](../DDI/README.md#coded-variables--enumerated-value-domains--statistics)
 and applies identically here (the shared engine).
@@ -115,7 +115,7 @@ for only a few, hence few statistics; the MICS file carries both throughout.)
 
 - **JSON Schema:** each dataset validates 0-error against the
   `cdifDataDescription` profile, and every emitted code list validates against
-  the `cdifCodelist` profile; all `cdi:for` / `cdif:references` cross-references
+  the `cdifCodelist` profile; all `cdif:for` / `cdif:references` cross-references
   resolve within the `@graph`.
 - **SHACL** (`../validation/ShaclValidation/CDIF-Discovery-Shapes.ttl`): **0 violations**;
   warnings are advisory (per-variable `propertyID`/physical data type, contacts).

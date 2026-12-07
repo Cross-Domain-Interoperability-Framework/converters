@@ -14,10 +14,10 @@ the metadataBuildingBlocks ``cdifRepresentedVariable`` schema:
   InstanceVariable name / displayLabel / definition
                                   -> cdif:name / cdif:displayLabel / cdif:definition
   SubstantiveValueDomain recommendedDataType (xmlschema-2 spec anchor)
-                                  -> cdi:takesSubstantiveValuesFrom
+                                  -> cdif:takesSubstantiveValuesFrom
                                      cdif:SubstantiveValueDomain cdif:recommendedDataType (xsd:*)
   ValueAndConceptDescription classificationLevel
-                                  -> ... cdi:isDescribedBy cdi:classificationLevel
+                                  -> ... cdif:isDescribedBy cdif:classificationLevel
 
 The variable's physicalDataType describes the file, not the concept, so it is
 left on the InstanceVariable. Each RepresentedVariable's @id is
@@ -72,10 +72,10 @@ def represented_variable(iv, index, export_url):
         domain["cdif:recommendedDataType"] = ["xsd:" + dt[len(XSD_DOC):]]
     level = value(index.get(svd.get("isDescribedBy"), {}), "classificationLevel")
     if level:
-        domain["cdi:isDescribedBy"] = {"@type": ["cdi:ValueAndConceptDescription"],
-                                       "cdi:classificationLevel": level}
+        domain["cdif:isDescribedBy"] = {"@type": ["cdi:ValueAndConceptDescription"],
+                                       "cdif:classificationLevel": level}
     if len(domain) > 1:
-        rv["cdi:takesSubstantiveValuesFrom"] = domain
+        rv["cdif:takesSubstantiveValuesFrom"] = domain
     return rv
 
 

@@ -2,6 +2,7 @@
   "@context": [
     "https://w3id.org/ro/crate/1.2/context",
     {
+      "cdif": "https://w3id.org/cdif/",
       "dcterms": "http://purl.org/dc/terms/",
       "prov": "http://www.w3.org/ns/prov#",
       "dqv": "http://www.w3.org/ns/dqv#",
@@ -62,52 +63,52 @@
       "TabularTextDataSet": "cdi:TabularTextDataSet",
       "intendedDataType": "cdi:intendedDataType",
       "role": "cdi:role",
-      "describedUnitOfMeasure": "cdi:describedUnitOfMeasure",
-      "simpleUnitOfMeasure": "cdi:simpleUnitOfMeasure",
-      "unitOfMeasureKind": "cdi:unitOfMeasureKind",
+      "describedUnitOfMeasure": "cdif:describedUnitOfMeasure",
+      "simpleUnitOfMeasure": "cdif:simpleUnitOfMeasure",
+      "unitOfMeasureKind": "cdif:unitOfMeasureKind",
       "uses": {
         "@id": "cdi:uses",
         "@container": "@set"
       },
-      "characterSet": "cdi:characterSet",
+      "characterSet": "cdif:characterSet",
       "fileSize": "cdi:fileSize",
       "fileSizeUofM": "cdi:fileSizeUofM",
       "hasPhysicalMapping": {
         "@id": "cdi:hasPhysicalMapping",
         "@container": "@set"
       },
-      "decimalPositions": "cdi:decimalPositions",
-      "defaultValue": "cdi:defaultValue",
+      "decimalPositions": "cdif:decimalPositions",
+      "defaultValue": "cdif:defaultValue",
       "format": "cdi:format",
-      "isRequired": "cdi:isRequired",
-      "maximumLength": "cdi:maximumLength",
-      "minimumLength": "cdi:minimumLength",
-      "nullSequence": "cdi:nullSequence",
+      "isRequired": "cdif:isRequired",
+      "maximumLength": "cdif:maximumLength",
+      "minimumLength": "cdif:minimumLength",
+      "nullSequence": "cdif:nullSequence",
       "physicalDataType": "cdi:physicalDataType",
-      "scale": "cdi:scale",
+      "scale": "cdif:scale",
       "index": "cdi:index",
-      "locator": "cdi:locator",
+      "locator": "cdif:locator",
       "formats_InstanceVariable": {
         "@id": "cdi:formats_InstanceVariable",
         "@type": "@id"
       },
-      "arrayBase": "cdi:arrayBase",
-      "escapeCharacter": "cdi:escapeCharacter",
-      "headerIsCaseSensitive": "cdi:headerIsCaseSensitive",
-      "isDelimited": "cdi:isDelimited",
-      "isFixedWidth": "cdi:isFixedWidth",
-      "treatConsecutiveDelimitersAsOne": "cdi:treatConsecutiveDelimitersAsOne",
-      "defaultDecimalSeparator": "cdi:defaultDecimalSeparator",
+      "arrayBase": "cdif:arrayBase",
+      "escapeCharacter": "cdif:escapeCharacter",
+      "headerIsCaseSensitive": "cdif:headerIsCaseSensitive",
+      "isDelimited": "cdif:isDelimited",
+      "isFixedWidth": "cdif:isFixedWidth",
+      "treatConsecutiveDelimitersAsOne": "cdif:treatConsecutiveDelimitersAsOne",
+      "defaultDecimalSeparator": "cdif:defaultDecimalSeparator",
       "defaultDigitalGroupSeparator": "cdi:defaultDigitalGroupSeparator",
       "displayLabel": "cdi:displayLabel",
-      "length": "cdi:length",
+      "length": "cdif:length",
       "allowsDuplicates": "cdi:allowsDuplicates",
       "isStructuredBy": {
-        "@id": "cdi:isStructuredBy",
+        "@id": "cdif:isStructuredBy",
         "@type": "@id"
       },
       "has_DataStructureComponent": {
-        "@id": "cdi:has_DataStructureComponent",
+        "@id": "cdif:hasDataStructureComponent",
         "@container": "@set"
       },
       "isDefinedBy_InstanceVariable": {
@@ -124,7 +125,7 @@
       "IdentifierComponent": "cdi:IdentifierComponent",
       "MeasureComponent": "cdi:MeasureComponent",
       "ValueMapping": "cdi:ValueMapping",
-      "cdiIdentifier": "cdi:identifier",
+      "cdiIdentifier": "cdif:identifier",
       "cdiName": "cdi:name",
       "commentPrefix": "csvw:commentPrefix",
       "delimiter": "csvw:delimiter",
@@ -209,7 +210,7 @@
       "maximumLength": 15,
       "minimumLength": 15,
       "https://w3id.org/cdif/format": "decimal",
-      "https://w3id.org/cdif/formats_InstanceVariable": {
+      "https://w3id.org/cdif/formatsInstanceVariable": {
         "@id": "https://example.org/DV/se_na2so4_rt/iv/Column_1"
       },
       "https://w3id.org/cdif/index": 1,
@@ -221,7 +222,7 @@
       "maximumLength": 15,
       "minimumLength": 15,
       "https://w3id.org/cdif/format": "decimal",
-      "https://w3id.org/cdif/formats_InstanceVariable": {
+      "https://w3id.org/cdif/formatsInstanceVariable": {
         "@id": "https://example.org/DV/se_na2so4_rt/iv/Column_2"
       },
       "https://w3id.org/cdif/index": 2,
@@ -326,7 +327,7 @@
       "maximumLength": 15,
       "minimumLength": 15,
       "https://w3id.org/cdif/format": "decimal",
-      "https://w3id.org/cdif/formats_InstanceVariable": {
+      "https://w3id.org/cdif/formatsInstanceVariable": {
         "@id": "https://example.org/DV/se_na2so4_rt/iv/Column_3"
       },
       "https://w3id.org/cdif/index": 3,
@@ -431,12 +432,12 @@
         "DataDownload"
       ],
       "arrayBase": 1,
-      "cdi:commentPrefix": "#",
-      "cdi:hasHeader": true,
+      "cdif:commentPrefix": "#",
+      "cdif:hasHeader": true,
       "isDelimited": false,
       "isFixedWidth": true,
       "isStructuredBy": "https://example.org/struct/DV/se_na2so4_rt",
-      "cdi:skipInitialSpace": true,
+      "cdif:skipInitialSpace": true,
       "conformsTo": {
         "@id": "https://github.com/XraySpectroscopy/XAS-Data-Interchange/blob/master/specification/spec.md"
       },
@@ -464,7 +465,7 @@
       "maximumLength": 15,
       "minimumLength": 15,
       "https://w3id.org/cdif/format": "decimal",
-      "https://w3id.org/cdif/formats_InstanceVariable": {
+      "https://w3id.org/cdif/formatsInstanceVariable": {
         "@id": "https://example.org/DV/se_na2so4_rt/iv/Column_4"
       },
       "https://w3id.org/cdif/index": 4,
@@ -658,28 +659,28 @@
     {
       "@id": "https://example.org/struct/DV/se_na2so4_rt/comp/Column_1",
       "@type": "MeasureComponent",
-      "https://w3id.org/cdif/isDefinedBy_Variable": {
+      "https://w3id.org/cdif/isDefinedByRepresentedVariable": {
         "@id": "https://example.org/struct/DV/se_na2so4_rt/rv/Column_1"
       }
     },
     {
       "@id": "https://example.org/struct/DV/se_na2so4_rt/comp/Column_2",
       "@type": "MeasureComponent",
-      "https://w3id.org/cdif/isDefinedBy_Variable": {
+      "https://w3id.org/cdif/isDefinedByRepresentedVariable": {
         "@id": "https://example.org/struct/DV/se_na2so4_rt/rv/Column_2"
       }
     },
     {
       "@id": "https://example.org/struct/DV/se_na2so4_rt/comp/Column_3",
       "@type": "MeasureComponent",
-      "https://w3id.org/cdif/isDefinedBy_Variable": {
+      "https://w3id.org/cdif/isDefinedByRepresentedVariable": {
         "@id": "https://example.org/struct/DV/se_na2so4_rt/rv/Column_3"
       }
     },
     {
       "@id": "https://example.org/struct/DV/se_na2so4_rt/comp/Column_4",
       "@type": "MeasureComponent",
-      "https://w3id.org/cdif/isDefinedBy_Variable": {
+      "https://w3id.org/cdif/isDefinedByRepresentedVariable": {
         "@id": "https://example.org/struct/DV/se_na2so4_rt/rv/Column_4"
       }
     },

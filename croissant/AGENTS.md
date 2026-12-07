@@ -77,9 +77,9 @@ leave them in the Python.
 - **Croissant 1.1** (`http://mlcommons.org/croissant/1.1`) on output; inverse
   reads **1.0 or 1.1**.
 - Current **`cdif:` schema** (`https://w3id.org/cdif/`): `cdif:hasPhysicalMapping`,
-  single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formats_InstanceVariable`,
-  `cdif:uses_Concept` (CDIF 1.1 `cdif:uses` is also read), `cdif:has_PrimaryKey` (legacy `cdif:hasPrimaryKey` also read). Legacy `cdi:hasPhysicalMapping` /
-  `cdi:hasValueDomain` / `cdi:locator` / `cdi:hasIndex` are neither produced nor read.
+  single-valued `cdif:physicalDataType`, `cdif:index`, `cdif:formatsInstanceVariable`,
+  `cdif:usesConcept` (CDIF 1.1 `cdif:uses` is also read), `cdif:hasPrimaryKey` (legacy `cdif:hasPrimaryKey` also read). Legacy `cdi:hasPhysicalMapping` /
+  `cdi:hasValueDomain` / `cdif:locator` / `cdi:hasIndex` are neither produced nor read.
 
 ## Inverse converter (`ConvertFromCroissant.py`) — key invariants
 
@@ -105,7 +105,7 @@ leave them in the Python.
   `dqv:hasQualityMeasurement`, `schema:spatialCoverage/temporalCoverage`,
   `schema:measurementTechnique`, CSVW table blocks, or Data Structure component roles.
   Pass-through prefixes are merged into `@context` so anything hand-carried survives framing.
-- `cdif:qualifies` (formerly `cdi:qualifies`) is **not** a foreign key — never map it to `cr:Field.references`.
+- `cdif:qualifies` (formerly `cdif:qualifies`) is **not** a foreign key — never map it to `cr:Field.references`.
 
 ## Verifying a change
 

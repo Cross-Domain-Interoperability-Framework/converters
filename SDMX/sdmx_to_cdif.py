@@ -15,7 +15,7 @@ Each dataflow becomes one CDIF record:
     -> a cdi:InstanceVariable in schema:variableMeasured, whose cdif:role is
     Dimension, Measure or Attribute, whose propertyID is its concept, and
     whose codelist is an enumerated value domain referencing the codelist
-  * the DSD -> a cdi:DimensionalDataStructure, attached by cdi:isStructuredBy
+  * the DSD -> a cdi:DimensionalDataStructure, attached by cdif:isStructuredBy
     to the data distribution, with the dimensions as its key
 
 The table mappings/sdmx-to-cdif.sssom.tsv drives the conversion: each row names
@@ -526,7 +526,7 @@ def tf_variable(values, ctx):
         enum, text_type = _representation(comp, msg)
         if enum is not None:
             var["cdif:physicalDataType"] = "xsd:string"
-            var["cdi:takesSubstantiveValuesFrom"] = _value_domain(enum, ctx)
+            var["cdif:takesSubstantiveValuesFrom"] = _value_domain(enum, ctx)
         elif ln(comp) == "TimeDimension":
             var["cdif:physicalDataType"] = XSD_TYPES.get(text_type, text_type or
                                                          "ObservationalTimePeriod")
@@ -562,7 +562,7 @@ def _structure(dsd, ctx):
     out, key = [], []
     for comp in comps:
         node = {"@type": [COMPONENT_TYPES[ln(comp)]], "@id": urns[comp.get("id")],
-                "cdif:isDefinedBy_Variable": {"@id": base + comp.get("id")}}
+                "cdif:isDefinedByRepresentedVariable": {"@id": base + comp.get("id")}}
         if ln(comp) == "Attribute":
             rel = comp.find("str:AttributeRelationship", NS)
             targets = []
@@ -583,14 +583,14 @@ def _structure(dsd, ctx):
             key.append(comp)
     struct = {"@type": ["cdi:DimensionalDataStructure"],
               "@id": maintainable_urn(dsd, "datastructure", "DataStructure"),
-              "cdi:has_DataStructureComponent": out}
+              "cdif:hasDataStructureComponent": out}
     if key:
         key.sort(key=lambda c: int(c.get("position") or 10 ** 6))
-        struct["cdif:has_PrimaryKey"] = {
+        struct["cdif:hasPrimaryKey"] = {
             "@type": ["cdif:PrimaryKey"],
             "cdif:isComposedOf": [{"@type": ["cdi:ComponentPosition"],
-                                   "cdi:indexes": {"@id": base + c.get("id")},
-                                   "cdi:value": i}
+                                   "cdif:indexes": {"@id": base + c.get("id")},
+                                   "cdif:value": i}
                                   for i, c in enumerate(key, 1)]}
     return struct
 
@@ -609,7 +609,7 @@ def tf_distribution(values, ctx):
                                   "key in place of 'all', startPeriod/endPeriod, or an Accept "
                                   "header (e.g. application/vnd.sdmx.data+csv) to narrow or "
                                   "reformat it.",
-            "cdi:isStructuredBy": _structure(dsd, ctx)}
+            "cdif:isStructuredBy": _structure(dsd, ctx)}
 
 
 TRANSFORMS = {name[3:]: fn for name, fn in globals().items()

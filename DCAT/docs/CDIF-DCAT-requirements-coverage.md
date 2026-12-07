@@ -181,7 +181,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Not met | No summary-statistics vocabulary. |
-| CDIF | Met | `cdif:statistics` (cdifDataDescription) backed by cdifStatistics: `cdif:typeOfStatistic`, `cdi:computationBase`, `cdi:isWeighted`, `cdif:has_CategoryStatistics`. |
+| CDIF | Met | `cdif:statistics` (cdifDataDescription) backed by cdifStatistics: `cdif:typeOfStatistic`, `cdif:computationBase`, `cdif:isWeighted`, `cdif:hasCategoryStatistics`. |
 
 *Use cases: ID33*
 
@@ -262,7 +262,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Not met | Nothing describes instruments, observable properties, quantity kinds or dataset dimensions. |
-| CDIF | Met | `schema:variableMeasured` (propertyID, unitCode/unitText, measurementTechnique, min/max), `schema:measurementTechnique` at dataset level, cdifInstanceVariable / cdifRepresentedVariable (`cdi:measures`, `cdif:unitOfMeasureKind`, `cdif:uses_Concept`), cdifDataStructure dimension components, and the instrument building block. |
+| CDIF | Met | `schema:variableMeasured` (propertyID, unitCode/unitText, measurementTechnique, min/max), `schema:measurementTechnique` at dataset level, cdifInstanceVariable / cdifRepresentedVariable (`cdif:measures`, `cdif:unitOfMeasureKind`, `cdif:usesConcept`), cdifDataStructure dimension components, and the instrument building block. |
 
 *Use cases: ID33, ID37, ID46, ID7*
 
@@ -321,7 +321,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Partial | `dct:conformsTo` on Distribution, `dcat:endpointDescription` on DataService. No parameter, template or subsetting model. |
-| CDIF | Met | cdifDataStructure (`cdi:has_DataStructureComponent`), `cdif:hasPhysicalMapping`, cdifOpenApi (`oas:parameters`, `schema:urlTemplate`, `schema:potentialAction`) and `dcterms:conformsTo` on dataDownload. |
+| CDIF | Met | cdifDataStructure (`cdif:hasDataStructureComponent`), `cdif:hasPhysicalMapping`, cdifOpenApi (`oas:parameters`, `schema:urlTemplate`, `schema:potentialAction`) and `dcterms:conformsTo` on dataDownload. |
 
 *Use cases: ID17, ID22, ID33, ID6*
 
@@ -343,7 +343,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Not met | No container/list-vs-item construct. |
-| CDIF | Partial | cdifStructuredDataSet (`cdif:encoding`), cdifLocatorMapping (`cdi:locator` for XPath/JSONPath) and cdifTabularData container attributes describe structure, but list-vs-item is not an explicit axis. |
+| CDIF | Partial | cdifStructuredDataSet (`cdif:encoding`), cdifLocatorMapping (`cdif:locator` for XPath/JSONPath) and cdifTabularData container attributes describe structure, but list-vs-item is not an explicit axis. |
 
 *Use cases: ID18, ID51, ID6*
 
@@ -890,7 +890,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Partial | A Distribution need carry no identifier of its own. |
-| CDIF | Met | dataDownload carries `schema:contentUrl` and `spdx:checksum`; cdifDataFingerprint adds `cdi:typeOfFingerprint`, `cdi:algorithmSpecification`, `cdi:value`. |
+| CDIF | Met | dataDownload carries `schema:contentUrl` and `spdx:checksum`; cdifDataFingerprint adds `cdif:typeOfFingerprint`, `cdif:algorithmSpecification`, `cdif:value`. |
 
 *Use cases: ID44*
 

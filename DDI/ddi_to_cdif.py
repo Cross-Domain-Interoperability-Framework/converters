@@ -130,7 +130,7 @@ def enrich(doc, fetch_file_meta_flag=False, fetch_headers_flag=False):
                     m = {"cdif:index": idx, "schema:name": col,
                          "cdif:physicalDataType": dtype}
                     if vid:
-                        m["cdif:formats_InstanceVariable"] = {"@id": vid}
+                        m["cdif:formatsInstanceVariable"] = {"@id": vid}
                     mappings.append(m)
                 dist["cdif:hasPhysicalMapping"] = mappings
                 notes.append("physical mappings for %s (%d columns)"

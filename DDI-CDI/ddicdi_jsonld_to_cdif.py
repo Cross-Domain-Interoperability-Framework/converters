@@ -29,7 +29,7 @@ indexed by its ``@id`` and references are followed by id, the same way
     recordCount -> countRows, variable count -> countColumns
   TextMapping + PhysicalMappingPosition       -> cdif:hasPhysicalMapping
                                                  (cdif:TextMapping)
-  WideDataStructure + components + positions  -> cdi:isStructuredBy
+  WideDataStructure + components + positions  -> cdif:isStructuredBy
 
 Out of scope: DataPoint / DataPointPosition / InstanceValue (a sample of the
 data values) - CDIF is a metadata framework.
@@ -99,7 +99,7 @@ def build_variable(iv, roles, index):
             vm["cdif:physicalDataType"] = {"@id": dt}
         level = value(index.get(svd.get("isDescribedBy")), "classificationLevel")
         if level:
-            vm["cdi:classificationLevel"] = level
+            vm["cdif:classificationLevel"] = level
     return vm
 
 
@@ -128,14 +128,14 @@ def build_data_structure(objects, index):
         node = {"@type": ["cdi:" + comp["@type"]], "@id": cid}
         var = comp.get("isDefinedBy_RepresentedVariable")
         if var:
-            node["cdif:isDefinedBy_Variable"] = {"@id": var}
+            node["cdif:isDefinedByRepresentedVariable"] = {"@id": var}
         components.append(node)
     node = {"@type": ["cdi:" + struct["@type"]], "@id": struct["@id"]}
     if components:
-        node["cdi:has_DataStructureComponent"] = components
+        node["cdif:hasDataStructureComponent"] = components
     pk = struct.get("has_PrimaryKey")
     if pk:
-        node["cdif:has_PrimaryKey"] = {"@id": pk}
+        node["cdif:hasPrimaryKey"] = {"@id": pk}
     return node
 
 
@@ -143,7 +143,7 @@ def build_physical_mappings(objects, index):
     """TextMapping -> cdif:TextMapping, ordered by PhysicalMappingPosition.
 
     The export gives every column the same nullSequence list (its own default
-    set of null tokens); cdi:nullSequence takes a single string, so it is not
+    set of null tokens); cdif:nullSequence takes a single string, so it is not
     carried over.
     """
     order = position_map(objects, "PhysicalMappingPosition")
@@ -161,9 +161,9 @@ def build_physical_mappings(objects, index):
             entry["cdif:physicalDataType"] = pdt
         for key in ("minimumLength", "maximumLength"):
             if key in tm:
-                entry["cdi:" + key] = tm[key]
+                entry["cdif:" + key] = tm[key]
         if tm.get("formats"):
-            entry["cdif:formats_InstanceVariable"] = {"@id": tm["formats"]}
+            entry["cdif:formatsInstanceVariable"] = {"@id": tm["formats"]}
         mappings.append(entry)
     mappings.sort(key=lambda m: m.get("cdif:index", 1_000_000))
     return mappings
@@ -202,7 +202,7 @@ def build_distribution(header, objects, index, nvars):
         for key in ("isDelimited", "isFixedWidth", "delimiter", "hasHeader",
                     "headerRowCount"):
             if key in ttd:
-                dist["cdi:" + key] = ttd[key]
+                dist["cdif:" + key] = ttd[key]
         counts = []
         if "recordCount" in ttd:
             counts.append(count_property("countRows", "caseQuantity",
@@ -213,12 +213,12 @@ def build_distribution(header, objects, index, nvars):
             dist["schema:additionalProperty"] = counts
 
     # The structure needs no extra @type: data_structure asks only for a
-    # DataDownload with cdi:isStructuredBy. cdi:StructuredDataSet would be wrong
+    # DataDownload with cdif:isStructuredBy. cdi:StructuredDataSet would be wrong
     # here -- in CDIF it marks a hierarchical (XML/JSON) file whose mappings are
     # LocatorMappings, not a delimited file with TextMappings.
     structure = build_data_structure(objects, index)
     if structure is not None:
-        dist["cdi:isStructuredBy"] = structure
+        dist["cdif:isStructuredBy"] = structure
     mappings = build_physical_mappings(objects, index)
     if mappings:
         dist["cdif:hasPhysicalMapping"] = mappings

@@ -45,37 +45,37 @@ schema:potentialAction	potentialAction	schema:DataDownload	skos:closeMatch				un
 schema:serviceType	serviceType	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant does not describe services.
 schema:termsOfService	termsOfService	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant does not describe services.
 cdif:hasPhysicalMapping	hasPhysicalMapping	schema:DataDownload	skos:narrowMatch	cr:source	source	$.recordSet[*].field[*].source	mapping	semapv:ManualMappingCuration	The column a variable is read from becomes the field's source extract.
-cdif:has_PrimaryKey	has_PrimaryKey	schema:DataDownload	skos:closeMatch	cr:key	key	$.recordSet[*].key	key	semapv:ManualMappingCuration	Dataset-level primary key, inline or by @id reference; used for a file whose data structure states no key of its own. Renamed from cdif:hasPrimaryKey on 2026-12-01 (both spellings are read).
-cdif:has_PrimaryKey	has_PrimaryKey	cdi:WideDataStructure	skos:closeMatch	cr:key	key	$.recordSet[*].key	key	semapv:ManualMappingCuration	The primary key of one file's data structure (Wide, Long or Dimensional); becomes that RecordSet's key when all its variables are fields of the file.
+cdif:hasPrimaryKey	has_PrimaryKey	schema:DataDownload	skos:closeMatch	cr:key	key	$.recordSet[*].key	key	semapv:ManualMappingCuration	Dataset-level primary key, inline or by @id reference; used for a file whose data structure states no key of its own. Renamed from cdif:hasPrimaryKey on 2026-12-01 (both spellings are read).
+cdif:hasPrimaryKey	has_PrimaryKey	cdi:WideDataStructure	skos:closeMatch	cr:key	key	$.recordSet[*].key	key	semapv:ManualMappingCuration	The primary key of one file's data structure (Wide, Long or Dimensional); becomes that RecordSet's key when all its variables are fields of the file.
 cdif:encoding	encoding	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:delimiter	delimiter	schema:DataDownload	skos:closeMatch	cr:separator	separator	$.recordSet[*].field[*].source.extract.separator	text	semapv:ManualMappingCuration	The only CSV dialect property Croissant carries.
-cdi:hasHeader	hasHeader	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:isDelimited	isDelimited	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:quoteCharacter	quoteCharacter	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:characterSet	characterSet	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:headerRowCount	headerRowCount	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:skipRows	skipRows	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:lineTerminator	lineTerminator	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:escapeCharacter	escapeCharacter	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:commentPrefix	commentPrefix	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:trim	trim	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
-cdi:nullSequence	nullSequence	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:delimiter	delimiter	schema:DataDownload	skos:closeMatch	cr:separator	separator	$.recordSet[*].field[*].source.extract.separator	text	semapv:ManualMappingCuration	The only CSV dialect property Croissant carries.
+cdif:hasHeader	hasHeader	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:isDelimited	isDelimited	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:quoteCharacter	quoteCharacter	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:characterSet	characterSet	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:headerRowCount	headerRowCount	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:skipRows	skipRows	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:lineTerminator	lineTerminator	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:escapeCharacter	escapeCharacter	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:commentPrefix	commentPrefix	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:trim	trim	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
+cdif:nullSequence	nullSequence	schema:DataDownload	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no CSV dialect description.
 schema:name	name	cdi:InstanceVariable	skos:exactMatch	sc:name	name	$.recordSet[*].field[*].name	text	semapv:ManualMappingCuration	
 schema:description	description	cdi:InstanceVariable	skos:exactMatch	sc:description	description	$.recordSet[*].field[*].description	text	semapv:ManualMappingCuration	Croissant requires a description on a field; the name is reused when CDIF gives none.
 cdif:physicalDataType	physicalDataType	cdi:InstanceVariable	skos:closeMatch	cr:dataType	dataType	$.recordSet[*].field[*].dataType	datatype	semapv:ManualMappingCuration	An xsd: type becomes Croissant's sc:Float / sc:Integer / sc:Date / sc:Boolean / sc:Text.
-cdi:hasIntendedDataType	hasIntendedDataType	cdi:InstanceVariable	skos:closeMatch	cr:dataType	dataType	$.recordSet[*].field[*].dataType	datatype	semapv:ManualMappingCuration	Used when cdif:physicalDataType is absent.
+cdif:hasIntendedDataType	hasIntendedDataType	cdi:InstanceVariable	skos:closeMatch	cr:dataType	dataType	$.recordSet[*].field[*].dataType	datatype	semapv:ManualMappingCuration	Used when cdif:physicalDataType is absent.
 schema:propertyID	propertyID	cdi:InstanceVariable	skos:closeMatch	sc:sameAs	sameAs	$.recordSet[*].field[*].sameAs	iri	semapv:ManualMappingCuration	A variable aligned to an external property; Croissant expresses this as sameAs on the field.
-cdif:qualifies	qualifies	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	NOT a foreign key, and not mapped. cdif:qualifies (cdi:qualifies until metadataBuildingBlocks 25378b9baf) says a variable is metadata ABOUT another variable, not that its values reference them; the FK analog is cdif:has_ForeignKey on the data structure. Mapping it to cr:references was wrong twice over -- wrong correspondence, and it crashed mlcroissant. No code ever emitted it.
+cdif:qualifies	qualifies	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	NOT a foreign key, and not mapped. cdif:qualifies (cdif:qualifies until metadataBuildingBlocks 25378b9baf) says a variable is metadata ABOUT another variable, not that its values reference them; the FK analog is cdif:hasForeignKey on the data structure. Mapping it to cr:references was wrong twice over -- wrong correspondence, and it crashed mlcroissant. No code ever emitted it.
 schema:alternateName	alternateName	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant fields carry one name.
 schema:unitText	unitText	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no unit vocabulary.
 schema:unitCode	unitCode	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no unit vocabulary.
 schema:minValue	minValue	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant carries no value range.
 schema:maxValue	maxValue	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant carries no value range.
 cdif:role	role	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant has no component-role vocabulary.
-cdif:isDescribedBy_StatisticsCollection	statistics	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant carries no summary statistics.
-cdi:takesSubstantiveValuesFrom	takesSubstantiveValuesFrom	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	An enumerated value domain has no Croissant equivalent; the codes are lost.
-cdi:takesSentinelValuesFrom	takesSentinelValuesFrom	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Missing-value codes have no Croissant equivalent.
-cdif:uses_Concept	uses_Concept	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	No Croissant equivalent.
+cdif:isDescribedByStatisticsCollection	statistics	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant carries no summary statistics.
+cdif:takesSubstantiveValuesFrom	takesSubstantiveValuesFrom	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	An enumerated value domain has no Croissant equivalent; the codes are lost.
+cdif:takesSentinelValuesFrom	takesSentinelValuesFrom	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Missing-value codes have no Croissant equivalent.
+cdif:usesConcept	uses_Concept	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	No Croissant equivalent.
 cdif:definition	definition	cdi:InstanceVariable	skos:closeMatch	sc:description	description	$.recordSet[*].field[*].description	text	semapv:ManualMappingCuration	Appended to the field description when both are present.
 schema:measurementTechnique	measurementTechnique	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	No Croissant equivalent.
 schema:name	name	schema:Person	skos:exactMatch	sc:name	name		agent-part	semapv:ManualMappingCuration	Consumed by the agent transform.
@@ -89,4 +89,4 @@ schema:url	url	schema:Organization	skos:exactMatch	sc:url	url		agent-part	semapv
 schema:includedInDataCatalog	includedInDataCatalog	schema:Dataset	skos:exactMatch	sc:includedInDataCatalog	includedInDataCatalog	$.includedInDataCatalog	catalog	semapv:ManualMappingCuration	CDIF puts this on the catalog record; Croissant has it on the dataset. Older CDIF records carry it at the root, and it is read from either.
 schema:citeAs	citeAs	schema:Dataset	skos:exactMatch	cr:citeAs	citeAs	$.citeAs	text	semapv:ManualMappingCuration	Not a CDIF property -- it appears in records made before ConvertFromCroissant was corrected to send citeAs to dcterms:bibliographicCitation. Carried back so those records do not lose it.
 cdif:statistics	statistics	cdi:InstanceVariable	skos:closeMatch				unmapped	semapv:ManualMappingCuration	Croissant carries no summary statistics.
-cdif:has_ForeignKey	has_ForeignKey	cdi:WideDataStructure	skos:closeMatch	cr:references	references	$.recordSet[*].field[*].references	unmapped	semapv:ManualMappingCuration	The real foreign-key correspondence. CDIF carries it on a Wide or Dimensional data structure (cdif:ForeignKey: cdif:isComposedOf the local variables, cdif:references_PrimaryKey the target cdif:PrimaryKey); Croissant flattens it to field-to-field. NOT emitted: ConvertToCroissant reads nothing at data-structure level, so the row records the correspondence and the gap.
+cdif:hasForeignKey	has_ForeignKey	cdi:WideDataStructure	skos:closeMatch	cr:references	references	$.recordSet[*].field[*].references	unmapped	semapv:ManualMappingCuration	The real foreign-key correspondence. CDIF carries it on a Wide or Dimensional data structure (cdif:ForeignKey: cdif:isComposedOf the local variables, cdif:references the target cdif:PrimaryKey); Croissant flattens it to field-to-field. NOT emitted: ConvertToCroissant reads nothing at data-structure level, so the row records the correspondence and the gap.
