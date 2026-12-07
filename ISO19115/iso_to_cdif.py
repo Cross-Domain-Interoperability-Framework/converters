@@ -124,6 +124,7 @@ CDIF_CONTEXT = {
 }
 OPTIONAL_PREFIXES = {
     "geosparql": "http://www.opengis.net/ont/geosparql#",
+    "sf": "http://www.opengis.net/ont/sf#",
     "dde": "https://www.ddeworld.org/resource/",
 }
 ARRAY_TARGETS = {
@@ -588,8 +589,8 @@ def _place(name=None, geo=None, wkt=None, description=None):
         p["schema:geo"] = geo
     if wkt:
         p["geosparql:hasGeometry"] = {
-            "@type": ["geosparql:Geometry"],
-            "geosparql:asWKT": {"@type": ["geosparql:wktLiteral"], "@value": wkt}}
+            "@type": ["sf:Polygon"],   # every WKT built here is a POLYGON
+            "geosparql:asWKT": {"@type": "geosparql:wktLiteral", "@value": wkt}}
     return p
 
 

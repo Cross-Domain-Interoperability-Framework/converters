@@ -69,6 +69,7 @@ CDIF_CONTEXT = {
 # Declared only when the record uses them.
 OPTIONAL_PREFIXES = {
     "geosparql": "http://www.opengis.net/ont/geosparql#",
+    "sf": "http://www.opengis.net/ont/sf#",
     "ummc": "https://cdn.earthdata.nasa.gov/umm/collection/v1.18.6#",
 }
 
@@ -301,7 +302,7 @@ def tf_doi(values, ctx):
     if not doi:
         return None
     return {"@type": ["schema:PropertyValue"],
-            "schema:propertyID": "https://registry.identifiers.org/registry/doi",
+            "schema:propertyID": {"@id": "https://registry.identifiers.org/registry/doi"},
             "schema:value": "doi:" + doi,
             "schema:url": _doi_url(ctx["umm"])}
 
@@ -495,8 +496,8 @@ def tf_ummvar(values, ctx):
         if v.get("Definition"):
             pv["schema:description"] = v["Definition"]
         if v.get("StandardName"):
-            pv["schema:propertyID"] = ("http://vocab.nerc.ac.uk/standard_name/%s/"
-                                       % v["StandardName"])
+            pv["schema:propertyID"] = {"@id": "http://vocab.nerc.ac.uk/standard_name/%s/"
+                                       % v["StandardName"]}
         if v.get("Units") and not _is_placeholder(v["Units"]):
             pv["schema:unitText"] = v["Units"]
         # ValidRanges are in stored (packed) units, as CF valid_range is; with
@@ -531,7 +532,7 @@ def tf_variable(values, ctx):
                   "schema:description": "GCMD science keyword: " + " > ".join(path)}
             uri = ctx["kms"](path[-1], "sciencekeywords")
             if uri:
-                pv["schema:propertyID"] = uri
+                pv["schema:propertyID"] = {"@id": uri}
             out.append(pv)
     return out
 
@@ -634,8 +635,8 @@ def _place(name=None, geo=None, wkt=None):
         p["schema:geo"] = geo
     if wkt:
         p["geosparql:hasGeometry"] = {
-            "@type": ["geosparql:Geometry"],
-            "geosparql:asWKT": {"@type": ["geosparql:wktLiteral"], "@value": wkt}}
+            "@type": ["sf:Polygon"],   # every WKT built here is a POLYGON
+            "geosparql:asWKT": {"@type": "geosparql:wktLiteral", "@value": wkt}}
     return p
 
 
