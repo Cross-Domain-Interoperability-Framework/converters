@@ -405,10 +405,10 @@ def tf_rowcount(values, ctx):
 
 
 def tf_primarykey(values, ctx):
-    """rowIdentifierColumnId -> a cdif:Key on that column's variable."""
+    """rowIdentifierColumnId -> a cdif:PrimaryKey on that column's variable."""
     for col in _columns(ctx["view"]):
         if col.get("id") in values:
-            return {"@type": ["cdif:Key"], "cdif:isComposedOf": [
+            return {"@type": ["cdif:PrimaryKey"], "cdif:isComposedOf": [
                 {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": _var_id(col)},
                  "cdi:value": 1}]}
     return None

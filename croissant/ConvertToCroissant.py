@@ -558,7 +558,7 @@ def _node_index(node, index=None):
 
 
 def _key_variable_ids(key, index):
-    """Variable @ids of a cdif:Key (inline or by reference), in key order.
+    """Variable @ids of a cdif:PrimaryKey (inline or by reference), in key order.
 
     cdif:isComposedOf holds cdi:ComponentPosition wrappers; records written
     before ConvertFromCroissant was corrected hold bare variable references.

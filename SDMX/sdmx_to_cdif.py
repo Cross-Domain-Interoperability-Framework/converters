@@ -587,7 +587,7 @@ def _structure(dsd, ctx):
     if key:
         key.sort(key=lambda c: int(c.get("position") or 10 ** 6))
         struct["cdif:has_PrimaryKey"] = {
-            "@type": ["cdif:Key"],
+            "@type": ["cdif:PrimaryKey"],
             "cdif:isComposedOf": [{"@type": ["cdi:ComponentPosition"],
                                    "cdi:indexes": {"@id": base + c.get("id")},
                                    "cdi:value": i}

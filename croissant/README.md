@@ -119,7 +119,7 @@ list. The converter:
 - Generates `schema:variableMeasured` (`cdi:InstanceVariable`) + per-file
   `cdif:hasPhysicalMapping` entries (`cdif:index`, `cdif:formats_InstanceVariable`,
   `cdif:physicalDataType`) from `cr:RecordSet` / `cr:Field`
-- Maps `cr:RecordSet.key` → a `cdif:Key`: dataset-level `cdif:has_PrimaryKey` for a
+- Maps `cr:RecordSet.key` → a `cdif:PrimaryKey`: dataset-level `cdif:has_PrimaryKey` for a
   single table, `cdif:has_PrimaryKey` on each table's data structure for several
 - Maps `cr:Field.references` → `cdif:ForeignKey` on a `cdi:WideDataStructure`
   (`cdi:isStructuredBy` on both files; see

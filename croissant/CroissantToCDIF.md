@@ -165,7 +165,7 @@ collects the components as `schema:MediaObject`s.
 | `cr:Field.dataType` | `cdif:physicalDataType` (single value) + `cdi:hasIntendedDataType` (IRI) on the variable, and `cdif:physicalDataType` on the mapping | Reverse-mapped via the table below |
 | `cr:Field.description` | `schema:description` on the InstanceVariable | Direct |
 | `cr:Field.equivalentProperty` (URL) | `schema:propertyID` on the InstanceVariable | Direct |
-| `cr:RecordSet.key` | `cdif:Key` / `cdif:isComposedOf`, as `cdif:has_PrimaryKey` | See [Primary key](#primary-key) |
+| `cr:RecordSet.key` | `cdif:PrimaryKey` / `cdif:isComposedOf`, as `cdif:has_PrimaryKey` | See [Primary key](#primary-key) |
 | `cr:Field.references` | `cdif:ForeignKey` on a `cdi:WideDataStructure` | See [Data structure and foreign keys](#data-structure-and-foreign-keys) |
 
 ### Data type mapping (inverse)
@@ -215,7 +215,7 @@ is the variable name and the `cdif:index` ordinal.
 ### Primary key
 
 `cr:RecordSet.key` (a single `{"@id": …}` or a list) is resolved to the key
-fields' InstanceVariable `@id`s and written as a `cdif:Key`: one
+fields' InstanceVariable `@id`s and written as a `cdif:PrimaryKey`: one
 `cdi:ComponentPosition` per field, in key order. Where it goes depends on the
 number of tables (RecordSets with file-backed fields):
 
@@ -228,7 +228,7 @@ number of tables (RecordSets with file-backed fields):
 
 ```json
 "cdif:has_PrimaryKey": {
-  "@type": ["cdif:Key"],
+  "@type": ["cdif:PrimaryKey"],
   "cdif:isComposedOf": [
     {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#patientid"}, "cdi:value": 1},
     {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#measurename"}, "cdi:value": 2}
@@ -252,7 +252,7 @@ The structure is a `cdi:WideDataStructure` (a Croissant table is wide).
 | Part of the structure | Source |
 |-----------------------|--------|
 | `cdi:has_DataStructureComponent` | One component per variable of the file: `cdi:IdentifierComponent` for a key field, `cdi:MeasureComponent` for every other field, foreign key columns included. Each names its variable with `cdif:isDefinedBy_Variable` |
-| `cdif:has_PrimaryKey` | The file's key as a `cdif:Key` with an `@id`; `cdif:isComposedOf` holds one `cdi:ComponentPosition` (`cdi:indexes`, `cdi:value`) per key field |
+| `cdif:has_PrimaryKey` | The file's key as a `cdif:PrimaryKey` with an `@id`; `cdif:isComposedOf` holds one `cdi:ComponentPosition` (`cdi:indexes`, `cdi:value`) per key field |
 | `cdif:has_ForeignKey` | One `cdif:ForeignKey` per referencing field: `cdif:isComposedOf` (that variable, position 1) and `cdif:references_PrimaryKey` (the target key's `@id`) |
 
 ```json
@@ -263,7 +263,7 @@ The structure is a `cdi:WideDataStructure` (a Croissant table is wide).
     {"@type": ["cdi:MeasureComponent"], "cdif:isDefinedBy_Variable": {"@id": "#movieid"}}
   ],
   "cdif:has_PrimaryKey": {
-    "@type": ["cdif:Key"],
+    "@type": ["cdif:PrimaryKey"],
     "@id": "#userid-primarykey",
     "cdif:isComposedOf": [
       {"@type": ["cdi:ComponentPosition"], "cdi:indexes": {"@id": "#userid"}, "cdi:value": 1}

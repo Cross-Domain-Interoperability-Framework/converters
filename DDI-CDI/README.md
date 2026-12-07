@@ -121,7 +121,7 @@ encoded in the sibling **`ucmism2m`** project
 | `WideDataStructure` / `LongDataStructure` / `DimensionalDataStructure` | `cdi:isStructuredBy` → `cdi:<X>DataStructure` on the distribution (no extra `@type`: `cdi:StructuredDataSet` marks a hierarchical XML/JSON file in CDIF) |
 | `DataStructure_has_DataStructureComponent` → `Identifier`/`Measure`/`Dimension`/`AttributeComponent` | `cdi:has_DataStructureComponent` → `cdi:<Component>` |
 | `DataStructureComponent_isDefinedBy_RepresentedVariable` | `cdif:isDefinedBy_Variable` → `{@id}` of the variable |
-| `DataStructure_has_PrimaryKey` → `PrimaryKeyComponent` → component → variable | `cdif:has_PrimaryKey` → inline `cdif:Key` (`cdif:isComposedOf` → `cdi:ComponentPosition` with `cdi:indexes` the variable, `cdi:value` its 1-based position) |
+| `DataStructure_has_PrimaryKey` → `PrimaryKeyComponent` → component → variable | `cdif:has_PrimaryKey` → inline `cdif:PrimaryKey` (`cdif:isComposedOf` → `cdi:ComponentPosition` with `cdi:indexes` the variable, `cdi:value` its 1-based position) |
 
 `detect_conformance` now adds **`data_structure/2.0`** to the declared profiles.
 

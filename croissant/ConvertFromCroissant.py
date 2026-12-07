@@ -1223,8 +1223,8 @@ def _primary_key_id(variables):
 
 
 def _key_node(variables):
-    """A cdif:Key over these variables, in order."""
-    return {"@type": ["cdif:Key"],
+    """A cdif:PrimaryKey over these variables, in order."""
+    return {"@type": ["cdif:PrimaryKey"],
             "cdif:isComposedOf": [_component_position(var_id, position)
                                   for position, var_id in enumerate(variables, 1)]}
 
@@ -1293,7 +1293,7 @@ def _convert_data_structures(record_sets_by_file, columns, verbose=False):
     that field's. CDIF states it on the data structure, and the target is a key
     rather than a field: cdif:has_ForeignKey holds a cdif:ForeignKey whose
     cdif:isComposedOf lists the referencing variable and whose
-    cdif:references_PrimaryKey names a cdif:Key. So both ends need a structure
+    cdif:references_PrimaryKey names a cdif:PrimaryKey. So both ends need a structure
     -- the referencing file, and the referenced one, whose structure holds that
     key as cdif:has_PrimaryKey. In a dataset of several tables a declared key
     has no other place either (see _convert_primary_key), so every keyed file

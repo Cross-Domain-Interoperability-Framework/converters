@@ -349,12 +349,12 @@ def build_data_structure(objects, index):
 
 
 def build_primary_key(pk, index):
-    """Map a DDI-CDI PrimaryKey to an inline cdif:Key (cdif:has_PrimaryKey takes
+    """Map a DDI-CDI PrimaryKey to an inline cdif:PrimaryKey (cdif:has_PrimaryKey takes
     the Key itself, not a reference to it).
 
     DDI-CDI:  PrimaryKey isComposedOf -> PrimaryKeyComponent correspondsTo ->
               DataStructureComponent isDefinedBy_RepresentedVariable -> variable
-    CDIF:     cdif:Key { cdif:isComposedOf: [ cdi:ComponentPosition
+    CDIF:     cdif:PrimaryKey { cdif:isComposedOf: [ cdi:ComponentPosition
                   { cdi:indexes: {@id: variable}, cdi:value: 1-based position } ] }
 
     Positions follow the order of the PrimaryKeyComponents in the source.
@@ -375,7 +375,7 @@ def build_primary_key(pk, index):
                               "cdi:value": len(positions) + 1})
     if not positions:
         return None
-    return {"@type": ["cdif:Key"], "@id": as_id(object_id(pk)),
+    return {"@type": ["cdif:PrimaryKey"], "@id": as_id(object_id(pk)),
             "cdif:isComposedOf": positions}
 
 

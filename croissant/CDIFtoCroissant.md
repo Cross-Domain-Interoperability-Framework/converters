@@ -114,7 +114,7 @@ Croissant requires `contentUrl`, `encodingFormat`, and `sha256`/`md5` on every `
 | `cdi:TabularTextDataSet` distribution + `cdif:hasPhysicalMapping` | `cr:RecordSet` | Both describe structured tabular data |
 | `cdi:InstanceVariable` (item of `schema:variableMeasured`) | `cr:Field` | Both describe a named data element with type and description |
 | `cdif:hasPhysicalMapping[]` entry (`cdif:index`, `cdif:formats_InstanceVariable`) | `cr:Field.source.extract.column` | Connects a variable to its physical column (ordinal `cdif:index`, link `cdif:formats_InstanceVariable`) |
-| `cdif:has_PrimaryKey` (data structure or dataset; legacy `cdif:hasPrimaryKey` also read) → `cdif:Key` / `cdif:isComposedOf` | `cr:RecordSet.key` | The key variables map to the RecordSet's key field `@id`s |
+| `cdif:has_PrimaryKey` (data structure or dataset; legacy `cdif:hasPrimaryKey` also read) → `cdif:PrimaryKey` / `cdif:isComposedOf` | `cr:RecordSet.key` | The key variables map to the RecordSet's key field `@id`s |
 
 ### RecordSet generation
 
