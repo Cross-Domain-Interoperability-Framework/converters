@@ -20,7 +20,7 @@ cdi:InstanceVariable), so the document is not claimed as data_description.
 
 By default the source ETL `about` action (its object/instrument/result) is also
 mapped to a cdifProv `prov:wasGeneratedBy` activity and the document additionally
-declares cdifProvenance (https://w3id.org/cdif/provenance/2.0). Disable with
+declares cdifProvenance (https://w3id.org/cdif/provenance/1.0). Disable with
 `--no-provenance`.
 
 Usage:
@@ -44,7 +44,7 @@ SRC_RAW = "https://raw.githubusercontent.com/OHDSI/gaiaCatalog/main/datastore/da
 
 CDIF_CORE = "https://w3id.org/cdif/core/2.0"
 CDIF_DISCOVERY = "https://w3id.org/cdif/discovery/2.0"
-CDIF_PROVENANCE = "https://w3id.org/cdif/provenance/2.0"
+CDIF_PROVENANCE = "https://w3id.org/cdif/provenance/1.0"
 WIKIDATA_SOFTWARE = "https://www.wikidata.org/entity/Q7397"   # kind term for schema:instrument software
 
 # CDIF-standard placeholder for "license not stated" (OGC nil value).
