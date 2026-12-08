@@ -316,7 +316,7 @@ def build_data_structure(objects, index):
     DDI-CDI:  <WideDataStructure> has DataStructure_has_DataStructureComponent ->
               <MeasureComponent> isDefinedBy_RepresentedVariable -> <InstanceVariable>
     CDIF:     cdi:<X>DataStructure { cdif:hasDataStructureComponent: [
-                  cdi:<Component> { cdif:isDefinedByRepresentedVariable: {@id: var} } ] }
+                  cdi:<Component> { cdif:isDefinedByVariable: {@id: var} } ] }
     """
     struct = next((o for o in objects if local(o) in STRUCTURE_TYPES), None)
     if struct is None:
@@ -333,7 +333,7 @@ def build_data_structure(objects, index):
         var_id = ref_target(
             child(cobj, "DataStructureComponent_isDefinedBy_RepresentedVariable"))
         if var_id:
-            comp["cdif:isDefinedByRepresentedVariable"] = {"@id": as_id(var_id)}
+            comp["cdif:isDefinedByVariable"] = {"@id": as_id(var_id)}
         components.append(comp)
 
     node = {"@type": ["cdi:" + stype], "@id": as_id(object_id(struct))}

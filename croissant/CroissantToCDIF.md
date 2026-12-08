@@ -251,7 +251,7 @@ The structure is a `cdi:WideDataStructure` (a Croissant table is wide).
 
 | Part of the structure | Source |
 |-----------------------|--------|
-| `cdif:hasDataStructureComponent` | One component per variable of the file: `cdi:IdentifierComponent` for a key field, `cdi:MeasureComponent` for every other field, foreign key columns included. Each names its variable with `cdif:isDefinedByRepresentedVariable` |
+| `cdif:hasDataStructureComponent` | One component per variable of the file: `cdi:IdentifierComponent` for a key field, `cdi:MeasureComponent` for every other field, foreign key columns included. Each names its variable with `cdif:isDefinedByVariable` |
 | `cdif:hasPrimaryKey` | The file's key as a `cdif:PrimaryKey` with an `@id`; `cdif:isComposedOf` holds one `cdi:ComponentPosition` (`cdif:indexes`, `cdif:value`) per key field |
 | `cdif:hasForeignKey` | One `cdif:ForeignKey` per referencing field: `cdif:isComposedOf` (that variable, position 1) and `cdif:references` (the target key's `@id`) |
 
@@ -259,8 +259,8 @@ The structure is a `cdi:WideDataStructure` (a Croissant table is wide).
 "cdif:isStructuredBy": {
   "@type": ["cdi:WideDataStructure"],
   "cdif:hasDataStructureComponent": [
-    {"@type": ["cdi:IdentifierComponent"], "cdif:isDefinedByRepresentedVariable": {"@id": "#userid"}},
-    {"@type": ["cdi:MeasureComponent"], "cdif:isDefinedByRepresentedVariable": {"@id": "#movieid"}}
+    {"@type": ["cdi:IdentifierComponent"], "cdif:isDefinedByVariable": {"@id": "#userid"}},
+    {"@type": ["cdi:MeasureComponent"], "cdif:isDefinedByVariable": {"@id": "#movieid"}}
   ],
   "cdif:hasPrimaryKey": {
     "@type": ["cdif:PrimaryKey"],

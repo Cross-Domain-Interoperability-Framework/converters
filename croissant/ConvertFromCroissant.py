@@ -1390,7 +1390,7 @@ def _convert_data_structures(record_sets_by_file, columns, verbose=False):
             "cdif:hasDataStructureComponent": [{
                 "@type": ["cdi:IdentifierComponent" if column[3] in identifiers
                           else "cdi:MeasureComponent"],
-                "cdif:isDefinedByRepresentedVariable": {"@id": column[3]},
+                "cdif:isDefinedByVariable": {"@id": column[3]},
             } for column in columns if column[0] == fid],
         }
         key = primary.get(fid) or (file_keys[0] if file_keys else None)

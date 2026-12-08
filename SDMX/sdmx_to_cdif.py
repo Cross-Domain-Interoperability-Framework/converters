@@ -562,7 +562,7 @@ def _structure(dsd, ctx):
     out, key = [], []
     for comp in comps:
         node = {"@type": [COMPONENT_TYPES[ln(comp)]], "@id": urns[comp.get("id")],
-                "cdif:isDefinedByRepresentedVariable": {"@id": base + comp.get("id")}}
+                "cdif:isDefinedByVariable": {"@id": base + comp.get("id")}}
         if ln(comp) == "Attribute":
             rel = comp.find("str:AttributeRelationship", NS)
             targets = []
