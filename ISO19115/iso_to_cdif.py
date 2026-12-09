@@ -976,7 +976,7 @@ def tf_distribution(values, ctx):
                 "@type": ["schema:WebAPI"],
                 "schema:name": name or "%s service" % kind,
                 "schema:serviceType": proto or kind,
-                "schema:termsOfService": "not specified",
+                "schema:termsOfService": ["not specified"],
                 "schema:potentialAction": [{
                     "@type": ["schema:Action"],
                     "schema:name": name or "access",
@@ -1392,7 +1392,7 @@ def convert_iso_to_cdif(xml, rows=None, detect=True, catalog=None):
                 "schema:target": {"@type": ["schema:EntryPoint"], "schema:urlTemplate": NIL}}]
             changes.append("schema:potentialAction sentinel (no operations)")
         if not doc.get("schema:termsOfService"):
-            doc["schema:termsOfService"] = "not specified"
+            doc["schema:termsOfService"] = ["not specified"]
 
     # --- what CDIF requires and ISO may not supply --------------------------------
     if not doc.get("schema:name"):
