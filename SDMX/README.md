@@ -50,7 +50,7 @@ python SDMX/sdmx_to_cdif.py structure.xml -o out/ --endpoint https://registry.sd
 - An attribute `cdif:qualifies` the first dimension it is attached to, else the primary measure.
 
 **Structure.** The distribution is the data query `{endpoint}data/{agency},{id},{version}/all`, a `schema:DataDownload` in SDMX-ML. Its `cdif:isStructuredBy` is the DSD as a `cdi:DimensionalDataStructure`:
-- Each component is defined by its variable (`cdif:isDefinedByVariable`).
+- Each component is defined by its variable (`cdif:isDefinedByRepresentedVariable`).
 - Each attribute component qualifies the components it is attached to.
 - `cdif:hasPrimaryKey` is the dimensions in key order, which is the SDMX series key plus the time period.
 
