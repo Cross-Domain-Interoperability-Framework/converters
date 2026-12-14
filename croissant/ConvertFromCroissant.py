@@ -36,6 +36,7 @@ import json
 import os
 import sys
 import argparse
+import base64
 import re
 from copy import deepcopy
 from pathlib import Path
@@ -273,6 +274,30 @@ def croissant_curie(key, context=None):
 
 def _t_text(value, src, rule, out):
     return value if value not in (None, "", []) else None
+
+
+def _t_citation(value, src, rule, out):
+    """A cited work -> a schema:LinkRole, the shape CDIF's relatedLink takes.
+
+    Only a citation that gives a web address can be a link: its url, its @id,
+    or a name that is itself an address. One that gives none is not carried.
+    """
+    links = []
+    for item in value if isinstance(value, list) else [value]:
+        if isinstance(item, str):
+            item = {"name": item}
+        name = item.get("name")
+        url = next((u for u in (item.get("url"), item.get("@id"), name)
+                    if isinstance(u, str) and u.startswith(("http://", "https://"))), None)
+        if not url:
+            continue
+        target = {"@type": ["schema:EntryPoint"], "schema:url": url}
+        if isinstance(name, str) and name != url:
+            target["schema:name"] = name
+        links.append({"@type": ["schema:LinkRole"],
+                      "schema:linkRelationship": "schema:citation",
+                      "schema:target": target})
+    return links or None
 
 
 def _t_iri(value, src, rule, out):
@@ -615,6 +640,22 @@ def _parse_content_size(size_str):
     return text
 
 
+def _hex_digest(value, nbytes):
+    """The digest in hexadecimal, as spdx:checksumValue requires.
+
+    Kaggle writes its MD5 in base64. A value that is not hexadecimal and
+    decodes to a digest of the right length is the same digest re-encoded.
+    """
+    if isinstance(value, str) and not re.fullmatch(r"[0-9a-fA-F]+", value):
+        try:
+            raw = base64.b64decode(value, validate=True)
+        except ValueError:
+            return value
+        if len(raw) == nbytes:
+            return raw.hex()
+    return value
+
+
 def _convert_checksum(fobj):
     """Croissant sha256/md5 -> CDIF spdx:checksum dict, drop nil placeholder."""
     sha = fobj.get("sha256")
@@ -622,14 +663,14 @@ def _convert_checksum(fobj):
         return {
             "@type": ["spdx:Checksum"],
             "spdx:algorithm": "SHA256",
-            "spdx:checksumValue": sha,
+            "spdx:checksumValue": _hex_digest(sha, 32),
         }
     md5 = fobj.get("md5")
     if md5:
         return {
             "@type": ["spdx:Checksum"],
             "spdx:algorithm": "MD5",
-            "spdx:checksumValue": md5,
+            "spdx:checksumValue": _hex_digest(md5, 16),
         }
     return None
 
@@ -1467,6 +1508,7 @@ CROISSANT_TO_CDIF = _engine.MappingSet(
     transforms={
         "structural": _t_structural, "agent-part": _t_agent_part, "passthrough": _t_passthrough,
         "": _t_text, "text": _t_text, "iri": _t_iri, "idref": _t_idref,
+        "citation": _t_citation,
         "date": _t_date, "list": _t_list, "langcode": _t_langcode,
         "identifier": _t_identifier, "license": _t_license,
         "derived": _t_derived, "agent": _t_agent, "funding": _t_funding,
