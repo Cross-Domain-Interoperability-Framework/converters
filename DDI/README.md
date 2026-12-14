@@ -124,7 +124,7 @@ resolve to **core + discovery + data_description**).
 | `var[@intrvl]` | `cdif:role`: `contin` → Measure, `discrete` → Attribute. An Attribute must name what it qualifies (`cdif:qualifies`, formerly `cdif:qualifies`); DDI Codebook does not say, so it is the OGC nil "missing" IRI |
 | `var/catgry` (`catValu`/`labl`) | enumerated value domain → `cdif:takesSubstantiveValuesFrom` → `cdif:EnumerationDomain` → `cdif:references` a shared `skos:ConceptScheme` code list |
 | `var/catgry[@missing]` | `cdif:takesSentinelValuesFrom` → `cdif:SentinelValueDomain` |
-| `var/sumStat`, `var/catgry/catStat` | `cdif:isDescribedByStatisticsCollection` → `cdi:Statistics` (count/min/max, split by `cdif:computationBase`) + `cdi:CategoryStatistics` |
+| `var/sumStat`, `var/catgry/catStat` | `cdif:isDescribedByStatisticsCollection` → `cdi:Statistics` (count/min/max, split by `cdif:computationBase`) + `cdi:CategoryStatistics`, all members of the collection's `cdif:hasStatistics` |
 | `var/sumStat[@type=min\|max]` | also `schema:minValue` / `schema:maxValue` |
 | `fileDscr` (+`fileName`,`dimensns`) | `schema:distribution` (`schema:DataDownload`) |
 | `fileTxt/fileType` | MIME types (e.g. Dataverse's `text/tab-separated-values`) → `schema:encodingFormat`; anything else (e.g. Nesstar's `Nesstar 200801`) → `schema:additionalType`. Both arrays |
@@ -197,7 +197,8 @@ fully emitted:
   `cdif:computationBase`), `minimum`, `maximum`, `mean`, `standardDeviation`,
   `median`, `mode`; and one `cdi:CategoryStatistics` per category (`cdif:for`
   pointing at the shared code-list concept), so per-category frequencies
-  reconcile with the valid count.
+  reconcile with the valid count. The category statistics are members of the
+  collection's `cdif:hasStatistics`, after the `frequency` total they break down.
 
 Both engines build these identically — `ddi122_to_cdif.py` in code, and
 `ddi_sssom_to_cdif.py` by delegating to it.

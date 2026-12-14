@@ -781,8 +781,8 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "cdi:CategoryStatistics",
       "object_label": "CategoryStatistics",
-      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*].cdif:hasCategoryStatistics[*]",
-      "comment": "DDI 2.5 <catStat>: Category-level statistical information such as frequencies, percentages, or crosstabulation results. | per-category count/frequency -> cdi:CategoryStatistics (cdif:for -> the concept; cdif:statistic.cdif:content -> the value; catStat@type=freq -> cdif:typeOfStatistic 'frequency')"
+      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*]",
+      "comment": "DDI 2.5 <catStat>: Category-level statistical information such as frequencies, percentages, or crosstabulation results. | per-category count/frequency -> cdi:CategoryStatistics, a member of the variable's StatisticsCollection beside its cdi:Statistics (cdif:for -> the concept; cdif:statistic.cdif:content -> the value; catStat@type=freq -> cdif:typeOfStatistic 'frequency')"
     },
     "ddicb:dataDscr.var.catgry@missing": {
       "predicate_id": "skos:closeMatch",
@@ -816,7 +816,7 @@
       "predicate_id": "skos:closeMatch",
       "object_id": "cdi:CategoryStatistics",
       "object_label": "CategoryStatistics",
-      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*].cdif:hasCategoryStatistics[*]",
+      "object_json_path": "$.schema:variableMeasured[*].cdif:isDescribedByStatisticsCollection.cdif:hasStatistics[*]",
       "comment": "DDI 2.5 <catStat>: Category-level statistical information such as frequencies, percentages, or crosstabulation results. | DDI Codebook: category-group statistics (e.g. frequency across grouped categories). | mapped -> category-group frequency/statistics -> cdi:CategoryStatistics in the variable's StatisticsCollection"
     },
     "ddicb:dataDscr.var.catgryGrp.labl": {
