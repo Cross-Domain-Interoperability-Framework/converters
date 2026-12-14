@@ -43,7 +43,8 @@ cdif:takesSubstantiveValuesFrom, missing categories (missing="Y") become a
 SentinelValueDomain under cdif:takesSentinelValuesFrom, and the
 <sumStat>/<catStat> counts become a cdif:isDescribedByStatisticsCollection
 (cdi:Statistics split by cdif:computationBase, plus per-category
-cdi:CategoryStatistics whose cdif:for points at the shared code-list concept).
+cdi:CategoryStatistics, members of the same collection, whose cdif:for points
+at the shared code-list concept).
 When any code list is emitted the document is a flattened @graph with the
 dataset first and each distinct (deduplicated) code list as a sibling node.
 
@@ -530,8 +531,10 @@ def _statistics_collection(base, var_id, stats, cats, idmap):
                     "cdif:typeOfStatistic": "frequency",
                     "cdif:statistic": [{"cdif:computationBase": "Total",
                                        "cdif:content": total,
-                                       "cdif:typeOfNumericValue": "decimal"}],
-                    "cdif:hasCategoryStatistics": cat_entries})
+                                       "cdif:typeOfNumericValue": "decimal"}]})
+        # each category's statistics is a member of the collection in its own
+        # right, after the total it breaks down
+        has.extend(cat_entries)
     if not has:
         return None
     return {"@id": f"#{base}/statistics", "@type": ["cdi:StatisticsCollection"],

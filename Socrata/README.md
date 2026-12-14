@@ -34,7 +34,7 @@ Only the view describes the columns, and only the view carries the portal's own 
   - `cdif:physicalDataType` is the XSD type of the value as the export writes it. Geometry columns (`point`, `location`, `polygon`, …) are written as WKT text, so they are `xsd:string`.
 - **Statistics** come from each column's `cachedContents`, which the portal computes at a time the view does not state:
   - `count`, `non_null` and `null` are one `cdi:Statistics` `count`, with `cdif:computationBase` `Total`, `ValidOnly` and `MissingOnly`;
-  - `top`, the most frequent values, are its `cdi:CategoryStatistics`, each naming its value as a plain string in `cdif:for`;
+  - `top`, the most frequent values, are one `cdi:CategoryStatistics` each, members of the collection after that count, each naming its value as a plain string in `cdif:for`;
   - `cardinality` is a `cdi:Statistics` `distinct count`;
   - `smallest` and `largest` of a numeric column are `schema:minValue` and `schema:maxValue`. Those of a text or date column go in the collection's `schema:description`, labelled, because a `cdi:Statistic` value is a number;
   - when every column gives the same `count`, it is the dataset's `row count` under `cdif:statistics`.

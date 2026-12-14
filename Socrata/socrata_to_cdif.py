@@ -364,11 +364,11 @@ def tf_variables(values, ctx):
 
 
 def _column_statistics(cached):
-    """A column's cachedContents -> cdi:Statistics bundles.
+    """A column's cachedContents -> the members of its statistics collection.
 
     'count': the number of rows, of rows with a value and of rows without one,
-    told apart by cdif:computationBase; the most frequent values (top) break it
-    down as cdi:CategoryStatistics. 'distinct count': the cardinality."""
+    told apart by cdif:computationBase; the most frequent values (top) follow it,
+    one cdi:CategoryStatistics each. 'distinct count': the cardinality."""
     out = []
     counts = [{"cdif:content": _num(cached.get(key)), "cdif:computationBase": base}
               for key, base in (("count", "Total"), ("non_null", "ValidOnly"), ("null", "MissingOnly"))
@@ -383,9 +383,8 @@ def _column_statistics(cached):
                if isinstance(t, dict) and isinstance(t.get("item"), (str, int, float))
                and not isinstance(t.get("item"), bool) and str(t["item"]).strip()
                and _num(t.get("count")) is not None]
-        if top:
-            bundle["cdif:hasCategoryStatistics"] = top
         out.append(bundle)
+        out.extend(top)  # members of the collection, after the count they break down
     if _num(cached.get("cardinality")) is not None:
         out.append({"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "distinct count",
                     "cdif:statistic": [{"cdif:content": _num(cached["cardinality"])}]})

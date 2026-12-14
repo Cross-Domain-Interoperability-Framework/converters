@@ -181,7 +181,7 @@ Verdicts: **Met** — a defined property or block satisfies the requirement. **P
 | | Verdict | Basis |
 |---|---|---|
 | DCAT 3 | Not met | No summary-statistics vocabulary. |
-| CDIF | Met | `cdif:statistics` (cdifDataDescription) backed by cdifStatistics: `cdif:typeOfStatistic`, `cdif:computationBase`, `cdif:isWeighted`, `cdif:hasCategoryStatistics`. |
+| CDIF | Met | `cdif:statistics` (cdifDataDescription) backed by cdifStatistics: `cdif:typeOfStatistic`, `cdif:computationBase`, `cdif:isWeighted`; per-category figures are `cdi:CategoryStatistics` members of a `cdi:StatisticsCollection`. |
 
 *Use cases: ID33*
 
