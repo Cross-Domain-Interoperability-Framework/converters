@@ -153,7 +153,7 @@ Datatype IRIs (e.g. `https://www.w3.org/TR/xmlschema-2/#decimal`) and `{"@id": â
 
 ## Property Mapping: Data Structure profile
 
-The CDIF **Data Structure profile** (`https://w3id.org/cdif/data_structure/1.0`) adds the full DDI-CDI structural model on each distribution via `cdif:isStructuredBy`. Croissant has no equivalent structural layer, so most of it is documented here as a conceptual crosswalk; the converter realizes the parts that map cleanly onto RecordSet/Field.
+The CDIF **Data Structure profile** (`https://w3id.org/cdif/data_structure/2.0`) adds the full DDI-CDI structural model on each distribution via `cdif:isStructuredBy`. Croissant has no equivalent structural layer, so most of it is documented here as a conceptual crosswalk; the converter realizes the parts that map cleanly onto RecordSet/Field.
 
 | CDIF (Data Structure profile) | Croissant | Handling |
 |---|---|---|
