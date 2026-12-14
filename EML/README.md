@@ -47,7 +47,7 @@ python EML/eml_to_cdif.py eml.xml -o out/ --landing-url https://search.dataone.o
 | GBIF `citation` | `schema:creditText` |
 | GBIF `bibliography` | `schema:relatedLink` LinkRoles to the publications that have a DOI or URL |
 | `distribution` download URLs | `schema:distribution` DataDownloads |
-| `dataTable` | A distribution typed `schema:DataDownload` and `cdi:TabularTextDataSet` (below) |
+| `dataTable` | A distribution typed `schema:DataDownload`, and `cdi:TabularTextDataSet` when the record gives a delimited text format (below) |
 | `dataTable` attributes | `schema:variableMeasured` `cdi:InstanceVariable`s (below) |
 | `maintenance`, attribute code lists and missing-value codes, `access` | Not converted |
 

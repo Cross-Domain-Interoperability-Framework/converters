@@ -322,11 +322,27 @@ def _geo(geo):
             if geo.get(k) is not None:
                 out["schema:" + k] = geo[k]
         return out
+    # CDIF's schema:geo is a point, a box or a line; a polygon is a WKT geometry
     out = {"@type": ["schema:GeoShape"]}
-    for k in ("box", "polygon", "line"):
+    for k in ("box", "line"):
         if geo.get(k):
             out["schema:" + k] = geo[k]
+            break
     return out if len(out) > 1 else None
+
+
+def _polygon_geometry(geo):
+    """schema:polygon ("lat lon lat lon ...") as a geosparql WKT polygon (lon lat)."""
+    text = geo.get("polygon") if isinstance(geo, dict) else None
+    nums = text.replace(",", " ").split() if isinstance(text, str) else []
+    if len(nums) < 6 or len(nums) % 2:
+        return None
+    points = ["%s %s" % (nums[i + 1], nums[i]) for i in range(0, len(nums), 2)]
+    if points[0] != points[-1]:
+        points.append(points[0])
+    return {"@type": ["sf:Polygon"],
+            "geosparql:asWKT": [{"@type": "geosparql:wktLiteral",
+                                 "@value": "POLYGON((%s))" % ", ".join(points)}]}
 
 
 def t_place(value, src, rule, ctx):
@@ -344,6 +360,9 @@ def t_place(value, src, rule, ctx):
         geo = _geo(node.get("geo"))
         if geo:
             place["schema:geo"] = geo
+        geometry = _polygon_geometry(node.get("geo"))
+        if geometry:
+            place["geosparql:hasGeometry"] = geometry
         if len(place) > 1:
             out.append(place)
         for child in _as_list(node.get("containsPlace")):
@@ -556,7 +575,7 @@ def t_method(value, src, rule, ctx):
                 if _name(node):
                     ent["schema:name"] = _name(node)
                 if node.get("encodingFormat"):
-                    ent["schema:encodingFormat"] = node["encodingFormat"]
+                    ent["schema:encodingFormat"] = _as_list(node["encodingFormat"])
                 used.append(ent)
         if used:
             act["prov:used"] = used
@@ -589,8 +608,9 @@ def t_unittext(value, src, rule, ctx):
 
 
 def t_unitcode(value, src, rule, ctx):
+    """The unit's IRI, as the string CDIF's schema:unitCode takes."""
     uri = (value.get("uri") or value.get("@id")) if isinstance(value, dict) else None
-    return {"@id": uri} if isinstance(uri, str) and "://" in uri else None
+    return uri if isinstance(uri, str) and "://" in uri else None
 
 
 def _stat(value, name):
@@ -634,6 +654,7 @@ TABLE_SET = _engine.MappingSet(
            "schema:temporalCoverage": "array",
            "schema:conditionsOfAccess": "array", "schema:relatedLink": "array",
            "schema:keywords": "array", "prov:wasGeneratedBy": "array",
+           "schema:alternateName": "array",
            "dcterms:conformsTo": "array"})
 
 
@@ -735,6 +756,9 @@ def convert(fair2, detect=True, verbose=False):
     out["@context"].setdefault("fair2", FAIR2_NS)
     if '"senscience:' in json.dumps(out):
         out["@context"]["senscience"] = SENSCIENCE_NS
+    if '"geosparql:' in json.dumps(out):
+        out["@context"]["geosparql"] = "http://www.opengis.net/ont/geosparql#"
+        out["@context"]["sf"] = "http://www.opengis.net/ont/sf#"
     out["prov:wasDerivedFrom"] = [
         d for d in out.get("prov:wasDerivedFrom", [])
         if d.get("@id") not in _croissant.CROISSANT_SOURCE_URIS

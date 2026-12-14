@@ -62,13 +62,13 @@ python FAIR2/fair2_to_cdif.py fair2.json -o out.jsonld --static-conformance
 | `creator` | `schema:creator` `@list`, with ORCID/ROR identifiers and affiliations |
 | `contributor` + `prov:hadRole` (CRediT / CRO) | one `schema:Role` per role, `roleName` a DefinedTerm with the role IRI |
 | `funding` Grants | `schema:funding` MonetaryGrants, one per funder; a text identifier becomes a `schema:PropertyValue` |
-| `spatialCoverage` (bbox > hull > sites) | flat list of `schema:Place` |
+| `spatialCoverage` (bbox > hull > sites) | flat list of `schema:Place`; a box or point is its `schema:geo`, a polygon its `geosparql:hasGeometry` (WKT) |
 | `accessRights` agreement level | `schema:conditionsOfAccess` |
 | `dataArticle`, `dataArchive`, `citation` | `schema:relatedLink` LinkRoles |
 | `dataPortal` | `schema:relatedLink` LinkRole; the target is typed `[schema:EntryPoint, schema:CreativeWork]` and describes the portal (name, description, version, authors) |
 | `domain` | DefinedTerm in `schema:keywords` |
 | `methodSection` Sections / Steps / Substeps | `prov:wasGeneratedBy` `[prov:Activity, schema:Action]` with a `schema:actionProcess` HowTo |
-| Field `unit` | `schema:unitText` + `schema:unitCode` (QUDT) |
+| Field `unit` | `schema:unitText` + `schema:unitCode` (the QUDT IRI, as a string) |
 | Field `statistics` | `schema:minValue` / `schema:maxValue`, plus the full node as `fair2:statistics` |
 | `_meta`, `subjectOf` spec reference | catalog record `dcterms:conformsTo`, `dateModified`, `dateCreated`, `version` |
 | `changeLog` entries | `prov:wasGeneratedBy` activities (`additionalType` `schema:UpdateAction`), dated, with the revised version as `prov:used` |

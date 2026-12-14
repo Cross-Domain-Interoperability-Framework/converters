@@ -434,7 +434,7 @@ def _linkrole(url, rel, name=None, fmt=None):
     if name:
         target["schema:name"] = name
     if fmt:
-        target["schema:encodingFormat"] = fmt
+        target["schema:encodingFormat"] = [fmt]
     return {"@type": ["schema:LinkRole"], "schema:linkRelationship": rel, "schema:target": target}
 
 

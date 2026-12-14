@@ -52,7 +52,7 @@ KEEP_NAMESPACES = {
     "spdx": "http://spdx.org/rdf/terms#",
     "geosparql": "http://www.opengis.net/ont/geosparql#",
     "time": "http://www.w3.org/2006/time#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "csvw": "http://www.w3.org/ns/csvw#",
 }

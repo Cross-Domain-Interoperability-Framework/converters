@@ -54,7 +54,7 @@ CDIF_CONTEXT = {
     "prov": "http://www.w3.org/ns/prov#",
 }
 OPTIONAL_PREFIXES = {
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
 }
 ARRAY_TARGETS = {
     "schema:contributor", "schema:provider", "schema:keywords", "schema:license",

@@ -12,7 +12,7 @@ whose export is the given file, this writes one JSON-LD document, valid against
 the metadataBuildingBlocks ``cdifRepresentedVariable`` schema:
 
   InstanceVariable name / displayLabel / definition
-                                  -> cdif:name / cdif:displayLabel / cdif:definition
+                                  -> schema:name / cdif:displayLabel / cdif:definition
   SubstantiveValueDomain recommendedDataType (xmlschema-2 spec anchor)
                                   -> cdif:takesSubstantiveValuesFrom
                                      cdif:SubstantiveValueDomain cdif:recommendedDataType (xsd:*)
@@ -39,7 +39,8 @@ import json
 from pathlib import Path
 
 XSD_DOC = "https://www.w3.org/TR/xmlschema-2/#"
-CTX = {"cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+CTX = {"schema": "http://schema.org/",
+       "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
        "cdif": "https://w3id.org/cdif/",
        "xsd": "http://www.w3.org/2001/XMLSchema#"}
 
@@ -57,7 +58,7 @@ def represented_variable(iv, index, export_url):
     name = value(iv, "name", "name")
     rv = {"@context": CTX, "@type": ["cdi:RepresentedVariable"],
           "@id": f"{export_url}#representedVariable-{name}",
-          "cdif:name": [name]}
+          "schema:name": name}
     label = value(iv, "displayLabel", "locationVariant", "entryValue")
     if label:
         rv["cdif:displayLabel"] = [label]

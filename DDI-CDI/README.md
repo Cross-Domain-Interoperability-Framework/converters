@@ -66,7 +66,7 @@ python extract_represented_variables.py Examples/107910_DVN_CWOZTP.jsonLD page.j
 
 | DDI-CDI JSON-LD | `cdi:RepresentedVariable` |
 |---|---|
-| `InstanceVariable` name / displayLabel / definition | `cdif:name` / `cdif:displayLabel` / `cdif:definition` |
+| `InstanceVariable` name / displayLabel / definition | `schema:name` (one string) / `cdif:displayLabel` (an array) / `cdif:definition` |
 | `SubstantiveValueDomain/recommendedDataType` | `cdif:takesSubstantiveValuesFrom` → `cdif:SubstantiveValueDomain` `cdif:recommendedDataType` (`xsd:*`) |
 | `ValueAndConceptDescription/classificationLevel` | … `cdif:isDescribedBy` → `cdif:classificationLevel` |
 

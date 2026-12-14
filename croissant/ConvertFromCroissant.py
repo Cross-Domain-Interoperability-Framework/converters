@@ -63,7 +63,7 @@ CDIF_CONTEXT = {
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "spdx": "http://spdx.org/rdf/terms#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
     "prov": "http://www.w3.org/ns/prov#",
@@ -1159,7 +1159,7 @@ def _convert_fields_to_cdif(record_sets_by_file, node_for_file_id, verbose=False
 
             eq = _field_equivalent_property(fld)
             if eq:
-                var_node["schema:propertyID"] = _property_id(eq)
+                var_node["schema:propertyID"] = [_property_id(eq)]
 
             # Croissant dataType -> current cdif: shape: a single-valued
             # cdif:physicalDataType (xsd token) on the variable, plus the
@@ -1672,6 +1672,8 @@ def convert(croissant, verbose=False):
             out["schema:distribution"] = data_dist
         if members:
             out["schema:hasPart"] = [_download_to_resource_part(dd) for dd in members]
+            # a dataset with parts of its own is also a collection (Manifest profile)
+            out["@type"] = ["schema:Dataset", "schema:Collection"]
         if verbose:
             print(f"  distribution split: {len(data_dist)} distribution(s) "
                   f"({sum(len(g) for g in rep_sets)} of them alternative "
@@ -1771,6 +1773,14 @@ def convert(croissant, verbose=False):
         attached_files = sum(1 for n in node_for_file_id.values()
                              if "cdif:hasPhysicalMapping" in n)
         print(f"  cdif:hasPhysicalMapping attached to {attached_files} file(s)")
+
+    # A source prefix that nothing in the record uses is dropped. Croissant
+    # binds some prefixes CDIF pins to another namespace (wd: is wikidata.org/wiki/
+    # there and wikidata.org/entity/ in CDIF), and an unused binding would fail
+    # that pin for nothing.
+    used = json.dumps({k: v for k, v in out.items() if k != "@context"})
+    for prefix in [p for p in ctx if p not in CDIF_CONTEXT and '"%s:' % p not in used]:
+        del ctx[prefix]
 
     return out
 

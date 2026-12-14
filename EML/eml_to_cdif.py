@@ -52,7 +52,7 @@ CDIF_CONTEXT = {
     "prov": "http://www.w3.org/ns/prov#",
 }
 OPTIONAL_PREFIXES = {
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
 }
@@ -583,7 +583,10 @@ def _delimiter(t):
 def tf_datatable(values, ctx):
     out = []
     for i, table in enumerate(values):
-        dist = {"@type": ["schema:DataDownload", "cdi:TabularTextDataSet"]}
+        # a text table only when the record gives its layout: CDIF's
+        # cdi:TabularTextDataSet has to say whether it is delimited or fixed width
+        delimited = table.find("physical/dataFormat/textFormat/simpleDelimited")
+        dist = {"@type": ["schema:DataDownload"] + (["cdi:TabularTextDataSet"] if delimited is not None else [])}
         name = first(table, "entityName")
         if name:
             dist["schema:name"] = name
@@ -593,7 +596,6 @@ def tf_datatable(values, ctx):
         phys = table.find("physical")
         url = first(phys, "distribution/online/url") if phys is not None else ""
         dist["schema:contentUrl"] = url if re.match(r"^https?://", url) else NIL
-        delimited = phys.find("dataFormat/textFormat/simpleDelimited") if phys is not None else None
         if delimited is not None:
             fd = _delimiter(delimited.findtext("fieldDelimiter") or "")
             dist["cdif:isDelimited"] = True

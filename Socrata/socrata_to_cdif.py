@@ -62,12 +62,12 @@ CDIF_CONTEXT = {
     "prov": "http://www.w3.org/ns/prov#",
 }
 OPTIONAL_PREFIXES = {
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
 }
 ARRAY_TARGETS = {
-    "schema:keywords", "schema:publisher", "schema:contributor", "schema:license",
+    "schema:keywords", "schema:contributor", "schema:license",
     "schema:conditionsOfAccess", "schema:spatialCoverage", "schema:temporalCoverage",
     "schema:distribution", "schema:relatedLink", "schema:variableMeasured",
     "schema:additionalProperty", "schema:inLanguage", "cdif:statistics",
@@ -170,7 +170,7 @@ def _linkrole(url, rel, name=None, fmt=None):
     if name:
         target["schema:name"] = name
     if fmt:
-        target["schema:encodingFormat"] = fmt
+        target["schema:encodingFormat"] = [fmt]
     return {"@type": ["schema:LinkRole"], "schema:linkRelationship": rel, "schema:target": target}
 
 
@@ -376,7 +376,7 @@ def _column_statistics(cached):
     if counts:
         bundle = {"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "count", "cdif:statistic": counts}
         top = [{"@type": ["cdi:CategoryStatistics"],
-                "cdif:for": {"@type": ["cdi:Category"], "cdif:name": str(t["item"])},
+                "cdif:for": str(t["item"]),
                 "cdif:typeOfStatistic": "count",
                 "cdif:statistic": [{"cdif:content": _num(t.get("count"))}]}
                for t in cached.get("top") or []
@@ -444,8 +444,8 @@ def tf_soda(values, ctx):
     return [{
         "@type": ["schema:WebAPI"],
         "schema:name": "Socrata Open Data API (SODA) endpoint",
-        "schema:serviceType": "Socrata Open Data API (SODA)",
-        "schema:termsOfService": "not specified",
+        "schema:serviceType": ["Socrata Open Data API (SODA)"],
+        "schema:termsOfService": ["not specified"],
         "schema:documentation": "https://dev.socrata.com/foundry/%s/%s" % (ctx["host"], view["id"]),
         "schema:potentialAction": [{
             "@type": ["schema:SearchAction"],

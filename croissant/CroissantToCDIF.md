@@ -95,7 +95,9 @@ hardcoded list. In practice this means:
   `schema:variableMeasured` nor claims `data_description`.
 - `manifest/2.0` — when an archive distribution carries member files (a
   `schema:DataDownload` with `schema:hasPart`), as Kaggle zip datasets do. Detected
-  automatically; no source-specific special-casing.
+  automatically; no source-specific special-casing. A dataset that has parts of its
+  own (`schema:hasPart` on the Dataset) is also typed `schema:Collection`, as the
+  Manifest profile requires.
 - `data_structure/2.0` — when keys gave a file a `cdif:isStructuredBy` structure.
 
 ```json
