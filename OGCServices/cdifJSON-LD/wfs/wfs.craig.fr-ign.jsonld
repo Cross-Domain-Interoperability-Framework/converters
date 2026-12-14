@@ -10,13 +10,15 @@
     "schema:Dataset",
     "schema:WebAPI"
   ],
-  "schema:serviceType": {
-    "@type": [
-      "schema:DefinedTerm"
-    ],
-    "schema:name": "OGC Web Feature Service 2.0.0",
-    "schema:termCode": "OGC:WFS"
-  },
+  "schema:serviceType": [
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "OGC Web Feature Service 2.0.0",
+      "schema:termCode": "OGC:WFS"
+    }
+  ],
   "schema:version": "2.0.0",
   "schema:name": "Service de téléchargement (WFS) des données IGN sur Auvergne-Rhône-Alpes: BD Topo/BD Forêt",
   "schema:description": "Ce service de téléchargement (WFS) permet d'accéder depuis un SIG aux données spatiales vectorielles et attributaires de la BD Topo et BD Forêt de l'IGN (millésime 2026) sur la région Auvergne-Rhône-Alpes. Il est conseillé d'utiliser des filtres attributaires ou spatiaux pour limiter le volume de données demandé.",
@@ -71,7 +73,9 @@
       }
     }
   ],
-  "schema:termsOfService": "Fees: None; Access constraints: Service accessible sans limite d'accès",
+  "schema:termsOfService": [
+    "Fees: None; Access constraints: Service accessible sans limite d'accès"
+  ],
   "schema:conditionsOfAccess": [
     "Service accessible sans limite d'accès"
   ],

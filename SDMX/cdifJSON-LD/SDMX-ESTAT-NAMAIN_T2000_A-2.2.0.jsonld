@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/"
   },
   "@id": "https://registry.sdmx.org/ws/public/sdmxapi/rest/dataflow/ESTAT/NAMAIN_T2000_A/2.2.0",
@@ -27,19 +27,19 @@
     ],
     "schema:name": "Statistical Office of the European Union (Eurostat)",
     "@id": "urn:sdmx:org.sdmx.infomodel.base.Agency=SDMX:AGENCIES(1.0).ESTAT",
-    "schema:alternateName": "ESTAT",
+    "schema:alternateName": [
+      "ESTAT"
+    ],
     "schema:description": "Eurostat is the statistical office of the European Union situated in Luxembourg. Its task is to provide the European Union with high quality statistics at European level that enable comparisons between countries and regions. Website: http://ec.europa.eu/eurostat/.",
-    "schema:contactPoint": [
-      {
-        "@type": [
-          "schema:ContactPoint"
-        ],
-        "schema:name": "SDMX Support",
-        "schema:contactType": "SDMX Support",
-        "schema:email": "estat-support-sdmx@ec.europa.eu",
-        "schema:url": "http://ec.europa.eu/eurostat/"
-      }
-    ]
+    "schema:contactPoint": {
+      "@type": [
+        "schema:ContactPoint"
+      ],
+      "schema:name": "SDMX Support",
+      "schema:contactType": "SDMX Support",
+      "schema:email": "estat-support-sdmx@ec.europa.eu",
+      "schema:url": "http://ec.europa.eu/eurostat/"
+    }
   },
   "schema:variableMeasured": [
     {
@@ -53,9 +53,11 @@
         "Frequency"
       ],
       "schema:description": "Frequency",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).FREQ"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).FREQ"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -92,9 +94,11 @@
         "Adjustment indicator"
       ],
       "schema:description": "Adjustment indicator",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).ADJUSTMENT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).ADJUSTMENT"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -131,9 +135,11 @@
         "Reference area"
       ],
       "schema:description": "Reference area",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -170,9 +176,11 @@
         "Counterpart area"
       ],
       "schema:description": "Counterpart area",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COUNTERPART_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COUNTERPART_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -209,9 +217,11 @@
         "Reporting institutional sector"
       ],
       "schema:description": "Reporting institutional sector",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_SECTOR"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_SECTOR"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -248,9 +258,11 @@
         "Counterpart institutional sector"
       ],
       "schema:description": "Counterpart institutional sector",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COUNTERPART_SECTOR"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COUNTERPART_SECTOR"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -287,9 +299,11 @@
         "Accounting Entry"
       ],
       "schema:description": "Accounting Entry",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).ACCOUNTING_ENTRY"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).ACCOUNTING_ENTRY"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -326,9 +340,11 @@
         "Stocks, Transactions, Other Flows"
       ],
       "schema:description": "Stocks, Transactions, Other Flows",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).STO"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).STO"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -365,9 +381,11 @@
         "Instrument and Assets Classification"
       ],
       "schema:description": "Instrument and Assets Classification",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).INSTR_ASSET"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).INSTR_ASSET"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -404,9 +422,11 @@
         "Activity classification"
       ],
       "schema:description": "Activity classification",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).ACTIVITY"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).ACTIVITY"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -443,9 +463,11 @@
         "Expenditure (COFOG, COICOP, COPP or COPNI)"
       ],
       "schema:description": "Expenditure (COFOG, COICOP, COPP or COPNI)",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).EXPENDITURE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).EXPENDITURE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -482,9 +504,11 @@
         "Unit"
       ],
       "schema:description": "Unit",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).UNIT_MEASURE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).UNIT_MEASURE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -521,9 +545,11 @@
         "Prices"
       ],
       "schema:description": "Prices",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).PRICES"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).PRICES"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -560,9 +586,11 @@
         "Transformation"
       ],
       "schema:description": "Transformation",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TRANSFORMATION"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TRANSFORMATION"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -599,9 +627,11 @@
         "Time period"
       ],
       "schema:description": "Time period",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TIME_PERIOD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TIME_PERIOD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -616,9 +646,11 @@
         "Observation status"
       ],
       "schema:description": "Observation status",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).OBS_STATUS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).OBS_STATUS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -658,9 +690,11 @@
         "Confidentiality status"
       ],
       "schema:description": "Confidentiality status",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).CONF_STATUS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).CONF_STATUS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -700,9 +734,11 @@
         "Comments to the observation value"
       ],
       "schema:description": "Comments to the observation value",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMMENT_OBS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMMENT_OBS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -720,9 +756,11 @@
         "Embargo date"
       ],
       "schema:description": "Embargo date",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).EMBARGO_DATE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).EMBARGO_DATE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:dateTime",
       "cdif:qualifies": {
@@ -740,9 +778,11 @@
         "Reference period detail [deprecated]"
       ],
       "schema:description": "Reference period detail [deprecated]",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_PERIOD_DETAIL"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_PERIOD_DETAIL"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -782,9 +822,11 @@
         "Reference year start"
       ],
       "schema:description": "Reference year start",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REPYEARSTART"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REPYEARSTART"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:gMonthDay",
       "cdif:qualifies": {
@@ -802,9 +844,11 @@
         "Reference year end"
       ],
       "schema:description": "Reference year end",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REPYEAREND"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REPYEAREND"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:gMonthDay",
       "cdif:qualifies": {
@@ -822,9 +866,11 @@
         "Time format"
       ],
       "schema:description": "Time format",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TIME_FORMAT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TIME_FORMAT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -864,9 +910,11 @@
         "Time period collection"
       ],
       "schema:description": "Time period collection",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TIME_PER_COLLECT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TIME_PER_COLLECT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -906,9 +954,11 @@
         "Reference year (price)"
       ],
       "schema:description": "Reference year (price)",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_YEAR_PRICE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).REF_YEAR_PRICE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:int",
       "cdif:qualifies": {
@@ -926,9 +976,11 @@
         "Decimals"
       ],
       "schema:description": "Decimals",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).DECIMALS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).DECIMALS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -968,9 +1020,11 @@
         "Table identifier"
       ],
       "schema:description": "Table identifier",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TABLE_IDENTIFIER"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TABLE_IDENTIFIER"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -1010,9 +1064,11 @@
         "Title"
       ],
       "schema:description": "Title",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TITLE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TITLE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -1030,9 +1086,11 @@
         "Title Complement"
       ],
       "schema:description": "Title Complement",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TITLE_COMPL"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).TITLE_COMPL"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -1050,9 +1108,11 @@
         "Unit multiplier"
       ],
       "schema:description": "Unit multiplier",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).UNIT_MULT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).UNIT_MULT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -1092,9 +1152,11 @@
         "Last Update Date"
       ],
       "schema:description": "Last Update Date",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).LAST_UPDATE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).LAST_UPDATE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:dateTime",
       "cdif:qualifies": {
@@ -1112,9 +1174,11 @@
         "Compiling organisation"
       ],
       "schema:description": "Compiling organisation",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMPILING_ORG"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMPILING_ORG"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -1154,9 +1218,11 @@
         "Dataset comment"
       ],
       "schema:description": "Dataset comment",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMMENT_DSET"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMMENT_DSET"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -1174,9 +1240,11 @@
         "Series comment"
       ],
       "schema:description": "Series comment",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMMENT_TS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).COMMENT_TS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -1194,9 +1262,11 @@
         "Pre-break value"
       ],
       "schema:description": "Pre-break value",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).PRE_BREAK_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).PRE_BREAK_VALUE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:double",
       "cdif:qualifies": {
@@ -1214,9 +1284,11 @@
         "Underlying compilation"
       ],
       "schema:description": "Underlying compilation",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).DATA_COMP"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).DATA_COMP"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -1234,9 +1306,11 @@
         "Currency code used for compilation"
       ],
       "schema:description": "Used to specify the underlying currency if in UNIT_MEASURE e.g. XDC is used",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).CURRENCY"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).CURRENCY"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -1276,9 +1350,11 @@
         "Dissemination organisation"
       ],
       "schema:description": "The organisation disseminating the data",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).DISS_ORG"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).DISS_ORG"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -1318,9 +1394,11 @@
         "Observation value"
       ],
       "schema:description": "Observation value",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).OBS_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_NA(1.18.0).OBS_VALUE"
+        }
+      ],
       "cdif:role": "Measure",
       "cdif:physicalDataType": "xsd:double"
     }

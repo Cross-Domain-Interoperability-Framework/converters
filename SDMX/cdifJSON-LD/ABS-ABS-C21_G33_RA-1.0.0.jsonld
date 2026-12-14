@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/"
   },
   "@id": "https://data.api.abs.gov.au/rest/v1/dataflow/ABS/C21_G33_RA/1.0.0",
@@ -80,9 +80,11 @@
         "Total household income (weekly)"
       ],
       "schema:description": "This variable is the sum of Total personal income (weekly) of each resident aged 15 years or older who was present in the household on Census night.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_DWELLING(1.0.0).HIND"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_DWELLING(1.0.0).HIND"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -119,9 +121,11 @@
         "Household composition"
       ],
       "schema:description": "This variable describes the type of household within a dwelling. It indicates if a family is present on Census night and if other unrelated household members are present.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_DWELLING(1.0.0).HHCD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_DWELLING(1.0.0).HHCD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -158,9 +162,11 @@
         "Region"
       ],
       "schema:description": "Region",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -197,9 +203,11 @@
         "Region Type"
       ],
       "schema:description": "Region Type",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION_TYPE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION_TYPE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -236,9 +244,11 @@
         "State"
       ],
       "schema:description": "State",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).STATE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).STATE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -275,9 +285,11 @@
         "Time Period"
       ],
       "schema:description": "Timespan or point in time for which the observation refers.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).TIME_PERIOD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).TIME_PERIOD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -292,9 +304,11 @@
         "Observation Value"
       ],
       "schema:description": "The observed value of the variable identified by the series dimension values.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).OBS_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).OBS_VALUE"
+        }
+      ],
       "cdif:role": "Measure",
       "cdif:physicalDataType": "xsd:double"
     }

@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/"
   },
   "@id": "https://sdmxcentral.imf.org/ws/public/sdmxapi/rest/dataflow/IMF/CPIH/1.0",
@@ -27,19 +27,19 @@
     ],
     "schema:name": "International Monetary Fund (IMF)",
     "@id": "urn:sdmx:org.sdmx.infomodel.base.Agency=SDMX:AGENCIES(1.0).IMF",
-    "schema:alternateName": "IMF",
+    "schema:alternateName": [
+      "IMF"
+    ],
     "schema:description": "The IMF works to foster global growth and economic stability. It provides policy advice and financing to members in economic difficulties and also works with developing nations to help them achieve macroeconomic stability and reduce poverty.",
-    "schema:contactPoint": [
-      {
-        "@type": [
-          "schema:ContactPoint"
-        ],
-        "schema:name": "Single point of contact for external inquiries",
-        "schema:contactType": "Single point of contact for external inquiries",
-        "schema:email": "sdmx@imf.org",
-        "schema:url": "http://www.imf.org"
-      }
-    ]
+    "schema:contactPoint": {
+      "@type": [
+        "schema:ContactPoint"
+      ],
+      "schema:name": "Single point of contact for external inquiries",
+      "schema:contactType": "Single point of contact for external inquiries",
+      "schema:email": "sdmx@imf.org",
+      "schema:url": "http://www.imf.org"
+    }
   },
   "schema:provider": [
     {
@@ -48,7 +48,9 @@
       ],
       "schema:name": "Statistics Belgium, Federal Public Service Economy",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).BE2",
-      "schema:alternateName": "BE2"
+      "schema:alternateName": [
+        "BE2"
+      ]
     }
   ],
   "schema:keywords": [
@@ -74,9 +76,11 @@
         "Data Domain"
       ],
       "schema:description": "Data Domain",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).DATA_DOMAIN"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).DATA_DOMAIN"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -113,9 +117,11 @@
         "Reference Country or area"
       ],
       "schema:description": "Reference Country or area",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).REF_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).REF_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -152,9 +158,11 @@
         "Economic Indicator"
       ],
       "schema:description": "Economic Indicator",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).INDICATOR"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).INDICATOR"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -191,9 +199,11 @@
         "Counterpart Area"
       ],
       "schema:description": "Counterpart Area",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COUNTERPART_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COUNTERPART_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -230,9 +240,11 @@
         "Frequency"
       ],
       "schema:description": "The time interval at which observations occur over a given time period.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).FREQ"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).FREQ"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -269,9 +281,11 @@
         "Time period"
       ],
       "schema:description": "The period of time or point in time to which the measured observation refers.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_PERIOD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_PERIOD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -286,9 +300,11 @@
         "Comment"
       ],
       "schema:description": "Comment",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COMMENT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COMMENT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -306,9 +322,11 @@
         "Base Period"
       ],
       "schema:description": "Base Period",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).BASE_PER"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).BASE_PER"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -326,9 +344,11 @@
         "Unit Multiplier"
       ],
       "schema:description": "Unit Multiplier",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).UNIT_MULT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).UNIT_MULT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -368,9 +388,11 @@
         "Observation Status"
       ],
       "schema:description": "Observation Status",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).OBS_STATUS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).OBS_STATUS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -410,9 +432,11 @@
         "Time format"
       ],
       "schema:description": "Technical format in which time is represented for the measured phenomenon.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_FORMAT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_FORMAT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -452,9 +476,11 @@
         "Observation"
       ],
       "schema:description": "The value of a particular variable at a particular period.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).OBS_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).OBS_VALUE"
+        }
+      ],
       "cdif:role": "Measure",
       "cdif:physicalDataType": "xsd:string"
     }

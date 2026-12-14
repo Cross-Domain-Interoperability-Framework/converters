@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/"
   },
   "@id": "https://registry.sdmx.org/ws/public/sdmxapi/rest/dataflow/ESTAT/HICPN_FE_M/1.2.0",
@@ -28,19 +28,19 @@
     ],
     "schema:name": "Statistical Office of the European Union (Eurostat)",
     "@id": "urn:sdmx:org.sdmx.infomodel.base.Agency=SDMX:AGENCIES(1.0).ESTAT",
-    "schema:alternateName": "ESTAT",
+    "schema:alternateName": [
+      "ESTAT"
+    ],
     "schema:description": "Eurostat is the statistical office of the European Union situated in Luxembourg. Its task is to provide the European Union with high quality statistics at European level that enable comparisons between countries and regions. Website: http://ec.europa.eu/eurostat/.",
-    "schema:contactPoint": [
-      {
-        "@type": [
-          "schema:ContactPoint"
-        ],
-        "schema:name": "SDMX Support",
-        "schema:contactType": "SDMX Support",
-        "schema:email": "estat-support-sdmx@ec.europa.eu",
-        "schema:url": "http://ec.europa.eu/eurostat/"
-      }
-    ]
+    "schema:contactPoint": {
+      "@type": [
+        "schema:ContactPoint"
+      ],
+      "schema:name": "SDMX Support",
+      "schema:contactType": "SDMX Support",
+      "schema:email": "estat-support-sdmx@ec.europa.eu",
+      "schema:url": "http://ec.europa.eu/eurostat/"
+    }
   },
   "schema:variableMeasured": [
     {
@@ -54,9 +54,11 @@
         "Frequency of observation"
       ],
       "schema:description": "Time interval at which observations occur over a given time period.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).FREQ"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).FREQ"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -93,9 +95,11 @@
         "Seasonal adjustment"
       ],
       "schema:description": "Statistical technique used to remove the effects of seasonal and calendar influences operating on a data series.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).SEASONAL_ADJUST"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).SEASONAL_ADJUST"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -132,9 +136,11 @@
         "Reference area"
       ],
       "schema:description": "Country or geographic area to which the measured statistical phenomenon relates",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).REF_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).REF_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -171,9 +177,11 @@
         "Indicator type"
       ],
       "schema:description": "Differentiates between index and weight series. For Index, unit is IX, For weight unit can be \"per 1\", \"per 100\" or \"per 1000\"",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).IND_TYPE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).IND_TYPE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -210,9 +218,11 @@
         "Index type"
       ],
       "schema:description": "Differentiates between different types of indices",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).IDX_TYPE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).IDX_TYPE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -249,9 +259,11 @@
         "Base period"
       ],
       "schema:description": "Period of time used as the base of an index number, or to which a constant series refers",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).BASE_PER"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).BASE_PER"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -266,9 +278,11 @@
         "Item in the classification"
       ],
       "schema:description": "Contains items used in the price index classification (e.g. COICOP and custom aggregates build from COICOP items).",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).ITEM"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).ITEM"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -305,9 +319,11 @@
         "Geographical coverage"
       ],
       "schema:description": "Defines which type of region is used to compile the index",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COVERAGE_GEO"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COVERAGE_GEO"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -344,9 +360,11 @@
         "Population coverage"
       ],
       "schema:description": "Population coverage",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COVERAGE_POP"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COVERAGE_POP"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -383,9 +401,11 @@
         "Unit of measure"
       ],
       "schema:description": "Unit in which the data values are expressed.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).UNIT_MEASURE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).UNIT_MEASURE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -422,9 +442,11 @@
         "Time transformation"
       ],
       "schema:description": "Time-related operation performed on a time series, solely involving observations of that time series.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TRANSFORMATION"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TRANSFORMATION"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -461,9 +483,11 @@
         "Custom breakdown"
       ],
       "schema:description": "needs custom breakdown label",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).CUST_BREAKDOWN"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).CUST_BREAKDOWN"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -500,9 +524,11 @@
         "Time period"
       ],
       "schema:description": "Timespan or point in time to which the observation actually refers.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TIME_PERIOD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TIME_PERIOD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -517,9 +543,11 @@
         "Dissemination organisation"
       ],
       "schema:description": "The organisation disseminating the data",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).DISS_ORG"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).DISS_ORG"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -559,9 +587,11 @@
         "Compiling agency"
       ],
       "schema:description": "Organisation collecting and/or elaborating the data being reported",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMPILING_ORG"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMPILING_ORG"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -601,9 +631,11 @@
         "Data compilation"
       ],
       "schema:description": "Operations performed on data to derive new information according to a given set of rules.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).DATA_COMP"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).DATA_COMP"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -621,9 +653,11 @@
         "Observation pre-break value"
       ],
       "schema:description": "Observation, at a time series break period, that was calculated using the old methodology",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).PRE_BREAK_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).PRE_BREAK_VALUE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:double",
       "cdif:qualifies": {
@@ -641,9 +675,11 @@
         "Data Update – Last Update"
       ],
       "schema:description": "Data Update – Last Update",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).LAST_UPDATE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).LAST_UPDATE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:dateTime",
       "cdif:qualifies": {
@@ -661,9 +697,11 @@
         "Unit multiplier"
       ],
       "schema:description": "Exponent in base 10 specified so that multiplying the observation numeric values by 10^UNIT_MULT gives a value expressed in the unit of measure",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).UNIT_MULT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).UNIT_MULT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -703,9 +741,11 @@
         "Title"
       ],
       "schema:description": "Textual label used as identification of a statistical object.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TITLE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TITLE"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -723,9 +763,11 @@
         "Time period collection"
       ],
       "schema:description": "Dates or periods during which the observations have been collected (such as middle, average or end of period) for the target reference period",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TIME_PER_COLLECT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TIME_PER_COLLECT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -765,9 +807,11 @@
         "Time format"
       ],
       "schema:description": "Technical format for the representation of time",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TIME_FORMAT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).TIME_FORMAT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -807,9 +851,11 @@
         "Observation status"
       ],
       "schema:description": "Information on the quality of a value or an unusual or missing value",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).OBS_STATUS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).OBS_STATUS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -849,9 +895,11 @@
         "Decimals"
       ],
       "schema:description": "Number of digits of an observation to the right of a decimal point.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).DECIMALS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).DECIMALS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -891,9 +939,11 @@
         "Confidentiality status"
       ],
       "schema:description": "Information about the confidentiality status of the object to which this attribute is attached",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).CONF_STATUS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).CONF_STATUS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -933,9 +983,11 @@
         "Comments on series level"
       ],
       "schema:description": "Comments on series level",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMMENT_TS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMMENT_TS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -953,9 +1005,11 @@
         "Comments to the observation value"
       ],
       "schema:description": "Comments to the observation value",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMMENT_OBS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMMENT_OBS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -973,9 +1027,11 @@
         "Comments on dataset level"
       ],
       "schema:description": "Comments on dataset level",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMMENT_DSET"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).COMMENT_DSET"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -993,9 +1049,11 @@
         "Reporting year end day"
       ],
       "schema:description": "Non-calendar year reporting (end day)",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).REPYEAREND"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).REPYEAREND"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:gMonthDay",
       "cdif:qualifies": {
@@ -1013,9 +1071,11 @@
         "Reporting year start day"
       ],
       "schema:description": "Non-calendar year reporting (start day)",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).REPYEARSTART"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).REPYEARSTART"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:gMonthDay",
       "cdif:qualifies": {
@@ -1033,9 +1093,11 @@
         "Embargo time"
       ],
       "schema:description": "Exact time at which the data can be made available to the public.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).EMBARGO_TIME"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).EMBARGO_TIME"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:dateTime",
       "cdif:qualifies": {
@@ -1053,9 +1115,11 @@
         "Custom breakdown label"
       ],
       "schema:description": "Custom breakdown label",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).CUST_BREAKDOWN_LB"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).CUST_BREAKDOWN_LB"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -1073,9 +1137,11 @@
         "Base period of the weight"
       ],
       "schema:description": "The attribute is intended not to be used, but kept as a fallback in case we cannot sufficiently describe the data without it (see tab \"BASE_PER Issue\").",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).IND_BASE_PER"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).IND_BASE_PER"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "ObservationalTimePeriod",
       "cdif:qualifies": {
@@ -1093,9 +1159,11 @@
         "Base period start"
       ],
       "schema:description": "Non-calendar year base period (start) The attribute is intended not to be used, but kept as a fallback in case we cannot sufficiently describe the data without it. Preference is to add the duration to the notation of the BASE_PER dimension. Example to be provided in the guidelines.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).BASE_PER_START"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).BASE_PER_START"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "ObservationalTimePeriod",
       "cdif:qualifies": {
@@ -1113,9 +1181,11 @@
         "Base period end"
       ],
       "schema:description": "Non-calendar year base period (end). The attribute is intended not to be used, but kept as a fallback in case we cannot sufficiently describe the data without it. Preference is to add the duration to the notation of the BASE_PER dimension. Example to be provided in the guidelines.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).BASE_PER_END"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).BASE_PER_END"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "ObservationalTimePeriod",
       "cdif:qualifies": {
@@ -1133,9 +1203,11 @@
         "Observation value"
       ],
       "schema:description": "Value of a particular variable",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).OBS_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ESTAT:CS_PRICE(1.8.0).OBS_VALUE"
+        }
+      ],
       "cdif:role": "Measure",
       "cdif:physicalDataType": "xsd:double"
     }

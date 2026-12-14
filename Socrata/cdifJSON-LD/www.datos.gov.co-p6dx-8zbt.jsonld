@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#"
   },
@@ -53,14 +53,12 @@
       }
     ]
   },
-  "schema:publisher": [
-    {
-      "@type": [
-        "schema:Organization"
-      ],
-      "schema:name": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C."
-    }
-  ],
+  "schema:publisher": {
+    "@type": [
+      "schema:Organization"
+    ],
+    "schema:name": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C."
+  },
   "schema:datePublished": "2026-11-15T07:05:40Z",
   "schema:dateCreated": "2019-10-01T04:42:01Z",
   "schema:dateModified": "2026-11-23T22:36:29Z",
@@ -1477,8 +1475,12 @@
         "schema:WebAPI"
       ],
       "schema:name": "Socrata Open Data API (SODA) endpoint",
-      "schema:serviceType": "Socrata Open Data API (SODA)",
-      "schema:termsOfService": "not specified",
+      "schema:serviceType": [
+        "Socrata Open Data API (SODA)"
+      ],
+      "schema:termsOfService": [
+        "not specified"
+      ],
       "schema:documentation": "https://dev.socrata.com/foundry/www.datos.gov.co/p6dx-8zbt",
       "schema:potentialAction": [
         {

@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/"
   },
   "@id": "https://sdmxcentral.imf.org/ws/public/sdmxapi/rest/dataflow/IMF/SPI/1.0",
@@ -27,19 +27,19 @@
     ],
     "schema:name": "International Monetary Fund (IMF)",
     "@id": "urn:sdmx:org.sdmx.infomodel.base.Agency=SDMX:AGENCIES(1.0).IMF",
-    "schema:alternateName": "IMF",
+    "schema:alternateName": [
+      "IMF"
+    ],
     "schema:description": "The IMF works to foster global growth and economic stability. It provides policy advice and financing to members in economic difficulties and also works with developing nations to help them achieve macroeconomic stability and reduce poverty.",
-    "schema:contactPoint": [
-      {
-        "@type": [
-          "schema:ContactPoint"
-        ],
-        "schema:name": "Single point of contact for external inquiries",
-        "schema:contactType": "Single point of contact for external inquiries",
-        "schema:email": "sdmx@imf.org",
-        "schema:url": "http://www.imf.org"
-      }
-    ]
+    "schema:contactPoint": {
+      "@type": [
+        "schema:ContactPoint"
+      ],
+      "schema:name": "Single point of contact for external inquiries",
+      "schema:contactType": "Single point of contact for external inquiries",
+      "schema:email": "sdmx@imf.org",
+      "schema:url": "http://www.imf.org"
+    }
   },
   "schema:provider": [
     {
@@ -48,7 +48,9 @@
       ],
       "schema:name": "National Bank of Belgium",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).BE1",
-      "schema:alternateName": "BE1"
+      "schema:alternateName": [
+        "BE1"
+      ]
     },
     {
       "@type": [
@@ -56,22 +58,8 @@
       ],
       "schema:name": "Central Bank of Brazil",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).BR1",
-      "schema:alternateName": "BR1",
-      "schema:contactPoint": [
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Mr. Renato Baldini Júnior",
-          "schema:contactType": "Deputy-Head of Department of Statistics (DSTAT)"
-        },
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Mr. Fernando Lemos",
-          "schema:contactType": "Deputy-Head of Department of Statistics (DSTAT)"
-        }
+      "schema:alternateName": [
+        "BR1"
       ]
     },
     {
@@ -80,7 +68,9 @@
       ],
       "schema:name": "Statistics Canada",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).CA1",
-      "schema:alternateName": "CA1",
+      "schema:alternateName": [
+        "CA1"
+      ],
       "schema:description": "Statistics Canada"
     },
     {
@@ -89,7 +79,9 @@
       ],
       "schema:name": "Swiss Federal Statistical Office",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).CH1",
-      "schema:alternateName": "CH1",
+      "schema:alternateName": [
+        "CH1"
+      ],
       "schema:description": "Swiss Federal Statistical Office FSO"
     },
     {
@@ -98,7 +90,9 @@
       ],
       "schema:name": "Banco Central de Chile",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).CL2",
-      "schema:alternateName": "CL2"
+      "schema:alternateName": [
+        "CL2"
+      ]
     },
     {
       "@type": [
@@ -106,32 +100,17 @@
       ],
       "schema:name": "Germany Deutsche Bundesbank",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).DE2",
-      "schema:alternateName": "DE2",
-      "schema:contactPoint": [
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Sonja Babl",
-          "schema:contactType": "Correspondent",
-          "schema:email": "sonja.babl@bundesbank.de"
-        },
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Lutz Schneider",
-          "schema:contactType": "Correspondent",
-          "schema:email": "lutz.schneider@bundesbank.de"
-        },
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Mr. Rauch",
-          "schema:contactType": "IT Expert"
-        }
-      ]
+      "schema:alternateName": [
+        "DE2"
+      ],
+      "schema:contactPoint": {
+        "@type": [
+          "schema:ContactPoint"
+        ],
+        "schema:name": "Sonja Babl",
+        "schema:contactType": "Correspondent",
+        "schema:email": "sonja.babl@bundesbank.de"
+      }
     },
     {
       "@type": [
@@ -139,7 +118,9 @@
       ],
       "schema:name": "France Banque de France",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).FR2",
-      "schema:alternateName": "FR2"
+      "schema:alternateName": [
+        "FR2"
+      ]
     },
     {
       "@type": [
@@ -147,32 +128,15 @@
       ],
       "schema:name": "IMF",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).IMF",
-      "schema:contactPoint": [
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Bibson Joseph",
-          "schema:contactType": "Project Manager",
-          "schema:email": "bjoseph@imf.org",
-          "schema:telephone": "+1 (202) 623 4130"
-        },
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Gareth McGuinness",
-          "schema:contactType": "Sponsor",
-          "schema:email": "rpiche@imf.org"
-        },
-        {
-          "@type": [
-            "schema:ContactPoint"
-          ],
-          "schema:name": "Nalini Umashankar",
-          "schema:contactType": "Project Manager"
-        }
-      ]
+      "schema:contactPoint": {
+        "@type": [
+          "schema:ContactPoint"
+        ],
+        "schema:name": "Bibson Joseph",
+        "schema:contactType": "Project Manager",
+        "schema:email": "bjoseph@imf.org",
+        "schema:telephone": "+1 (202) 623 4130"
+      }
     },
     {
       "@type": [
@@ -180,7 +144,9 @@
       ],
       "schema:name": "Japan Financial Services Agency",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).JP6",
-      "schema:alternateName": "JP6"
+      "schema:alternateName": [
+        "JP6"
+      ]
     },
     {
       "@type": [
@@ -188,7 +154,9 @@
       ],
       "schema:name": "Euronext Amsterdam",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).NL5",
-      "schema:alternateName": "NL5"
+      "schema:alternateName": [
+        "NL5"
+      ]
     },
     {
       "@type": [
@@ -196,7 +164,9 @@
       ],
       "schema:name": "Banco Central de Reserva del Perú",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).PE2",
-      "schema:alternateName": "PE2"
+      "schema:alternateName": [
+        "PE2"
+      ]
     },
     {
       "@type": [
@@ -204,7 +174,9 @@
       ],
       "schema:name": "Portugal - Banco de Portugal",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).PT2",
-      "schema:alternateName": "PT2"
+      "schema:alternateName": [
+        "PT2"
+      ]
     },
     {
       "@type": [
@@ -212,7 +184,9 @@
       ],
       "schema:name": "Bucharest Stock Exchange",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).RO4",
-      "schema:alternateName": "RO4"
+      "schema:alternateName": [
+        "RO4"
+      ]
     },
     {
       "@type": [
@@ -220,7 +194,9 @@
       ],
       "schema:name": "National Bank of Slovakia",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).SK1",
-      "schema:alternateName": "SK1"
+      "schema:alternateName": [
+        "SK1"
+      ]
     },
     {
       "@type": [
@@ -228,7 +204,9 @@
       ],
       "schema:name": "United States Board of Governors of the Federal Reserve System (USA)",
       "@id": "urn:sdmx:org.sdmx.infomodel.base.DataProvider=IMF:DATA_PROVIDERS(1.0).US3",
-      "schema:alternateName": "US3"
+      "schema:alternateName": [
+        "US3"
+      ]
     }
   ],
   "schema:keywords": [
@@ -254,9 +232,11 @@
         "Data Domain"
       ],
       "schema:description": "Data Domain",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).DATA_DOMAIN"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).DATA_DOMAIN"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -293,9 +273,11 @@
         "Reference Country or area"
       ],
       "schema:description": "Reference Country or area",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).REF_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).REF_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -332,9 +314,11 @@
         "Economic Indicator"
       ],
       "schema:description": "Economic Indicator",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).INDICATOR"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).INDICATOR"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -371,9 +355,11 @@
         "Counterpart Area"
       ],
       "schema:description": "Counterpart Area",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COUNTERPART_AREA"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COUNTERPART_AREA"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -410,9 +396,11 @@
         "Frequency"
       ],
       "schema:description": "The time interval at which observations occur over a given time period.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).FREQ"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).FREQ"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -449,9 +437,11 @@
         "Time period"
       ],
       "schema:description": "The period of time or point in time to which the measured observation refers.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_PERIOD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_PERIOD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -466,9 +456,11 @@
         "Comment"
       ],
       "schema:description": "Comment",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COMMENT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).COMMENT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -486,9 +478,11 @@
         "Base Period"
       ],
       "schema:description": "Base Period",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).BASE_PER"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).BASE_PER"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:qualifies": {
@@ -506,9 +500,11 @@
         "Unit Multiplier"
       ],
       "schema:description": "Unit Multiplier",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).UNIT_MULT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).UNIT_MULT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -548,9 +544,11 @@
         "Observation Status"
       ],
       "schema:description": "Observation Status",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).OBS_STATUS"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ECOFIN_CONCEPTS(1.0).OBS_STATUS"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -590,9 +588,11 @@
         "Time format"
       ],
       "schema:description": "Technical format in which time is represented for the measured phenomenon.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_FORMAT"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_FORMAT"
+        }
+      ],
       "cdif:role": "Attribute",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -632,9 +632,11 @@
         "Observation"
       ],
       "schema:description": "The value of a particular variable at a particular period.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).OBS_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).OBS_VALUE"
+        }
+      ],
       "cdif:role": "Measure",
       "cdif:physicalDataType": "xsd:string"
     }

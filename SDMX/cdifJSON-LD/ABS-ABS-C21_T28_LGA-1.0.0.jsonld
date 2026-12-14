@@ -4,7 +4,7 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/"
   },
   "@id": "https://data.api.abs.gov.au/rest/v1/dataflow/ABS/C21_T28_LGA/1.0.0",
@@ -80,9 +80,11 @@
         "Age"
       ],
       "schema:description": "This variable collects each person's age. If age is not reported, it is imputed. See Imputation flag for age [(IFAGEP)](https://www.abs.gov.au/census/guide-census-data/census-dictionary/2021/variables-topic/population/imputation-flag-age-ifagep). For infants aged less than one year, 0 years of age is recorded. Data is also available in5 year groups [(AGE5P)](https://www.abs.gov.au/census/guide-census-data/census-dictionary/2021/variables-topic/population/age-five-year-groups-age5p) and 10 year groups [(AGE10P)](https://www.abs.gov.au/census/guide-census-data/census-dictionary/2021/variables-topic/population/age-ten-year-groups-age10p).",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_PERSON(1.0.0).AGEP"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_PERSON(1.0.0).AGEP"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -119,9 +121,11 @@
         "Core activity need for assistance"
       ],
       "schema:description": "This variable records the number of people with a profound or severe core activity limitation. People with a profound or severe core activity limitation are those needing assistance in their day to day lives in one or more of the three core activity areas of self-care, mobility and communication because of: * a long-term health condition (lasting six months or more) * a disability (lasting six months or more) * old age",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_PERSON(1.0.0).ASSNP"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_PERSON(1.0.0).ASSNP"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -158,9 +162,11 @@
         "Sex"
       ],
       "schema:description": "This variable records each person’s sex. A person's sex is based on their sex characteristics, such as their chromosomes, hormones and reproductive organs. If sex is not stated it is imputed. See also Imputation flag for sex ([IFSEXP](https://www.abs.gov.au/census/guide-census-data/census-dictionary/2021/variables-topic/population/imputation-flag-sex-ifsexp)).",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_PERSON(1.0.0).SEXP"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_C21_PERSON(1.0.0).SEXP"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -197,9 +203,11 @@
         "Region"
       ],
       "schema:description": "Region",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -236,9 +244,11 @@
         "Region Type"
       ],
       "schema:description": "Region Type",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION_TYPE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).REGION_TYPE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -275,9 +285,11 @@
         "State"
       ],
       "schema:description": "State",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).STATE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_GEOGRAPHY(1.0.0).STATE"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "xsd:string",
       "cdif:takesSubstantiveValuesFrom": {
@@ -314,9 +326,11 @@
         "Time Period"
       ],
       "schema:description": "Timespan or point in time for which the observation refers.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).TIME_PERIOD"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).TIME_PERIOD"
+        }
+      ],
       "cdif:role": "Dimension",
       "cdif:physicalDataType": "ObservationalTimePeriod"
     },
@@ -331,9 +345,11 @@
         "Observation Value"
       ],
       "schema:description": "The observed value of the variable identified by the series dimension values.",
-      "schema:propertyID": {
-        "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).OBS_VALUE"
-      },
+      "schema:propertyID": [
+        {
+          "@id": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ABS:CS_COMMON(1.0.0).OBS_VALUE"
+        }
+      ],
       "cdif:role": "Measure",
       "cdif:physicalDataType": "xsd:double"
     }
