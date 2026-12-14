@@ -276,23 +276,53 @@ def _t_text(value, src, rule, out):
     return value if value not in (None, "", []) else None
 
 
+def _citation_address(item):
+    """The web address of a cited work, or None.
+
+    Its url, its @id, or a name that is itself an address; failing those, a DOI
+    in its identifier, resolved at doi.org.
+    """
+    name = item.get("name")
+    for u in (item.get("url"), item.get("@id"), name):
+        if isinstance(u, str) and u.startswith(("http://", "https://")):
+            return u
+    ids = item.get("identifier")
+    for ident in ids if isinstance(ids, list) else [ids]:
+        if isinstance(ident, dict):
+            ident = ident.get("value") or ident.get("url") or ident.get("@id")
+        if not isinstance(ident, str):
+            continue
+        if ident.startswith(("http://", "https://")):
+            return ident
+        doi = DOI_PATTERN.search(ident)
+        if doi:
+            return f"https://doi.org/{doi.group(1)}"
+    return None
+
+
 def _t_citation(value, src, rule, out):
     """A cited work -> a schema:LinkRole, the shape CDIF's relatedLink takes.
 
-    Only a citation that gives a web address can be a link: its url, its @id,
-    or a name that is itself an address. One that gives none is not carried.
+    The target gives the work's web address when it has one (see
+    _citation_address) and its name; a citation that is only prose becomes a
+    target with the prose as its schema:name and no schema:url. A work that
+    gives neither an address nor a name is not carried.
     """
     links = []
     for item in value if isinstance(value, list) else [value]:
         if isinstance(item, str):
             item = {"name": item}
-        name = item.get("name")
-        url = next((u for u in (item.get("url"), item.get("@id"), name)
-                    if isinstance(u, str) and u.startswith(("http://", "https://"))), None)
-        if not url:
+        if not isinstance(item, dict):
             continue
-        target = {"@type": ["schema:EntryPoint"], "schema:url": url}
-        if isinstance(name, str) and name != url:
+        name = item.get("name")
+        name = name.strip() if isinstance(name, str) else None
+        url = _citation_address(item)
+        if not url and not name:
+            continue
+        target = {"@type": ["schema:EntryPoint"]}
+        if url:
+            target["schema:url"] = url
+        if name and name != url:
             target["schema:name"] = name
         links.append({"@type": ["schema:LinkRole"],
                       "schema:linkRelationship": "schema:citation",
