@@ -756,9 +756,12 @@ def tf_distribution(values, ctx):
         u = _url(ru.get("URL"))
         if not u:
             continue
-        d = {"@type": ["schema:DataDownload", "schema:Collection"],
+        # The access address goes in schema:contentUrl, as dcat:accessURL does in
+        # the DCAT mapping. Typing it schema:Collection as well would oblige the
+        # record to list the members in schema:hasPart, which UMM-C does not give.
+        d = {"@type": ["schema:DataDownload"],
              "schema:name": ru.get("Subtype") or ru.get("Type"),
-             "schema:url": u}
+             "schema:contentUrl": u}
         if ru.get("Description"):
             d["schema:description"] = ru["Description"]
         mime = (ru.get("GetData") or {}).get("MimeType")
@@ -801,10 +804,10 @@ def tf_s3(values, ctx):
         desc = ("Direct in-region access from AWS %s. S3 prefixes: %s. Temporary "
                 "credentials: %s" % (s.get("Region"), ", ".join(prefixes),
                                      s.get("S3CredentialsAPIEndpoint")))
-        d = {"@type": ["schema:DataDownload", "schema:Collection"],
+        d = {"@type": ["schema:DataDownload"],
              "schema:name": "AWS S3 direct access (%s)" % s.get("Region"),
              "schema:description": desc,
-             "schema:url": _url(s.get("S3CredentialsAPIDocumentationURL"))
+             "schema:contentUrl": _url(s.get("S3CredentialsAPIDocumentationURL"))
              or _url(s.get("S3CredentialsAPIEndpoint"))}
         fmts = _formats(ctx)
         if fmts:

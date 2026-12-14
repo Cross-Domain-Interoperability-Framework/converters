@@ -98,9 +98,11 @@ fall back as described below.
   use keywords. GHRC is flagged `has-variables` in CMR but has no associated
   variables. ASF Sentinel-1 still gets 77 keyword "variables", because its
   keywords are deep.
-- **Distributions**: GET DATA links become `schema:DataDownload` +
-  `schema:Collection` with `schema:url`, because they are portals and
-  directories rather than files. USE SERVICE API links (OPeNDAP, …) become
+- **Distributions**: GET DATA links become `schema:DataDownload` with the
+  link in `schema:contentUrl`. They are portals and directories rather than
+  files, but CDIF 2.0 reserves a `schema:Collection` distribution for one that
+  lists its members in `schema:hasPart`, which UMM-C does not give. USE SERVICE
+  API links (OPeNDAP, …) become
   `schema:WebAPI`. `DirectDistributionInformation` becomes an "AWS S3 direct
   access" distribution whose description lists the bucket prefixes.
   Documentation, visualization and tool links become `schema:relatedLink`
