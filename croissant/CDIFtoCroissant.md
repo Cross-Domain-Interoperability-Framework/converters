@@ -34,7 +34,7 @@ The output uses the standard Croissant 1.1 `@context` (schema.org IRIs are `http
 | `dct` | `http://purl.org/dc/terms/` | Croissant (`conformsTo`) |
 | `prov` | `http://www.w3.org/ns/prov#` | CDIF pass-through |
 | `dqv` | `http://www.w3.org/ns/dqv#` | CDIF pass-through |
-| `cdi` | `http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/` | CDIF pass-through |
+| `cdi` | `http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/` | CDIF pass-through |
 | `cdif` | `https://w3id.org/cdif/` | CDIF pass-through |
 | `csvw` | `http://www.w3.org/ns/csvw#` | CDIF pass-through |
 | `dcterms` | `http://purl.org/dc/terms/` | CDIF pass-through |
@@ -121,7 +121,7 @@ Croissant requires `contentUrl`, `encodingFormat`, and `sha256`/`md5` on every `
 1. Scan `schema:distribution` (top-level tabular `cdi:TabularTextDataSet`) and `schema:hasPart` (archive components) for nodes carrying `cdif:hasPhysicalMapping`.
 2. For each such file, create a `cr:RecordSet` named after the file (minus extension). **Its `@id` is made distinct from the source `cr:FileObject` `@id`** (a `_records` suffix when they would collide) â€” otherwise JSON-LD merges the two same-`@id` nodes and breaks Croissant processing.
 3. For each `cdif:hasPhysicalMapping` entry (sorted by `cdif:index`), create a `cr:Field`:
-   - `@id` / `name`: `<recordset>/<column>` (column = the linked InstanceVariable's `cdif:name`/`schema:name`)
+   - `@id` / `name`: `<recordset>/<column>` (column = the linked InstanceVariable's `schema:name`; a CDIF 1.1 record's `cdif:name` is read first when present)
    - `source.fileObject`: the FileObject `@id` for this file
    - `source.extract.column`: the column label
    - `dataType`: mapped from the variable's `cdif:hasIntendedDataType`, then its `cdif:physicalDataType`, then the mapping's `cdif:physicalDataType`
@@ -153,7 +153,7 @@ Datatype IRIs (e.g. `https://www.w3.org/TR/xmlschema-2/#decimal`) and `{"@id": â
 
 ## Property Mapping: Data Structure profile
 
-The CDIF **Data Structure profile** (`https://w3id.org/cdif/data_structure/1.0`) adds the full DDI-CDI structural model on each distribution via `cdif:isStructuredBy`. Croissant has no equivalent structural layer, so most of it is documented here as a conceptual crosswalk; the converter realizes the parts that map cleanly onto RecordSet/Field.
+The CDIF **Data Structure profile** (`https://w3id.org/cdif/data_structure/2.0`) adds the full DDI-CDI structural model on each distribution via `cdif:isStructuredBy`. Croissant has no equivalent structural layer, so most of it is documented here as a conceptual crosswalk; the converter realizes the parts that map cleanly onto RecordSet/Field.
 
 | CDIF (Data Structure profile) | Croissant | Handling |
 |---|---|---|

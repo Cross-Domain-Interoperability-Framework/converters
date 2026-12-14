@@ -36,6 +36,7 @@ import json
 import os
 import sys
 import argparse
+import base64
 import re
 from copy import deepcopy
 from pathlib import Path
@@ -63,7 +64,7 @@ CDIF_CONTEXT = {
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "spdx": "http://spdx.org/rdf/terms#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
     "prov": "http://www.w3.org/ns/prov#",
@@ -273,6 +274,60 @@ def croissant_curie(key, context=None):
 
 def _t_text(value, src, rule, out):
     return value if value not in (None, "", []) else None
+
+
+def _citation_address(item):
+    """The web address of a cited work, or None.
+
+    Its url, its @id, or a name that is itself an address; failing those, a DOI
+    in its identifier, resolved at doi.org.
+    """
+    name = item.get("name")
+    for u in (item.get("url"), item.get("@id"), name):
+        if isinstance(u, str) and u.startswith(("http://", "https://")):
+            return u
+    ids = item.get("identifier")
+    for ident in ids if isinstance(ids, list) else [ids]:
+        if isinstance(ident, dict):
+            ident = ident.get("value") or ident.get("url") or ident.get("@id")
+        if not isinstance(ident, str):
+            continue
+        if ident.startswith(("http://", "https://")):
+            return ident
+        doi = DOI_PATTERN.search(ident)
+        if doi:
+            return f"https://doi.org/{doi.group(1)}"
+    return None
+
+
+def _t_citation(value, src, rule, out):
+    """A cited work -> a schema:LinkRole, the shape CDIF's relatedLink takes.
+
+    The target gives the work's web address when it has one (see
+    _citation_address) and its name; a citation that is only prose becomes a
+    target with the prose as its schema:name and no schema:url. A work that
+    gives neither an address nor a name is not carried.
+    """
+    links = []
+    for item in value if isinstance(value, list) else [value]:
+        if isinstance(item, str):
+            item = {"name": item}
+        if not isinstance(item, dict):
+            continue
+        name = item.get("name")
+        name = name.strip() if isinstance(name, str) else None
+        url = _citation_address(item)
+        if not url and not name:
+            continue
+        target = {"@type": ["schema:EntryPoint"]}
+        if url:
+            target["schema:url"] = url
+        if name and name != url:
+            target["schema:name"] = name
+        links.append({"@type": ["schema:LinkRole"],
+                      "schema:linkRelationship": "schema:citation",
+                      "schema:target": target})
+    return links or None
 
 
 def _t_iri(value, src, rule, out):
@@ -615,6 +670,22 @@ def _parse_content_size(size_str):
     return text
 
 
+def _hex_digest(value, nbytes):
+    """The digest in hexadecimal, as spdx:checksumValue requires.
+
+    Kaggle writes its MD5 in base64. A value that is not hexadecimal and
+    decodes to a digest of the right length is the same digest re-encoded.
+    """
+    if isinstance(value, str) and not re.fullmatch(r"[0-9a-fA-F]+", value):
+        try:
+            raw = base64.b64decode(value, validate=True)
+        except ValueError:
+            return value
+        if len(raw) == nbytes:
+            return raw.hex()
+    return value
+
+
 def _convert_checksum(fobj):
     """Croissant sha256/md5 -> CDIF spdx:checksum dict, drop nil placeholder."""
     sha = fobj.get("sha256")
@@ -622,14 +693,14 @@ def _convert_checksum(fobj):
         return {
             "@type": ["spdx:Checksum"],
             "spdx:algorithm": "SHA256",
-            "spdx:checksumValue": sha,
+            "spdx:checksumValue": _hex_digest(sha, 32),
         }
     md5 = fobj.get("md5")
     if md5:
         return {
             "@type": ["spdx:Checksum"],
             "spdx:algorithm": "MD5",
-            "spdx:checksumValue": md5,
+            "spdx:checksumValue": _hex_digest(md5, 16),
         }
     return None
 
@@ -1159,7 +1230,7 @@ def _convert_fields_to_cdif(record_sets_by_file, node_for_file_id, verbose=False
 
             eq = _field_equivalent_property(fld)
             if eq:
-                var_node["schema:propertyID"] = _property_id(eq)
+                var_node["schema:propertyID"] = [_property_id(eq)]
 
             # Croissant dataType -> current cdif: shape: a single-valued
             # cdif:physicalDataType (xsd token) on the variable, plus the
@@ -1467,6 +1538,7 @@ CROISSANT_TO_CDIF = _engine.MappingSet(
     transforms={
         "structural": _t_structural, "agent-part": _t_agent_part, "passthrough": _t_passthrough,
         "": _t_text, "text": _t_text, "iri": _t_iri, "idref": _t_idref,
+        "citation": _t_citation,
         "date": _t_date, "list": _t_list, "langcode": _t_langcode,
         "identifier": _t_identifier, "license": _t_license,
         "derived": _t_derived, "agent": _t_agent, "funding": _t_funding,
@@ -1672,6 +1744,8 @@ def convert(croissant, verbose=False):
             out["schema:distribution"] = data_dist
         if members:
             out["schema:hasPart"] = [_download_to_resource_part(dd) for dd in members]
+            # a dataset with parts of its own is also a collection (Manifest profile)
+            out["@type"] = ["schema:Dataset", "schema:Collection"]
         if verbose:
             print(f"  distribution split: {len(data_dist)} distribution(s) "
                   f"({sum(len(g) for g in rep_sets)} of them alternative "
@@ -1771,6 +1845,14 @@ def convert(croissant, verbose=False):
         attached_files = sum(1 for n in node_for_file_id.values()
                              if "cdif:hasPhysicalMapping" in n)
         print(f"  cdif:hasPhysicalMapping attached to {attached_files} file(s)")
+
+    # A source prefix that nothing in the record uses is dropped. Croissant
+    # binds some prefixes CDIF pins to another namespace (wd: is wikidata.org/wiki/
+    # there and wikidata.org/entity/ in CDIF), and an unused binding would fail
+    # that pin for nothing.
+    used = json.dumps({k: v for k, v in out.items() if k != "@context"})
+    for prefix in [p for p in ctx if p not in CDIF_CONTEXT and '"%s:' % p not in used]:
+        del ctx[prefix]
 
     return out
 

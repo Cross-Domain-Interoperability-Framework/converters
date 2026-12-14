@@ -95,7 +95,9 @@ hardcoded list. In practice this means:
   `schema:variableMeasured` nor claims `data_description`.
 - `manifest/2.0` — when an archive distribution carries member files (a
   `schema:DataDownload` with `schema:hasPart`), as Kaggle zip datasets do. Detected
-  automatically; no source-specific special-casing.
+  automatically; no source-specific special-casing. A dataset that has parts of its
+  own (`schema:hasPart` on the Dataset) is also typed `schema:Collection`, as the
+  Manifest profile requires.
 - `data_structure/2.0` — when keys gave a file a `cdif:isStructuredBy` structure.
 
 ```json
@@ -148,7 +150,7 @@ collects the components as `schema:MediaObject`s.
 | `encodingFormat` (string) | `schema:encodingFormat` (array of one) | CDIF prefers array |
 | `contentSize` (string) | `schema:contentSize` (string) | A size in bytes (`"245000 B"`, or a bare number) becomes the bare count `"245000"`; any other unit (`"2.4 MB"`) is kept as written. The same on a distribution, a package member's distribution and an archive part |
 | `sha256` | `spdx:checksum` (`spdx:algorithm` `SHA256`) | The nil placeholder (64 zeros) the forward converter emits is recognized and dropped |
-| `md5` | `spdx:checksum` (`spdx:algorithm` `MD5`) | Used when `sha256` is absent |
+| `md5` | `spdx:checksum` (`spdx:algorithm` `MD5`) | Used when `sha256` is absent. A digest given in base64 (Kaggle) is written in hexadecimal |
 | `name` | `schema:name` | Direct |
 | `description` | `schema:description` | Direct |
 

@@ -53,7 +53,7 @@ CDIF_OUTPUT_CONTEXT = {
     "spdx": "http://spdx.org/rdf/terms#",
     "time": "http://www.w3.org/2006/time#",
     "sf": "http://www.opengis.net/ont/sf#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "csvw": "http://www.w3.org/ns/csvw#",
     "nxs": "https://manual.nexusformat.org/classes/",
 }

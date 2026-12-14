@@ -137,6 +137,9 @@ def convert_creators(items, default_type):
         node = convert(it)
         if "@type" not in node:
             node = {"@type": [default_type], **node}
+        # on an agent, schema:sameAs is an array
+        if "schema:sameAs" in node and not isinstance(node["schema:sameAs"], list):
+            node["schema:sameAs"] = [node["schema:sameAs"]]
         out.append(node)
     return out
 
@@ -223,6 +226,17 @@ def convert_variables(items):
         desc = node.get("schema:description")
         if isinstance(desc, str):
             node["schema:description"] = desc.strip()
+        # the source quotes some numeric bounds; CDIF's minValue/maxValue are numbers
+        for key in ("schema:minValue", "schema:maxValue"):
+            if isinstance(node.get(key), str):
+                try:
+                    node[key] = float(node[key])
+                except ValueError:
+                    pass
+        # on a variable, schema:propertyID is an array
+        pid = node.get("schema:propertyID")
+        if pid is not None and not isinstance(pid, list):
+            node["schema:propertyID"] = [pid]
         out.append(node)
     return out
 
@@ -418,7 +432,8 @@ def convert_document(src, source_filename, harvest_date, provenance=True):
     if src.get("spatialCoverage"):
         doc["schema:spatialCoverage"] = convert_spatial_coverage(src["spatialCoverage"])
     if src.get("temporalCoverage"):
-        doc["schema:temporalCoverage"] = src["temporalCoverage"]
+        coverage = src["temporalCoverage"]
+        doc["schema:temporalCoverage"] = coverage if isinstance(coverage, list) else [coverage]
 
     if src.get("measurementTechnique"):
         doc["schema:measurementTechnique"] = convert_measurement_technique(

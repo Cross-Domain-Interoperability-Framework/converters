@@ -75,7 +75,7 @@ CDIF_CONTEXT = {
     "prov": "http://www.w3.org/ns/prov#",
 }
 OPTIONAL_PREFIXES = {
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
 }
 ARRAY_TARGETS = {
@@ -358,13 +358,15 @@ def _organization(el, fallback_id):
     if el.get("urn"):
         org["@id"] = el.get("urn")
     if el.get("id") and el.get("id") != org["schema:name"]:
-        org["schema:alternateName"] = el.get("id")
+        org["schema:alternateName"] = [el.get("id")]
     desc = description_of(el)
     if desc:
         org["schema:description"] = desc
-    points = [p for p in (_contact(c) for c in el.findall("str:Contact", NS)) if p]
+    # CDIF's contactPoint is one contact with an email or a web page: the first such
+    points = [p for p in (_contact(c) for c in el.findall("str:Contact", NS))
+              if p and (p.get("schema:email") or p.get("schema:url"))]
     if points:
-        org["schema:contactPoint"] = points
+        org["schema:contactPoint"] = points[0]
     return org
 
 
@@ -521,7 +523,7 @@ def tf_variable(values, ctx):
         desc = description_of(concept) or label
         var["schema:description"] = desc or "SDMX %s %s" % (ln(comp), cid)
         if ident is not None and _ref(ident) is not None:
-            var["schema:propertyID"] = {"@id": msg.concept_urn(ident)}
+            var["schema:propertyID"] = [{"@id": msg.concept_urn(ident)}]
         var["cdif:role"] = ROLES[ln(comp)]
         enum, text_type = _representation(comp, msg)
         if enum is not None:

@@ -34,7 +34,9 @@
       "schema:Organization"
     ],
     "schema:name": "Global Hydrometeorology Resource Center, Marshall Space Flight Center, NASA",
-    "schema:alternateName": "NASA/MSFC/GHRC",
+    "schema:alternateName": [
+      "NASA/MSFC/GHRC"
+    ],
     "schema:telephone": "+1 256-961-7932",
     "schema:contactPoint": {
       "@type": [
@@ -65,7 +67,9 @@
           "schema:Organization"
         ],
         "schema:name": "Global Hydrometeorology Resource Center, Marshall Space Flight Center, NASA",
-        "schema:alternateName": "NASA/MSFC/GHRC",
+        "schema:alternateName": [
+          "NASA/MSFC/GHRC"
+        ],
         "schema:telephone": "+1 256-961-7932",
         "schema:contactPoint": {
           "@type": [
@@ -189,11 +193,10 @@
   "schema:distribution": [
     {
       "@type": [
-        "schema:DataDownload",
-        "schema:Collection"
+        "schema:DataDownload"
       ],
       "schema:name": "Earthdata Search",
-      "schema:url": "https://search.earthdata.nasa.gov/search/granules?p=C2303212754-GHRC_DAAC",
+      "schema:contentUrl": "https://search.earthdata.nasa.gov/search/granules?p=C2303212754-GHRC_DAAC",
       "schema:description": "Earthdata Search allows users to search, discover, visualize, refine, and access NASA Earth Observation data.",
       "schema:encodingFormat": [
         "application/x-netcdf",
@@ -202,12 +205,11 @@
     },
     {
       "@type": [
-        "schema:DataDownload",
-        "schema:Collection"
+        "schema:DataDownload"
       ],
       "schema:name": "AWS S3 direct access (us-west-2)",
       "schema:description": "Direct in-region access from AWS us-west-2. S3 prefixes: ghrcw-protected/isslis_v2_fin__2/. Temporary credentials: https://data.ghrc.earthdata.nasa.gov/s3credentials",
-      "schema:url": "https://data.ghrc.earthdata.nasa.gov/s3credentialsREADME",
+      "schema:contentUrl": "https://data.ghrc.earthdata.nasa.gov/s3credentialsREADME",
       "schema:encodingFormat": [
         "application/x-netcdf",
         "application/x-hdf"
@@ -416,10 +418,10 @@
     },
     "dcterms:conformsTo": [
       {
-        "@id": "https://w3id.org/cdif/core/1.1"
+        "@id": "https://w3id.org/cdif/core/2.0"
       },
       {
-        "@id": "https://w3id.org/cdif/discovery/1.1"
+        "@id": "https://w3id.org/cdif/discovery/2.0"
       },
       {
         "@id": "https://w3id.org/cdif/provenance/1.0"

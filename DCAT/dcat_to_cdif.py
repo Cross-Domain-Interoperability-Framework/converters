@@ -936,7 +936,7 @@ def _tf_measurement(value, ds, rule, doc):
         if val is None or val == "":
             continue
         out.append({"@type": ["dqv:QualityMeasurement"],
-                    "dqv:isMeasurementOf": rule["subject_id"],
+                    "dqv:isMeasurementOf": [rule["subject_id"]],
                     "dqv:value": val})
     return out or None
 
@@ -1764,7 +1764,7 @@ def convert_distribution(dist):
     types = " ".join(_as_list(dist.get("@type")))
     if result.get("schema:serviceType") or "DataService" in types:
         result["@type"] = ["schema:WebAPI"]
-        result.setdefault("schema:serviceType", "dcat:DataService")
+        result.setdefault("schema:serviceType", ["dcat:DataService"])
         # Typing a distribution as a WebAPI incurs the obligations CDIF puts on
         # one: a terms-of-service statement and at least one action saying how
         # it is invoked. Emitting the type without them produced a record that
@@ -1784,7 +1784,7 @@ def convert_distribution(dist):
             got = _tf_iri(terms, dist, {"subject_id": "terms"}, result) if terms else None
             if isinstance(got, list):
                 got = got[0] if got else None
-            result["schema:termsOfService"] = got or NIL
+            result["schema:termsOfService"] = [got or NIL]
     # Emitted even when nothing but the type is known. The source asserts that
     # this dataset HAS a distribution; dropping it would say the dataset has
     # none. The access URL then becomes the nil URI, which says the value is

@@ -568,7 +568,8 @@ def _nonempty_affiliation(value, node, rule, notes):
     named = [{"@type": "Organization", "name": v} if isinstance(v, str) else v for v in _as_list(value)]
     kept = [a for a in map(lambda v: _convert_value(v, "affiliation", notes), named)
             if not isinstance(a, dict) or [k for k in a if k != "@type"]]
-    return (kept if isinstance(value, list) else kept[0]) if kept else None
+    # CDIF's affiliation is one organization: a list of one is that organization
+    return (kept if isinstance(value, list) and len(kept) > 1 else kept[0]) if kept else None
 
 
 def _grant_per_funder(value, node, rule, notes):
@@ -1364,6 +1365,9 @@ def convert_record(hit, build=""):
     doc = {"@context": dict(CDIF_CONTEXT), **convert_node(rec, ROOT_CLASS, changes)}
     _place_deferred(doc)
     doc.setdefault("@type", ["schema:Dataset"])
+    # a dataset with parts of its own is also a collection (Manifest profile)
+    if doc.get("schema:hasPart") and "schema:Collection" not in doc["@type"]:
+        doc["@type"] = _as_list(doc["@type"]) + ["schema:Collection"]
 
     dataset_id = doc.get("@id", "")
     record = doc.setdefault("schema:subjectOf", {})

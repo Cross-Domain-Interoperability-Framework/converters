@@ -47,7 +47,7 @@ python EML/eml_to_cdif.py eml.xml -o out/ --landing-url https://search.dataone.o
 | GBIF `citation` | `schema:creditText` |
 | GBIF `bibliography` | `schema:relatedLink` LinkRoles to the publications that have a DOI or URL |
 | `distribution` download URLs | `schema:distribution` DataDownloads |
-| `dataTable` | A distribution typed `schema:DataDownload` and `cdi:TabularTextDataSet` (below) |
+| `dataTable` | A distribution typed `schema:DataDownload`, and `cdi:TabularTextDataSet` when the record gives a delimited text format or gives no format but lists the table's attributes (below) |
 | `dataTable` attributes | `schema:variableMeasured` `cdi:InstanceVariable`s (below) |
 | `maintenance`, attribute code lists and missing-value codes, `access` | Not converted |
 
@@ -59,6 +59,7 @@ python EML/eml_to_cdif.py eml.xml -o out/ --landing-url https://search.dataone.o
 **Data tables.**
 - The distribution's `contentUrl` is the table's `physical/distribution` URL, its `name` the `entityName`, and its `description` the `entityDescription`.
 - A `simpleDelimited` text format gives `csvw:delimiter`, `csvw:quoteChar` and `csvw:headerRowCount` (from `numHeaderLines`), plus `text/csv` for a comma delimiter or `text/tab-separated-values` for a tab.
+- A table that states no format (no `physical`, or a `textFormat` with no layout) but lists its attributes is **assumed delimited**: `cdif:isDelimited` is `true` with no delimiter, because its physical mappings number the columns. A table that states fixed-width text or an externally defined or binary format stays a plain `schema:DataDownload`.
 - Each attribute has a `cdif:PhysicalMapping` in column order, indexed from 0.
 
 **Variables.**

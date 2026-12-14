@@ -184,7 +184,7 @@ def property_value(t):
         pv["schema:propertyID"] = {"@id": REGISTRY + "ark"}
         pv["schema:value"] = re.sub(r"^ark:(?=ark:)", "", t, flags=re.I)
     else:
-        pv["schema:propertyID"] = "dc:identifier"
+        pv["schema:propertyID"] = {"@id": "http://purl.org/dc/elements/1.1/identifier"}
         pv["schema:value"] = t
     url = resolve(t)
     if url:

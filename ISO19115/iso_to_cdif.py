@@ -133,7 +133,7 @@ ARRAY_TARGETS = {
     "schema:contributor", "schema:provider", "schema:sameAs", "schema:license",
     "schema:conditionsOfAccess", "schema:measurementTechnique", "schema:funding",
     "prov:wasGeneratedBy", "prov:wasDerivedFrom", "schema:additionalProperty",
-    "schema:image", "schema:additionalType", "schema:alternateName",
+    "schema:image", "schema:additionalType", "schema:alternateName", "schema:serviceType",
     "schema:potentialAction", "schema:dataset", "schema:publishingPrinciples",
 }
 ORDERED_TARGETS = {"schema:creator"}
@@ -590,7 +590,7 @@ def _place(name=None, geo=None, wkt=None, description=None):
     if wkt:
         p["geosparql:hasGeometry"] = {
             "@type": ["sf:Polygon"],   # every WKT built here is a POLYGON
-            "geosparql:asWKT": {"@type": "geosparql:wktLiteral", "@value": wkt}}
+            "geosparql:asWKT": [{"@type": "geosparql:wktLiteral", "@value": wkt}]}
     return p
 
 
@@ -798,7 +798,7 @@ def tf_image(values, ctx):
             img["schema:caption"] = cap
         fmt = txt(kid(g, "fileType"))
         if fmt:
-            img["schema:encodingFormat"] = fmt
+            img["schema:encodingFormat"] = [fmt]
         out.append(img)
     return out or None
 
@@ -960,7 +960,7 @@ def tf_distribution(values, ctx):
             if out:
                 part = {"@type": ["schema:MediaObject"], "schema:name": name or "member"}
                 if proto:
-                    part["schema:encodingFormat"] = proto
+                    part["schema:encodingFormat"] = [proto]
                 if desc:
                     part["schema:description"] = desc
                 out[-1].setdefault("schema:hasPart", []).append(part)
@@ -975,7 +975,7 @@ def tf_distribution(values, ctx):
             out.append({
                 "@type": ["schema:WebAPI"],
                 "schema:name": name or "%s service" % kind,
-                "schema:serviceType": proto or kind,
+                "schema:serviceType": [proto or kind],
                 "schema:termsOfService": ["not specified"],
                 "schema:potentialAction": [{
                     "@type": ["schema:Action"],
@@ -1385,14 +1385,14 @@ def convert_iso_to_cdif(xml, rows=None, detect=True, catalog=None):
     if xml.xpath(next((r["subject_xpath"] for r in rows if r.get("transform") == "servicetype"),
                       "/.."), namespaces=ns) or doc.get("schema:serviceType"):
         doc["@type"] = ["schema:Dataset", "schema:WebAPI"]
-        doc.setdefault("schema:serviceType", _term("unspecified service"))
+        doc.setdefault("schema:serviceType", [_term("unspecified service")])
         if not doc.get("schema:potentialAction"):
             doc["schema:potentialAction"] = [{
                 "@type": ["schema:Action"], "schema:name": "missing",
                 "schema:target": {"@type": ["schema:EntryPoint"], "schema:urlTemplate": NIL}}]
             changes.append("schema:potentialAction sentinel (no operations)")
-        if not doc.get("schema:termsOfService"):
-            doc["schema:termsOfService"] = ["not specified"]
+        terms = doc.get("schema:termsOfService") or "not specified"
+        doc["schema:termsOfService"] = terms if isinstance(terms, list) else [terms]
 
     # --- what CDIF requires and ISO may not supply --------------------------------
     if not doc.get("schema:name"):

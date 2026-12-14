@@ -50,7 +50,7 @@ FILES = ["ddi-common-to-cdif", "ddi25-to-cdif", "ddi122-to-cdif"]
 # canonical prefix -> IRI registry (superset; only used prefixes are emitted)
 PREFIXES = {
  "schema": "http://schema.org/",
- "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+ "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
  "cdif": "https://w3id.org/cdif/",
  "cdifq": "http://crossdomaininteroperability.org/cdifq/",
  "dcterms": "http://purl.org/dc/terms/",

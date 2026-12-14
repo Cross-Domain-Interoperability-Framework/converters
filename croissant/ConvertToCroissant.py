@@ -536,7 +536,9 @@ def _datatype_token(val):
 
 
 def _var_name(var_obj, default=""):
-    """Best human/column name of an InstanceVariable (cdif:name, then schema:name)."""
+    """Best human/column name of an InstanceVariable: schema:name, the one name
+    CDIF 2.0 has. A CDIF 1.1 record may still carry cdif:name (a string or an
+    array), which is read first when present."""
     nm = _get(var_obj, "cdif:name", "schema:name")
     if isinstance(nm, list):
         nm = nm[0] if nm else None
@@ -1071,7 +1073,7 @@ def convert_cdif_to_croissant(cdif, verbose=False):
         "dqv":    "http://www.w3.org/ns/dqv#",
         "dcterms": "http://purl.org/dc/terms/",
         "spdx":   "http://spdx.org/rdf/terms#",
-        "cdi":    "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+        "cdi":    "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
         "cdif":   "https://w3id.org/cdif/",
         "csvw":   "http://www.w3.org/ns/csvw#",
     }

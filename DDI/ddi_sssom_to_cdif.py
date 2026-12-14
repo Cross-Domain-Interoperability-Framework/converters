@@ -64,7 +64,7 @@ from ddi122_to_cdif import (  # noqa: E402
 CONTEXT = {
     "schema": "http://schema.org/", "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#", "prov": "http://www.w3.org/ns/prov#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/", "skos": "http://www.w3.org/2004/02/skos/core#",
     "csvw": "http://www.w3.org/ns/csvw#", "spdx": "http://spdx.org/rdf/terms#",
     "cdifq": "http://crossdomaininteroperability.org/cdifq/",
@@ -261,7 +261,7 @@ def build_contributors(root, maps, paths):
                     continue
                 agent = _agent_node(name, e.get("affiliation"))
                 if (e.get("abbr") or "").strip():
-                    agent["schema:alternateName"] = e.get("abbr").strip()
+                    agent["schema:alternateName"] = [e.get("abbr").strip()]
                 roles.append({"@type": ["schema:Role"],
                               "schema:roleName": (e.get("role") or "").strip() or role_name,
                               "schema:contributor": agent})
@@ -803,20 +803,11 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
         print(f"  [skipped] {len(skipped)} mapping(s) with a malformed object_json_path "
               f"(fix in the worksheet): {sorted(skipped)[:3]}...", file=sys.stderr)
 
-    if detect:
-        try:
-            sys.path.insert(0, os.path.normpath(os.path.join(HERE, "..", "validation")))
-            from detect_conformance import detect_conformance, apply_conformance
-            apply_conformance(doc, detect_conformance(doc))
-        except Exception as e:
-            if verbose:
-                print(f"  (conformance detection skipped: {e})", file=sys.stderr)
-
     # Type the metadata catalog record like ddi122_to_cdif.py's build_catalog_record:
     # a schema:Dataset bearing schema:additionalType {@id: dcat:CatalogRecord} and
     # schema:about the described dataset. The docDscr.* SSSOM rows fill its content
     # (identifier/maintainer/conformsTo/...) but cannot express this node typing, so
-    # add it here -- after conformance detection, which keys off the main dataset.
+    # add it here -- before conformance detection, whose core shapes look for it.
     # The IRI form (not the bare string) plus schema:about is what the discovery
     # mandatory SHACL shape's MINUS excludes, so the record is not held to the
     # dataset-mandatory requirements.
@@ -842,6 +833,15 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
                  "schema:about": {"@id": doc["@id"]}}
         typed.update(rec)
         doc["schema:subjectOf"] = typed
+
+    if detect:
+        try:
+            sys.path.insert(0, os.path.normpath(os.path.join(HERE, "..", "validation")))
+            from detect_conformance import detect_conformance, apply_conformance
+            apply_conformance(doc, detect_conformance(doc))
+        except Exception as e:
+            if verbose:
+                print(f"  (conformance detection skipped: {e})", file=sys.stderr)
 
     # When coded variables produced shared code lists, emit a flattened @graph
     # with the dataset first and each distinct code list as a sibling node

@@ -59,7 +59,7 @@ CDIF_CONTEXT = {
     "prov": "http://www.w3.org/ns/prov#",
 }
 ARRAY_TARGETS = {
-    "schema:keywords", "schema:publisher", "schema:creator", "schema:contributor",
+    "schema:keywords", "schema:contributor",
     "schema:license", "schema:conditionsOfAccess", "schema:spatialCoverage",
     "schema:temporalCoverage", "schema:distribution", "schema:relatedLink",
     "schema:additionalProperty", "schema:inLanguage",
@@ -544,7 +544,7 @@ def convert_ckan_to_cdif(pkg, host, rows=None, detect=True, catalog=None, retrie
     rid = "https://doi.org/" + doi if doi else "https://%s/dataset/%s" % (host, slug)
     doc = {"@context": doc.pop("@context"), "@id": rid, "@type": ["schema:Dataset"], **doc}
     if "cdi:" in json.dumps(doc):
-        doc["@context"]["cdi"] = "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/"
+        doc["@context"]["cdi"] = "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/"
 
     # --- identifier (a single PropertyValue; core's schema:identifier is not a list) ---
     if doi:

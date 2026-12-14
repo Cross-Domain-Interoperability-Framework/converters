@@ -4059,7 +4059,7 @@
   "file": "vdj_prjna272713.jsonld",
   "source": "vdj_prjna272713.json",
   "@id": "https://data.niaid.nih.gov/resources?id=vdj_prjna272713",
-  "passed": true,
+  "passed": false,
   "profiles": {
    "core/2.0": {
     "schema": {
@@ -4074,7 +4074,14 @@
      "status": "passed"
     },
     "shacl": {
-     "status": "passed"
+     "status": "failed",
+     "errors": [
+      "http://schema.org/temporalCoverage: A temporalCoverage object must declare @type time:ProperInterval",
+      "http://schema.org/temporalCoverage: A temporalCoverage object must declare @type time:ProperInterval",
+      "http://schema.org/temporalCoverage: A temporalCoverage object must declare @type time:ProperInterval",
+      "http://schema.org/temporalCoverage: A temporalCoverage object must declare @type time:ProperInterval",
+      "http://schema.org/temporalCoverage: A temporalCoverage object must declare @type time:ProperInterval"
+     ]
     }
    },
    "niaid/1.0": {

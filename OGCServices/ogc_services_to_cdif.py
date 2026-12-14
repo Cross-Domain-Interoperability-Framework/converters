@@ -75,7 +75,7 @@ CDIF_CONTEXT = {
 ARRAY_TARGETS = {
     "schema:keywords", "schema:provider", "schema:contributor", "schema:conditionsOfAccess",
     "schema:license", "schema:potentialAction", "schema:dataset", "schema:spatialCoverage",
-    "schema:relatedLink",
+    "schema:relatedLink", "schema:serviceType",
 }
 
 
@@ -559,7 +559,8 @@ def convert_capabilities_to_cdif(root, rows=None, detect=True, catalog=None,
     if not doc.get("schema:license") and not doc.get("schema:conditionsOfAccess"):
         doc["schema:license"] = [{"@id": NIL}]
         changes.append("schema:license set to the OGC nil URI (no constraints)")
-    doc.setdefault("schema:termsOfService", "not specified")
+    terms = doc.get("schema:termsOfService") or "not specified"
+    doc["schema:termsOfService"] = terms if isinstance(terms, list) else [terms]
     if cap:
         doc["schema:documentation"] = {"@type": ["schema:CreativeWork"], "schema:url": cap,
                                        "schema:name": "%s %s capabilities" % (kind[0], kind[2])}

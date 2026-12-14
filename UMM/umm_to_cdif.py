@@ -147,7 +147,7 @@ def _link(relationship, url, name=None, fmt=None):
     if name:
         target["schema:name"] = name
     if fmt and not _is_placeholder(fmt):
-        target["schema:encodingFormat"] = fmt
+        target["schema:encodingFormat"] = [fmt]
     return {"@type": ["schema:LinkRole"],
             "schema:linkRelationship": relationship,
             "schema:target": target}
@@ -382,7 +382,7 @@ def _organization(dc):
     org = {"@type": ["schema:Organization"],
            "schema:name": dc.get("LongName") or dc.get("ShortName")}
     if dc.get("LongName") and dc.get("ShortName"):
-        org["schema:alternateName"] = dc["ShortName"]
+        org["schema:alternateName"] = [dc["ShortName"]]
     return _contact_details(dc.get("ContactInformation"), org)
 
 
@@ -492,12 +492,12 @@ def tf_ummvar(values, ctx):
             continue
         pv = {"@type": ["schema:PropertyValue"], "schema:name": v["Name"]}
         if v.get("LongName") and v["LongName"] != v["Name"]:
-            pv["schema:alternateName"] = v["LongName"]
+            pv["schema:alternateName"] = [v["LongName"]]
         if v.get("Definition"):
             pv["schema:description"] = v["Definition"]
         if v.get("StandardName"):
-            pv["schema:propertyID"] = {"@id": "http://vocab.nerc.ac.uk/standard_name/%s/"
-                                       % v["StandardName"]}
+            pv["schema:propertyID"] = [{"@id": "http://vocab.nerc.ac.uk/standard_name/%s/"
+                                        % v["StandardName"]}]
         if v.get("Units") and not _is_placeholder(v["Units"]):
             pv["schema:unitText"] = v["Units"]
         # ValidRanges are in stored (packed) units, as CF valid_range is; with
@@ -532,7 +532,7 @@ def tf_variable(values, ctx):
                   "schema:description": "GCMD science keyword: " + " > ".join(path)}
             uri = ctx["kms"](path[-1], "sciencekeywords")
             if uri:
-                pv["schema:propertyID"] = {"@id": uri}
+                pv["schema:propertyID"] = [{"@id": uri}]
             out.append(pv)
     return out
 
@@ -636,7 +636,7 @@ def _place(name=None, geo=None, wkt=None):
     if wkt:
         p["geosparql:hasGeometry"] = {
             "@type": ["sf:Polygon"],   # every WKT built here is a POLYGON
-            "geosparql:asWKT": {"@type": "geosparql:wktLiteral", "@value": wkt}}
+            "geosparql:asWKT": [{"@type": "geosparql:wktLiteral", "@value": wkt}]}
     return p
 
 
@@ -756,9 +756,12 @@ def tf_distribution(values, ctx):
         u = _url(ru.get("URL"))
         if not u:
             continue
-        d = {"@type": ["schema:DataDownload", "schema:Collection"],
+        # The access address goes in schema:contentUrl, as dcat:accessURL does in
+        # the DCAT mapping. Typing it schema:Collection as well would oblige the
+        # record to list the members in schema:hasPart, which UMM-C does not give.
+        d = {"@type": ["schema:DataDownload"],
              "schema:name": ru.get("Subtype") or ru.get("Type"),
-             "schema:url": u}
+             "schema:contentUrl": u}
         if ru.get("Description"):
             d["schema:description"] = ru["Description"]
         mime = (ru.get("GetData") or {}).get("MimeType")
@@ -778,10 +781,11 @@ def tf_service(values, ctx):
             continue
         api = {"@type": ["schema:WebAPI"],
                "schema:name": ru.get("Subtype") or ru.get("Type"),
-               "schema:serviceType": ru.get("Subtype") or ru.get("Type"),
-               "schema:termsOfService": terms if not _is_placeholder(terms) else "not specified",
+               "schema:serviceType": [ru.get("Subtype") or ru.get("Type")],
+               "schema:termsOfService": [terms if not _is_placeholder(terms) else "not specified"],
                "schema:potentialAction": [{
                    "@type": ["schema:Action"],
+                   "schema:name": "access",
                    "schema:target": {"@type": ["schema:EntryPoint"],
                                      "schema:urlTemplate": u,
                                      "schema:httpMethod": ["GET"]}}]}
@@ -800,10 +804,10 @@ def tf_s3(values, ctx):
         desc = ("Direct in-region access from AWS %s. S3 prefixes: %s. Temporary "
                 "credentials: %s" % (s.get("Region"), ", ".join(prefixes),
                                      s.get("S3CredentialsAPIEndpoint")))
-        d = {"@type": ["schema:DataDownload", "schema:Collection"],
+        d = {"@type": ["schema:DataDownload"],
              "schema:name": "AWS S3 direct access (%s)" % s.get("Region"),
              "schema:description": desc,
-             "schema:url": _url(s.get("S3CredentialsAPIDocumentationURL"))
+             "schema:contentUrl": _url(s.get("S3CredentialsAPIDocumentationURL"))
              or _url(s.get("S3CredentialsAPIEndpoint"))}
         fmts = _formats(ctx)
         if fmts:

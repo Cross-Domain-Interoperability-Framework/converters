@@ -52,7 +52,7 @@ CDIF_CONTEXT = {
     "prov": "http://www.w3.org/ns/prov#",
 }
 OPTIONAL_PREFIXES = {
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
 }
@@ -583,7 +583,20 @@ def _delimiter(t):
 def tf_datatable(values, ctx):
     out = []
     for i, table in enumerate(values):
-        dist = {"@type": ["schema:DataDownload", "cdi:TabularTextDataSet"]}
+        # CDIF's cdi:TabularTextDataSet has to say whether it is delimited or fixed
+        # width. A table that states simpleDelimited is delimited. One that states
+        # no format at all but lists its attributes is assumed delimited: its
+        # columns are numbered in the physical mappings, which only a table has.
+        # One that states another format (fixed-width text, an externally defined
+        # or binary format) is left a plain download.
+        fmt = table.find("physical/dataFormat")
+        delimited = table.find("physical/dataFormat/textFormat/simpleDelimited")
+        text_no_layout = fmt is not None and fmt.find("textFormat") is not None \
+            and fmt.find("textFormat/complex") is None
+        assumed = delimited is None and (fmt is None or text_no_layout) \
+            and any(first(a, "attributeName") for a in _attributes(table))
+        tabular = delimited is not None or assumed
+        dist = {"@type": ["schema:DataDownload"] + (["cdi:TabularTextDataSet"] if tabular else [])}
         name = first(table, "entityName")
         if name:
             dist["schema:name"] = name
@@ -593,7 +606,6 @@ def tf_datatable(values, ctx):
         phys = table.find("physical")
         url = first(phys, "distribution/online/url") if phys is not None else ""
         dist["schema:contentUrl"] = url if re.match(r"^https?://", url) else NIL
-        delimited = phys.find("dataFormat/textFormat/simpleDelimited") if phys is not None else None
         if delimited is not None:
             fd = _delimiter(delimited.findtext("fieldDelimiter") or "")
             dist["cdif:isDelimited"] = True
@@ -608,6 +620,8 @@ def tf_datatable(values, ctx):
             header = first(phys, "dataFormat/textFormat/numHeaderLines")
             if header.isdigit():
                 dist["csvw:headerRowCount"] = int(header)
+        elif assumed:
+            dist["cdif:isDelimited"] = True
         mappings = []
         for j, a in enumerate(_attributes(table)):
             name = first(a, "attributeName")

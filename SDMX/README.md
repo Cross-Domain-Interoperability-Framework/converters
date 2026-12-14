@@ -33,7 +33,7 @@ python SDMX/sdmx_to_cdif.py structure.xml -o out/ --endpoint https://registry.sd
 | Dataflow name, description (English, else the first language); the DSD's description when the dataflow has none | `schema:name`, `schema:alternateName` (the other languages), `schema:description` |
 | Dataflow URN, version | `schema:identifier` (a PropertyValue; its url is the REST URL), `schema:version` |
 | `LAST_UPDATE` annotation, else the dataflow's `validFrom`, else an Actual content constraint's `validFrom` | `schema:dateModified` |
-| Maintenance agency, with its contacts from the agency scheme | `schema:publisher` |
+| Maintenance agency, with a contact from the agency scheme (the first that has an email or a web address; CDIF takes one) | `schema:publisher` |
 | The data providers of its provision agreements | `schema:provider` |
 | The categories it is categorised under | `schema:keywords`: DefinedTerms in the category scheme |
 | `TIME_PERIOD` range of a content constraint | `schema:temporalCoverage` (ISO 8601 interval) |

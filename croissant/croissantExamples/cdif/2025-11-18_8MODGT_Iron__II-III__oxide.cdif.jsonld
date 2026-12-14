@@ -4,16 +4,11 @@
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
     "spdx": "http://spdx.org/rdf/terms#",
-    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
     "cdif": "https://w3id.org/cdif/",
     "csvw": "http://www.w3.org/ns/csvw#",
     "prov": "http://www.w3.org/ns/prov#",
-    "dqv": "http://www.w3.org/ns/dqv#",
-    "cr": "http://mlcommons.org/croissant/",
-    "rai": "http://mlcommons.org/croissant/RAI/",
-    "dct": "http://purl.org/dc/terms/",
-    "sc": "https://schema.org/",
-    "wd": "https://www.wikidata.org/wiki/"
+    "dqv": "http://www.w3.org/ns/dqv#"
   },
   "@type": [
     "schema:Dataset"
@@ -57,8 +52,16 @@
   "schema:version": "6.0",
   "schema:relatedLink": [
     {
-      "@type": "CreativeWork",
-      "name": "https://doi.org/10.71622/XASLIB_535X-8J62"
+      "@type": [
+        "schema:LinkRole"
+      ],
+      "schema:linkRelationship": "schema:citation",
+      "schema:target": {
+        "@type": [
+          "schema:EntryPoint"
+        ],
+        "schema:url": "https://doi.org/10.71622/XASLIB_535X-8J62"
+      }
     }
   ],
   "dcterms:bibliographicCitation": "@data{FK2/8MODGT_2025,author = {Matthew Newville},publisher = {Root},title = {Iron (II-III) oxide},year = {2025},url = {https://doi.org/10.5072/FK2/8MODGT}}",

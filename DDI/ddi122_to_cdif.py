@@ -701,7 +701,7 @@ def convert(xml_path, explicit_id=None, base_uri="urn:ddi", detect=True,
     doc = {"@context": {
         "schema": "http://schema.org/", "dcterms": "http://purl.org/dc/terms/",
         "dcat": "http://www.w3.org/ns/dcat#",
-        "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.0/RDF/",
+        "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
         "cdif": "https://w3id.org/cdif/",
         "skos": "http://www.w3.org/2004/02/skos/core#",
     }, "@id": dataset_id, "@type": ["schema:Dataset"]}

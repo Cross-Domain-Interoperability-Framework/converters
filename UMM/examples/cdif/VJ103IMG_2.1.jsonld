@@ -45,7 +45,9 @@
       "schema:Organization"
     ],
     "schema:name": "L1 and Atmosphere Archive and Distribution System,Biospheric Information Systems Branch, Hydrospheric and Biospheric Sciences Laboratory, Earth Sciences Division, Science and Exploration Directorate, Goddard Space Flight Center, NASA",
-    "schema:alternateName": "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS",
+    "schema:alternateName": [
+      "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS"
+    ],
     "schema:url": "https://ladsweb.modaps.eosdis.nasa.gov/"
   },
   "schema:provider": [
@@ -54,7 +56,9 @@
         "schema:Organization"
       ],
       "schema:name": "L1 and Atmosphere Archive and Distribution System,Biospheric Information Systems Branch, Hydrospheric and Biospheric Sciences Laboratory, Earth Sciences Division, Science and Exploration Directorate, Goddard Space Flight Center, NASA",
-      "schema:alternateName": "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS",
+      "schema:alternateName": [
+        "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS"
+      ],
       "schema:url": "https://ladsweb.modaps.eosdis.nasa.gov/"
     }
   ],
@@ -69,7 +73,9 @@
           "schema:Organization"
         ],
         "schema:name": "L1 and Atmosphere Archive and Distribution System,Biospheric Information Systems Branch, Hydrospheric and Biospheric Sciences Laboratory, Earth Sciences Division, Science and Exploration Directorate, Goddard Space Flight Center, NASA",
-        "schema:alternateName": "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS",
+        "schema:alternateName": [
+          "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS"
+        ],
         "schema:url": "https://ladsweb.modaps.eosdis.nasa.gov/"
       }
     },
@@ -83,7 +89,9 @@
           "schema:Organization"
         ],
         "schema:name": "L1 and Atmosphere Archive and Distribution System,Biospheric Information Systems Branch, Hydrospheric and Biospheric Sciences Laboratory, Earth Sciences Division, Science and Exploration Directorate, Goddard Space Flight Center, NASA",
-        "schema:alternateName": "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS",
+        "schema:alternateName": [
+          "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS"
+        ],
         "schema:url": "https://ladsweb.modaps.eosdis.nasa.gov/"
       }
     },
@@ -97,7 +105,9 @@
           "schema:Organization"
         ],
         "schema:name": "VIIRS Characterization Support Team (MCST), Biospheric Sciences Laboratory, Earth Sciences Division, Science and Exploration Directorate, Goddard Space Flight Center, NASA",
-        "schema:alternateName": "NASA/GSFC/SED/ESD/BSL/VCST",
+        "schema:alternateName": [
+          "NASA/GSFC/SED/ESD/BSL/VCST"
+        ],
         "schema:url": "https://mcst.gsfc.nasa.gov/"
       }
     },
@@ -298,11 +308,10 @@
   "schema:distribution": [
     {
       "@type": [
-        "schema:DataDownload",
-        "schema:Collection"
+        "schema:DataDownload"
       ],
       "schema:name": "LAADS",
-      "schema:url": "https://ladsweb.modaps.eosdis.nasa.gov/search/order/2/VJ103IMG--5201",
+      "schema:contentUrl": "https://ladsweb.modaps.eosdis.nasa.gov/search/order/2/VJ103IMG--5201",
       "schema:description": "Search and order products from LAADS website.",
       "schema:encodingFormat": [
         "text/html"
@@ -310,11 +319,10 @@
     },
     {
       "@type": [
-        "schema:DataDownload",
-        "schema:Collection"
+        "schema:DataDownload"
       ],
       "schema:name": "DIRECT DOWNLOAD",
-      "schema:url": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5201/VJ103IMG/",
+      "schema:contentUrl": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5201/VJ103IMG/",
       "schema:description": "Direct access to VJ103IMG C2.1 data set.",
       "schema:encodingFormat": [
         "text/html"
@@ -322,11 +330,10 @@
     },
     {
       "@type": [
-        "schema:DataDownload",
-        "schema:Collection"
+        "schema:DataDownload"
       ],
       "schema:name": "Earthdata Search",
-      "schema:url": "https://search.earthdata.nasa.gov/search/granules?p=C2105086226-LAADS",
+      "schema:contentUrl": "https://search.earthdata.nasa.gov/search/granules?p=C2105086226-LAADS",
       "schema:description": "Earthdata Search allows users to search, discover, visualize, refine, and access NASA Earth Observation data.",
       "schema:encodingFormat": [
         "application/x-netcdf"
@@ -337,13 +344,18 @@
         "schema:WebAPI"
       ],
       "schema:name": "OPENDAP DATA",
-      "schema:serviceType": "OPENDAP DATA",
-      "schema:termsOfService": "not specified",
+      "schema:serviceType": [
+        "OPENDAP DATA"
+      ],
+      "schema:termsOfService": [
+        "not specified"
+      ],
       "schema:potentialAction": [
         {
           "@type": [
             "schema:Action"
           ],
+          "schema:name": "access",
           "schema:target": {
             "@type": [
               "schema:EntryPoint"
@@ -359,12 +371,11 @@
     },
     {
       "@type": [
-        "schema:DataDownload",
-        "schema:Collection"
+        "schema:DataDownload"
       ],
       "schema:name": "AWS S3 direct access (us-west-2)",
       "schema:description": "Direct in-region access from AWS us-west-2. S3 prefixes: s3://prod-lads/VJ103IMG. Temporary credentials: https://data.laadsdaac.earthdatacloud.nasa.gov/s3credentials",
-      "schema:url": "https://data.laadsdaac.earthdatacloud.nasa.gov/s3credentialsREADME",
+      "schema:contentUrl": "https://data.laadsdaac.earthdatacloud.nasa.gov/s3credentialsREADME",
       "schema:encodingFormat": [
         "application/x-netcdf"
       ]
@@ -421,10 +432,10 @@
     },
     "dcterms:conformsTo": [
       {
-        "@id": "https://w3id.org/cdif/core/1.1"
+        "@id": "https://w3id.org/cdif/core/2.0"
       },
       {
-        "@id": "https://w3id.org/cdif/discovery/1.1"
+        "@id": "https://w3id.org/cdif/discovery/2.0"
       },
       {
         "@id": "https://w3id.org/cdif/provenance/1.0"
