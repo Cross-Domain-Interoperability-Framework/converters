@@ -1,0 +1,854 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
+    "cdif": "https://w3id.org/cdif/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://doi.org/10.15485/1668054",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/1668054",
+    "schema:url": "https://doi.org/10.15485/1668054"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/1668054",
+  "schema:name": "Anion Data for the East River Watershed, Colorado (2014-2025)",
+  "schema:description": "The anion data for the East River Watershed, Colorado, consist of fluoride, chloride, sulfate, nitrate, and phosphate concentrations collected at multiple, long-term monitoring sites that include stream, groundwater, and spring sampling locations. These locations represent important and/or unique end-member locations for which solute concentrations can be diagnostic of the connection between terrestrial and aquatic systems. Such locations include drainages underlined entirely or largely by shale bedrock, land covered dominated by conifers, aspens, or meadows, and drainages impacted by historic mining activity and the presence of naturally mineralized rock. Developing a long-term record of solute concentrations from a diversity of environments is a critical component of quantifying the impacts of both climate change and discrete climate perturbations, such as drought, forest mortality, and wildfire, on the riverine export of multiple anionic species. Such data may be combined with stream gauging stations co-located at each monitoring site to directly quantify the seasonal and annual mass flux of these anionic species out of the watershed.\n\nThis data package contains (1) a zip file (anion_data_2014_2025.zip) containing a total of 386 files: 387 data files of anion data from across the Lawrence Berkeley National Laboratory (LBNL) Watershed Function Scientific Focus Area (SFA) which is reported in .csv files per location and a locations.csv (1 file) with latitude and longitude for each location; (2) a file-level metadata (v7_20260901_flmd.csv) file that lists each file contained in the dataset with associated metadata; (3) a data dictionary (v7_20260901_dd.csv) file that contains terms/column_headers used throughout the files along with a definition, units, and data type; and (4) a anion Method Detection Limit (MDL) fact sheet (anion_MDLs_202608 in PDF and docx formats). Missing values within the anion data files are noted as either \"-9999\" or \"0.0\" for not detectable (N.D.) data. There are a total of 47 locations containing anion data.\n\nUpdate on 2022-06-10: versioned updates to this dataset was made along with these changes: (1) updated anion data for all locations up to 2021-12-31, (2) removal of units from column headers in datafiles, (3) added row underneath headers to contain units of variables, (4) restructure of units to comply with CSV reporting format requirements, and (5) the addition of the file-level metadata (flmd.csv) and data dictionary (dd.csv) were added to comply with the File-Level Metadata Reporting Format.\n\nUpdate on 2022-09-09: Updates were made to reporting format specific files (file-level metadata and data dictionary) to correct swapped file names, add additional details on metadata descriptions on both files, add a header_row column to enable parsing, and add version number and date to file names (v2_20220909_flmd.csv and v2_20220909_dd.csv).\n\nUpdate on 2022-12-20: Updates were made to both the data files and reporting format specific files. Conversion issues affecting ER-PLM locations for anion data was resolved for the data files. Additionally, the flmd and dd files were updated to reflect the updated versions of these files. Available data was added up until 2022-03-14.\n\nUpdate on 2023-08-08: Updates were made to both the data files and reporting format specific files. New available anion data was added, up until 2023-05-19. The file level metadata and data dictionary files were updated to reflect the additional data added.\n\nUpdate on 2024-03-11: Updates were made to both the data files and reporting format specific files. New available anion data was added, up until 2023-09-11. Further, revisions to the data files were made to remove incorrect data points (from 1970 and 2001). The reporting format specific files were updated to reflect the additional data added.\n\nUpdate on 2025-05-15: Updates were made to both the data files and reporting format specific files. New available anion data was added, up until the end of WY2024 (September 30, 2024). International Generic Sample Numbers (IGSNs), when registered, were added to the data files. The reporting format specific files were updated to reflect the additional data added.\n\nUpdate on 2026-09-01: Updates were made to both the data files and reporting format specific files. New available anion data was added, up until the end of WY2025 (September 30, 2025). An anion MDL document was included in this update.",
+  "schema:alternateName": [
+    "10.15485/1668054",
+    "paf_497_919"
+  ],
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Williams, Kenneth",
+        "schema:givenName": "Kenneth",
+        "schema:familyName": "Williams",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-3568-1155",
+          "schema:url": "https://orcid.org/0000-0002-3568-1155"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "khwilliams@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Beutler, Curtis",
+        "schema:givenName": "Curtis",
+        "schema:familyName": "Beutler",
+        "schema:email": "curtis.beutler@colorado.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brown, Wendy",
+        "schema:givenName": "Wendy",
+        "schema:familyName": "Brown",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-7237-1797",
+          "schema:url": "https://orcid.org/0000-0002-7237-1797"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Bugs Unlimited, LLC"
+        },
+        "schema:email": "wsbrown@frontier.net"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Newman, Alexander",
+        "schema:givenName": "Alexander",
+        "schema:familyName": "Newman",
+        "schema:email": "alexnewman760@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "O'Ryan, Dylan",
+        "schema:givenName": "Dylan",
+        "schema:familyName": "O'Ryan",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-1793-9781",
+          "schema:url": "https://orcid.org/0000-0002-1793-9781"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "dporyan@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Shirley, Austin",
+        "schema:givenName": "Austin",
+        "schema:familyName": "Shirley",
+        "schema:email": "AShirley@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Versteeg, Roelof",
+        "schema:givenName": "Roelof",
+        "schema:familyName": "Versteeg",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Subsurface Insights"
+        },
+        "schema:email": "roelof.versteeg@subsurfaceinsights.com"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Williams, Kenneth",
+        "schema:givenName": "Kenneth",
+        "schema:familyName": "Williams",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-3568-1155",
+          "schema:url": "https://orcid.org/0000-0002-3568-1155"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "khwilliams@lbl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Varadharajan, Charuleka",
+      "schema:givenName": "Charuleka",
+      "schema:familyName": "Varadharajan",
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": {
+          "@id": "https://registry.identifiers.org/registry/orcid"
+        },
+        "schema:value": "0000-0002-4142-3224",
+        "schema:url": "https://orcid.org/0000-0002-4142-3224"
+      },
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Lawrence Berkeley National Laboratory"
+      },
+      "schema:email": "cvaradharajan@lbl.gov"
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Crystal-Ornelas, Robert",
+      "schema:givenName": "Robert",
+      "schema:familyName": "Crystal-Ornelas",
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": {
+          "@id": "https://registry.identifiers.org/registry/orcid"
+        },
+        "schema:value": "0000-0002-6339-1139",
+        "schema:url": "https://orcid.org/0000-0002-6339-1139"
+      },
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Lawrence Berkeley National Laboratory"
+      },
+      "schema:email": "rcrystalornelas@lbl.gov"
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Alper, Erek",
+      "schema:givenName": "Erek",
+      "schema:familyName": "Alper",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Subsurface Insights"
+      },
+      "schema:email": "erek.alper@subsurfaceinsights.com"
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Watershed Function SFA",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "024b867d-25e3-4025-b68c-6598aded7aa2"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "Principal Investigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brodie, Eoin",
+        "schema:givenName": "Eoin",
+        "schema:familyName": "Brodie",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Lab"
+        },
+        "schema:email": "elbrodie@lbl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2026",
+  "schema:dateModified": "2026-11-24",
+  "schema:keywords": [
+    "geochemical",
+    "anion",
+    "anions",
+    "ground water",
+    "surface area",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "Long Term Data",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER",
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Anions",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUNDWATER CHEMISTRY",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER CHEMISTRY",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "38.88 -107.05 39.034 -106.88"
+      },
+      "schema:description": "The East River (ER) is a snow‐dominated, headwater basin of the Upper Colorado River Basin (UCRB) located in the western United States. The ER is the designated testbed of Lawrence Berkeley National Laboratory's Watershed Function Scientific Focus Area (WFSFA). Through WFSFA, observational networks have been established to measure stream discharge and precipitation chemistry. The ER is considered representative of many snow‐dominated headwaters of the Rocky Mountains. The study domain encompasses nearly 85 square km, a 1.4‐km vertical drop in elevation (4,120 to 2,760 m) and pristine alpine, subalpine, montane, and riparian ecosystems. The ER contains high‐energy mountain streams to low‐energy meandering floodplains and is eroding primarily into the Cretaceous, carbon‐rich, marine shale of the Mancos Formation. Additional metadata on specific locations within the watershed are provided in the following related data package: Varadharajan C. et al. (2022) doi:10.15485/1660962"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2014-05-02/2025-09-30"
+  ],
+  "schema:measurementTechnique": [
+    "1. Samples are collected from (a) an automated sampler bottle in the case the Pumphouse-ISCO and Coal 11-ISCO surface water locations or (b) directly from the source for the tributary streams and groundwater monitoring wells (following pumping). Samples are filtered through 0.45-micrometer syringe filters into sealed vials and refrigerated until analysis. 2. Sample aliquots (500-microL) are added to auto-sampler vials fitted with filter caps and loaded onto a Dionex AS-40 autosampler prior to analysis using a Dionex ICS-2100 anion chromatograph equipped with AS11 and AG11 analytical and guard columns, respectively. Elution of the sample occurs at a flow rate of 1-mL/min in an eluent solution of 30-mM KOH with background conductivity suppression using a current of 80-mA. Eluted peaks are generated over an 18-minute run time, with peak assignments and concentrations determined through the use of known standards using the Dionex seven anion standard solution (fluoride, chloride, nitrite, sulfate, bromide, nitrate, and phosphate). Minimum peak resolutions correspond to a lower concentration limit of 0.1-microM for all analyzed species.",
+    "The same anion chromatograph, associated equipment, and protocol have been used since we collected the first samples from the East River watershed in May 2014."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Velliquette, T., Welch, J., Crow, M., Devarakonda, R., Heinz, S., Crystal-Ornelas, R. (2021). ESS-DIVE Reporting Format for Comma-separated Values (CSV) File Structure. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE Repository. https://doi.org/10.15485/1734841",
+    "Velliquette, T., Welch, J., Crow, M., Devarakonda, R., Heinz, S., Crystal-Ornelas, R. (2021). ESS-DIVE Reporting Format for File-level Metadata. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE Repository. https://doi.org/10.15485/1734840",
+    "Additional metadata on specific locations within the watershed are provided in the following related data package:",
+    "Varadharajan C ; Kakalia Z ; Burrus M ; O'Ryan D ; Alper E ; Banfield J ; Berkelhammer M ; Beutler C ; Brodie E ; Brown W ; Carbone M S ; Carroll R ; Christianson D ; Chou C ; Crystal-Ornelas R ; Chadwick K D ; Christensen J ; Dafflon B ; Elbashandy H ; Enquist B J ; Fox P ; Gochis D ; Henderson M ; Johnson D ; Kueppers L ; Matheus Carnevali P ; Newman A ; Powell T ; Singha K ; Sorensen P ; Sprenger M ; Tokunaga T ; Versteeg R ; Wilkins M ; Williams K ; Worsham M ; Wong C ; Wu Y ; Agarwal D (2022): Location Identifiers, Metadata, and Map for Field Measurements at the East River Watershed, Colorado, USA (Version 3.0). Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1660962"
+  ],
+  "dcterms:bibliographicCitation": "Williams K; Beutler C; Brown W; Newman A; O'Ryan D; Shirley A; Versteeg R (2026): Anion Data for the East River Watershed, Colorado (2014-2025). Watershed Function SFA. Dataset. doi:10.15485/1668054",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "v7_20260901_flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-afb48de19a49738-20260901T144238384",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "1988 B",
+      "schema:identifier": "ess-dive-afb48de19a49738-20260901T144238384",
+      "schema:description": "File-level metadata associated with dataset. This file is an updated version (version 7) of the file-level metadata file.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#file_name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#file_description"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#standard"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "v7_20260901_dd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3e841f6328c2389-20260902T141834724",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "1678 B",
+      "schema:identifier": "ess-dive-3e841f6328c2389-20260902T141834724",
+      "schema:description": "Data dictionary defining column headers and other terms across the dataset. This file is an updated version (version 7) of the data dictionary file.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#column_or_row_name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#unit"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#definition"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#data_type"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "schema:Collection"
+      ],
+      "schema:name": "anion_data_2014_2025.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3dfba940f0af6c8-20260901T144238354",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "282845 B",
+      "schema:identifier": "ess-dive-3dfba940f0af6c8-20260901T144238354",
+      "schema:hasPart": [
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "locations.csv",
+          "schema:description": "Location information for the sites containing data. This file contains both Location_IDs and the latitude and longitude measurements associated with the Location_IDs. Latitude and longitude measurements are in WGS84 format.",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "*_chloride.csv",
+          "schema:description": "File containing anion chromatography measurement for chloride concentration in micromoles per liter (uM). Asterisk marks Location_ID for which the location the data is collected from.",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "*_fluoride.csv",
+          "schema:description": "File containing anion chromatography measurement for fluroide concentration in micromoles per liter (uM). Asterisk marks Location_ID for which the location the data is collected from.",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "*_nitrate.csv",
+          "schema:description": "File containing anion chromatography measurement for nitrate (as nitrate) concentration in micromoles per liter (uM). Asterisk marks Location_ID for which the location the data is collected from.",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "*_phosphate.csv",
+          "schema:description": "File containing anion chromatography measurement for phosphate concentration in micromoles per liter (uM). Asterisk marks Location_ID for which the location the data is collected from.",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "*_sulfate.csv",
+          "schema:description": "File containing anion chromatography measurement for sulfate concentration in micromoles per liter (uM). Asterisk marks Location_ID for which the location the data is collected from.",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "anion_MDLs_202608.pdf",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-edd0f2542940e6d-20260901T144238372",
+      "schema:encodingFormat": [
+        "application/pdf"
+      ],
+      "schema:contentSize": "140123 B",
+      "schema:identifier": "ess-dive-edd0f2542940e6d-20260901T144238372",
+      "schema:description": "File (PDF) containing typical anion MDLs (method detection limit) values for the anion analytes."
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "anion_MDLs_202608.docx",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d487ab27f7cbeee-20260901T144238364",
+      "schema:encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      ],
+      "schema:contentSize": "16476 B",
+      "schema:identifier": "ess-dive-d487ab27f7cbeee-20260901T144238364",
+      "schema:description": "File (Microsoft Word) containing typical anion MDLs (method detection limit) values for the anion analytes."
+    }
+  ],
+  "schema:variableMeasured": [
+    {
+      "@id": "#file_name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "file_name",
+      "schema:description": "Name of the files in the dataset/data package.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#file_description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "file_description",
+      "schema:description": "A brief description of the files in the dataset/data package.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#standard",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "standard",
+      "schema:description": "Standard applied to the data file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#column_or_row_name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "column_or_row_name",
+      "schema:description": "Column headers from each csv file in the dataset.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#unit",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "unit",
+      "schema:description": "Units that apply to a given column in the dataset.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#definition",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "definition",
+      "schema:description": "Description of the information in a given column in the dataset.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#data_type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "data_type",
+      "schema:description": "Type of data (text; numeric; date).",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#date",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "date",
+      "schema:description": "Date samples were collected in the field",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#location_name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "location_name",
+      "schema:description": "Location_ID for the sites at the WFSFA field site",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#latitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "latitude",
+      "schema:description": "Latitude of the locaton where data was collected (WG84 format).",
+      "schema:unitText": "decimal degree",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#longitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "longitude",
+      "schema:description": "Longitude of the location where data was collected (WG84 format).",
+      "schema:unitText": "decimal degree",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#chloride",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "chloride",
+      "schema:description": "anion chromatography measurement for chloride concentration in micromoles per liter (uM)",
+      "schema:unitText": "micrmoles per liter (µmol/L; µM)",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#fluoride",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "fluoride",
+      "schema:description": "anion chromatography measurement for fluroide concentration in micromoles per liter (uM)",
+      "schema:unitText": "micrmoles per liter (µmol/L; µM)",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#nitrate",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "nitrate",
+      "schema:description": "anion chromatography measurement for nitrate (as nitrate) concentration in micromoles per liter (uM)",
+      "schema:unitText": "micrmoles per liter (µmol/L; µM)",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#phosphate",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "phosphate",
+      "schema:description": "anion chromatography measurement for phosphate concentration in micromoles per liter (uM)",
+      "schema:unitText": "micrmoles per liter (µmol/L; µM)",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#sulfate",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "sulfate",
+      "schema:description": "anion chromatography measurement for sulfate concentration in micromoles per liter (uM)",
+      "schema:unitText": "micrmoles per liter (µmol/L; µM)",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#igsn",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "igsn",
+      "schema:description": "International Generic Sample Number (IGSN) associated with sample.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-7ebb5798646b4de-20261124T204215170",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Anion Data for the East River Watershed, Colorado (2014-2025)",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/1668054"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/data_description/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/manifest/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-7ebb5798646b4de-20261124T204215170",
+    "schema:dateModified": "2026-11-24"
+  }
+}

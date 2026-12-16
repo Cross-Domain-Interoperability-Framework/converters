@@ -1,0 +1,502 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/3013527",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/3013527",
+    "schema:url": "https://doi.org/10.15485/3013527"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/3013527",
+  "schema:name": "Custom surface reflectance, shade mask, and equivalent water thickness maps for the Colorado Headwaters Ecological Spectroscopy Study (2018)",
+  "schema:description": "This dataset contains land surface reflectance estimates and additional derived products generated from NEON Imaging Spectrometer (NIS) data collected in the Upper Gunnison river basin during June 2018. These products were derived from radiance and LiDAR data collected by the NEON Airborne Observation Platform (AOP) campaign funded by the Lawrence Berkeley National Laboratory (LBNL) Watershed Function Scientific Focus Area (SFA) (doi:10.15485/3017966).\n\nProducts include per-pixel surface reflectance (rfl) and reflectance uncertainty (rfl_unc), observational data (obs), canopy equivalent water thickness (ewt), and shade masks. Atmospheric correction was performed per flightline using the ISOFIT (Imaging Spectrometer Optimal FITting) optimal estimation framework to estimate surface reflectance and the associated per-band reflectance uncertainty. Equivalent water thickness was calculated from surface reflectance using the Beer–Lambert absorption of liquid water. Shade masks were generated based on the geometry between the sun angle, ground surface, and sensor at the time of flight.\n\nData products are provided per-flightline and as mosaics. Flightline data products are provided as ENVI-formatted binary files (rfl, rfl_unc, ewt) and GeoTIFFs (shade). Reflectance and uncertainty mosaics are provided as tiled NetCDFs, while all other mosaicked products are provided as cloud-optimized GeoTIFFs. These formats are supported by common geospatial software (e.g., QGIS, ArcGIS, ENVI) and programmatic libraries in Python (e.g., rasterio, xarray, spectral, netCDF4) and R (e.g., terra, ncdf4).\n\nThis dataset deprecates the previous Watershed Function SFA surface reflectance, equivalent water thickness, and shade products developed for the 2018 East River campaign (doi:10.15485/1618131). Reprocessing of the data was undertaken as part of the Colorado Headwaters Ecological Spectroscopy Study (CHESS). Updated processing workflows were designed to be equivalent to those used for the 2025 CHESS campaign airborne imaging spectroscopy data products (doi:10.15485/3013535), and all outputs were co-registered to a common spatial grid to support time series analyses and integration with other campaign data products. All CHESS campaign datasets can be found within the CHESS ESS-DIVE data portal: https://data.ess-dive.lbl.gov/portals/chess.\n\nFunding Acknowledgment: Data acquisition was performed under a grant from the National Aeronautics and Space Administration (80NSSC24K1005). Computational research was carried out at the Jet Propulsion Laboratory, California Institute of Technology, under a contract with the National Aeronautics and Space Administration (80NM0018D0004) and was funded by EMIT Extended Mission Phase E Science.\n\n**EWT data are currently undergoing reprocessing and will be available in the coming months.**",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Carroll, Erin",
+        "schema:givenName": "Erin",
+        "schema:familyName": "Carroll",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9044-3101",
+          "schema:url": "https://orcid.org/0000-0001-9044-3101"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of California Berkeley"
+        },
+        "schema:email": "erin_carroll@berkeley.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Goulden, Tristan",
+        "schema:givenName": "Tristan",
+        "schema:familyName": "Goulden",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9973-4079",
+          "schema:url": "https://orcid.org/0000-0001-9973-4079"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "National Ecological Observatory Network"
+        },
+        "schema:email": "tgoulden@battelleecology.org"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Chadwick, K. Dana",
+        "schema:givenName": "K. Dana",
+        "schema:familyName": "Chadwick",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5633-4865",
+          "schema:url": "https://orcid.org/0000-0002-5633-4865"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "NASA Jet Propulsion Laboratory (JPL)"
+        },
+        "schema:email": "dana.chadwick@jpl.nasa.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Ade, Christiana",
+        "schema:givenName": "Christiana",
+        "schema:familyName": "Ade",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6415-6774",
+          "schema:url": "https://orcid.org/0000-0001-6415-6774"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of California Los Angeles"
+        },
+        "schema:email": "christiana.ade@jpl.nasa.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Eckert, Regina",
+        "schema:givenName": "Regina",
+        "schema:familyName": "Eckert",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-4571-7040",
+          "schema:url": "https://orcid.org/0000-0003-4571-7040"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "NASA Jet Propulsion Laboratory (JPL)"
+        },
+        "schema:email": "regina.f.eckert@jpl.nasa.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brodrick, Philip",
+        "schema:givenName": "Philip",
+        "schema:familyName": "Brodrick",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9497-7661",
+          "schema:url": "https://orcid.org/0000-0001-9497-7661"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "NASA Jet Propulsion Laboratory (JPL)"
+        },
+        "schema:email": "philip.brodrick@jpl.nasa.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Breckheimer, Ian",
+        "schema:givenName": "Ian",
+        "schema:familyName": "Breckheimer",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4698-977X",
+          "schema:url": "https://orcid.org/0000-0002-4698-977X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Rocky Mountain Biological Laboratory"
+        },
+        "schema:email": "ikb@rmbl.org"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Carroll, Erin",
+        "schema:givenName": "Erin",
+        "schema:familyName": "Carroll",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9044-3101",
+          "schema:url": "https://orcid.org/0000-0001-9044-3101"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of California Berkeley"
+        },
+        "schema:email": "erin_carroll@berkeley.edu"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Henderson, Amanda",
+      "schema:givenName": "Amanda",
+      "schema:familyName": "Henderson",
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": {
+          "@id": "https://registry.identifiers.org/registry/orcid"
+        },
+        "schema:value": "0000-0001-9613-5003",
+        "schema:url": "https://orcid.org/0000-0001-9613-5003"
+      },
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Rocky Mountain Biological Laboratory"
+      },
+      "schema:email": "amanda@rmbl.org"
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Kanaley, Kathleen",
+      "schema:givenName": "Kathleen",
+      "schema:familyName": "Kanaley",
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": {
+          "@id": "https://registry.identifiers.org/registry/orcid"
+        },
+        "schema:value": "0000-0001-8625-253X",
+        "schema:url": "https://orcid.org/0000-0001-8625-253X"
+      },
+      "schema:email": "kk697@cornell.edu"
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Watershed Function SFA",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "024b867d-25e3-4025-b68c-6598aded7aa2"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brodie, Eoin",
+        "schema:givenName": "Eoin",
+        "schema:familyName": "Brodie",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "elbrodie@lbl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2026-11-15",
+  "schema:dateModified": "2026-11-11",
+  "schema:keywords": [
+    "CHESS Campaign 2025",
+    "Colorado Headwaters Ecological Spectroscopy Study",
+    "NEON AOP",
+    "NEON campaign 2018",
+    "imaging spectroscopy",
+    "hyperspectral reflectance",
+    "reflectance uncertainty",
+    "equivalent water thickness",
+    "canopy water content",
+    "surface reflectance",
+    "2018 NEON and 2025 CHESS Campaigns"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SURFACE RADIATIVE PROPERTIES > REFLECTANCE"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > VEGETATION > PLANT CHARACTERISTICS > VEGETATION WATER CONTENT"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "38.814 -107.129 39.04 -106.877"
+      },
+      "schema:description": "Colorado River headwaters including the East River, Washington Gulch, Slate River, and Coal Creek watersheds."
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2018-06-12/2018-06-26"
+  ],
+  "schema:measurementTechnique": [
+    "Atmospheric correction of visible to shortwave infrared (VSWIR) data: https://github.com/erin-carroll/chess-isofit/tree/main/1_rccs https://github.com/erin-carroll/chess-isofit/tree/main/2_deploy The inputs to our atmospheric correction pipeline were radiance, observation, and location data provided from NEON as orthorectified binary data cubes representing individual flightlines. Flightlines varied in length and were flown in a north-south or south-north direction. Radiance data was collected in 426 spectral bands at ~5 nm intervals from 384 nm to 2512 nm by the NEON Imaging Spectrometer (NIS). These data were calibrated from the original digital numbers registered within the spectrometer to at-sensor radiance (µW·cm⁻²·sr⁻¹·nm⁻¹) by NEON scientists (NEON.DOC.001210vB). We derived a set of vicarious radiometric calibration coefficients to account for subtle changes in radiometry over time as well as radiative-transfer model specific artifacts in the reflectance processing. To derive these factors, we used ground-based measurements of the reflectance of a white calibration tarp collected by NEON scientists with an ASD Field Spectrometer concurrent with overflights on June 11, 2018. We used the ISOFIT forward model to estimate the at-sensor radiance that would result from the atmospheric, instrument, and surface properties corresponding to those ground-based measurements. We then calculated a per-band calibration factor as the ratio of the observed and modeled radiance values. We excluded high-frequency factors representing atmospheric rather than instrument artifacts. These vicarious factors were applied to the CHESS radiance data prior to atmospheric correction to provide the most up-to-date calibration possible. Observational data specified relevant characteristics of each pixel at the time of flight. These data included path length (sensor to ground in m), to-sensor azimuth angle, to-sensor zenith angle, to-sun azimuth angle, to-sun zenith angle, solar phase, surface slope, surface aspect, cosine i, and GPS time. Location data described the latitude, longitude, and elevation of each pixel. Here we provide a mosaic of observational data. Per-flightline observations are available at doi:10.15485/3017966. Atmospheric correction was performed per flightline using a customized ISOFIT workflow (Thompson et al., 2018). Processing was based on upstream ISOFIT commit e3cda6f651a868a9514a6e49d866da9522cb9ce5 (https://github.com/isofit/isofit/; accessed February 10, 2026), with additional modifications incorporated through project-specific development (https://github.com/erin-carroll/isofit/, commit 6aeb93d; including pull requests #789 and #863). For the radiative transfer engine we used a six-component implementation of the Surrogate Radiative Transfer Modeling Network (sRTMnet) from https://popo.jpl.nasa.gov/pub/PBrodrick/isofit/experimental/20251027/combined_model_random.6c (Brodrick et al., 2021). To define the prior distribution for the surface state vector we adapted the surface model developed by JPL for AVIRIS instruments (https://github.com/emit-sds/emit-sds-l2a/blob/develop/surface/surface_20240103_avirii.json) to NIS wavelengths. We constructed an instrument model by adapting the AVIRIS-NG channelized uncertainty model (https://github.com/isofit/isofit-data/blob/main/avirisng_systematic_error.txt) to NIS wavelengths. In order to constrain the physics of the radiative transfer model to realistic values, we set an empirically-determined minimum cosine i value of 0.5. We executed the atmospheric correction using the analytical line, pressure elevation, and presolve functions with no minimum look-up table (LUT) spacing. All retrievals were run on the EMIT SDS high performance compute cluster at JPL. The outputs of each retrieval include a per-pixel estimate of surface reflectance and the associated estimated uncertainty.",
+    "Equivalent Water Thickness https://github.com/erin-carroll/chess-isofit/tree/main/3_ewt We used ISOFIT to calculate per-pixel equivalent water thickness (g·cm⁻²) from the reflectance estimates for each flightline based on the Beer-Lambert absorption of liquid water.",
+    "Shade masks https://github.com/erin-carroll/chess-isofit/tree/main/4_shade We calculated shade masks for each flightline using a ray-tracing algorithm adapted from https://github.com/pgbrodrick/shade-ray-trace. We used the observational data and 1-m DSM provided by NEON to represent the relative geometries of the sun, sensor, and ground surface at the time of flight. These shade masks are conservative (overestimating shade) due to aspects of the point cloud processing. Shaded pixels were assigned a value of zero, while sunlit pixels were assigned a value of one.",
+    "Mosaicking https://github.com/erin-carroll/chess-isofit/tree/main/5_mosaic Flightlines were designed to cover the study area with a 30% overlap, and many were flown on more than one day to maximize the quality of flight conditions for data collection. We prioritized flightlines for inclusion in the final mosaic according to a combination of weather and timing considerations. The weather conditions for flightlines were assessed using reports provided by the flight team and visual assessment of cloud cover. The flight team reported the presence or absence of clouds or other conditions that could affect the quality of the spectral collections, giving each line a qualitative quality assignment of green (< 10% cloud cover), yellow (10% - 50%) , or red (> 50%). We also manually delineated a cloud shadow mask for each flightline. Cloud shadows were masked out of the final mosaic except where no other unshaded data was available. Where there were multiple days of data collected for a given flightline, we prioritized the overflights that were most closely temporally aligned with the ground sampling for that area. For flightlines that did not intersect field sampling areas, we prioritized flightlines that took place closer to solar noon to minimize cast shadows throughout the image. After prioritizing flightlines and developing cloud shadow masks, we mosaicked the flightlines using a criteria for overlapping regions that minimized the three-dimensional angle between the sun and the sensor per-pixel. This criteria maximized consistency in reflectance across the mosaic. Reflectance and uncertainty mosaics are provided as tiled NetCDF arrays (1000 x 1000 px) with internal chunking of (500, 500, 25). All other mosaics are provided as cloud-optimized GeoTIFFs. All mosaics share the same resolution and grid alignment. We also provide a mosaic geospatial lookup table (GLT; CRBU_2018_mosaic_glt.tif) and the corresponding flightline index file (mosaic_glt_CRBU.txt). The GLT contains three bands: column index (band 1), row index (band 2), and flightline identifier (band 3), where the flightline identifier is an integer referencing the corresponding entry in mosaic_glt_CRBU.txt."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100000104",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "National Aeronautics and Space Administration (NASA)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "EMIT Extended Mission Phase E Science"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "2146752"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "National Science Foundation Graduate Research Fellowship Program (2146752)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Haydn P. Reinecker endowed chair in forest genetics (UC Berkeley)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. Department of Agriculture (24-CS-11020400-034, 2024-67019-42139, 23-CS-11020400-050, 2022-67019-36366)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Chadwick, K. D., Brodrick, P. G., Grant, K., Goulden, T., Henderson, A., Falco, N., Wainwright, H., Williams, K. H., Bill, M., Breckheimer, I., Brodie, E. L., Steltzer, H., Williams, C. F. R., Blonder, B., Chen, J., Dafflon, B., Damerow, J., Hancher, M., Khurram, A., … Maher, K. (2020). Integrating airborne remote sensing and field campaigns for ecology and Earth system science. Methods in Ecology and Evolution, 11(11), 1492–1508. https://doi.org/10.1111/2041-210X.13463",
+    "Brodrick, P. G., Thompson, D. R., Fahlen, J. E., Eastwood, M. L., Sarture, C. M., Lundeen, S. R., Olson-Duvall, W., Carmon, N., & Green, R. O. (2021). Generalized radiative transfer emulation for imaging spectroscopy reflectance retrievals. Remote Sensing of Environment, 261, 112476. https://doi.org/10.1016/j.rse.2021.112476",
+    "Thompson, D. R., Natraj, V., Green, R. O., Helmlinger, M. C., Gao, B.-C., & Eastwood, M. L. (2018). Optimal estimation for imaging spectrometer atmospheric correction. Remote Sensing of Environment, 216, 355–373. https://doi.org/10.1016/j.rse.2018.07.003",
+    "Goulden T (2026): Reprocessed Map-Space Radiance Data for the Colorado Headwaters Ecological Spectroscopy Study (2018). Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/3017966.",
+    "Brodrick P ; Goulden T ; Chadwick K D (2020): Custom NEON AOP reflectance mosaics and maps of shade masks, canopy water content. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1618131.",
+    "Carroll E ; Goulden T ; Chadwick K D ; Ade C ; Eckert R ; Brodrick P ; Breckheimer I (2026): Custom surface reflectance, shade mask, and equivalent water thickness mosaics for the Colorado Headwaters Ecological Spectroscopy Study (2025). Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/3013535.",
+    "Carroll E ; Todorov S ; Villa A ; Chadwick K D ; Breckheimer I (2026): CHESS 2025: Crown polygons and extracted reflectance for field sampling sites. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/3029300."
+  ],
+  "dcterms:bibliographicCitation": "Carroll E; Goulden T; Chadwick K D; Ade C; Eckert R; Brodrick P; Breckheimer I (2026): Custom surface reflectance, shade mask, and equivalent water thickness maps for the Colorado Headwaters Ecological Spectroscopy Study (2018). Watershed Function SFA. Dataset. doi:10.15485/3013527",
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-41603a8e5ac8c5a-20261111T035916660",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Custom surface reflectance, shade mask, and equivalent water thickness maps for the Colorado Headwaters Ecological Spect",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/3013527"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-41603a8e5ac8c5a-20261111T035916660",
+    "schema:dateModified": "2026-12-02"
+  }
+}

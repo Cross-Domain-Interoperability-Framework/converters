@@ -1,0 +1,146 @@
+{
+ "id": "ess-dive-d0379030cbbe867-20261123T234123895",
+ "viewUrl": "https://data.ess-dive.lbl.gov/view/doi:10.15485/17430328",
+ "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-d0379030cbbe867-20261123T234123895",
+ "next": null,
+ "previous": "https://api.ess-dive.lbl.gov/packages/ess-dive-11ca857f5dea22f-20261123T234038019179",
+ "dateUploaded": "2026-11-23T23:41:26.623Z",
+ "dateModified": "2026-12-05T08:01:49.854Z",
+ "isPublic": true,
+ "citation": "Golla J K; Bansal S; McFarlane K J; Zavarin M (2026): Accompanying model and data files to Golla et al. (2026, Wetlands) \"Quantifying Hydrological Connectivity of Geographically Isolated Freshwater Wetlands in the Prairie Pothole Region by Coupling Satellite Data with a Water Storage Deficit Model\". Wetland Function SFA. Dataset. doi:10.15485/17430328",
+ "dataset": {
+  "@context": "http://schema.org/",
+  "@type": "Dataset",
+  "@id": "doi:10.15485/17430328",
+  "archivedAt": [
+   {
+    "@type": "WebPage",
+    "name": "Original data, processing code, corresponding figures",
+    "url": "https://doi.org/10.6084/m9.figshare.34130427"
+   }
+  ],
+  "name": "Accompanying model and data files to Golla et al. (2026, Wetlands) \"Quantifying Hydrological Connectivity of Geographically Isolated Freshwater Wetlands in the Prairie Pothole Region by Coupling Satellite Data with a Water Storage Deficit Model\"",
+  "description": [
+   "This upload contains the workflow used in the corresponding journal article. The study develops a scalable framework for quantifying the hydrological connectivity of geographically isolated wetlands (GIWs) in the Lower Pipestem Creek watershed (North Dakota, USA) within the Prairie Pothole Region. A water storage deficit model driven by hydroclimatic inputs is adjusted using monthly satellite-observed inundation (JRC Global Surface Water) over the 2001–2020 water years. The additional water required to offset the modeled deficit when inundation is observed is interpreted as lateral input (overland runoff plus shallow subsurface flow), which serves as a proxy for hydrological connectivity. Results are masked to filtered National Wetlands Inventory polygons, normalized to soil available water capacity, validated against the Cottonwood Lake Study Area, and compared with terrain, soil, and water chemistry data to evaluate topographic and geologic controls on connectivity and their implications for wetland water quality.",
+   "The workflow is provided as six Python Jupyter notebooks (.ipynb), one for each step: the lateral-input model (HUC10_QuantifyLateralWaterContribution), NWI filtering and masking (NWIFiltering, HUC10_NWIMasking, CLSA_NWIMasking), assembling the environmental data (HUC10_AppendEnvData) and figure generation (Figures). Input data are organized by theme (Terrain, Soil, Climate, Hydrography, Groundwater, Biogeochemistry, JRC) and include GeoTIFF rasters (.tif), NetCDF files (.nc), shapefiles (.shp) and GeoPackages (.gpkg) for hydrography, wetlands and wells, and CSV tables (.csv). The output figures are included as PDF and PNG. Running the notebooks requires Python 3 with Jupyter and [numpy, pandas, geopandas, rasterio, xarray, matplotlib]. README.txt describes the folder structure."
+  ],
+  "creator": [
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-2922-2315",
+    "givenName": "Jon K.",
+    "familyName": "Golla",
+    "email": "jonkgolla@gmail.com"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-1233-1707",
+    "givenName": "Sheel",
+    "familyName": "Bansal",
+    "email": "sbansal@usgs.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-6390-7863",
+    "givenName": "Karis J.",
+    "familyName": "McFarlane",
+    "email": "mcfarlane3@llnl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-2426-6706",
+    "givenName": "Mavrik",
+    "familyName": "Zavarin",
+    "email": "mavrik.zavarin@csueastbay.edu"
+   }
+  ],
+  "datePublished": "2026",
+  "keywords": [
+   "wetlands",
+   "hydrology",
+   "aqueous geochemistry",
+   "geospatial model"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "spatialCoverage": [
+   {
+    "@type": "Place",
+    "description": "The Lower Pipestem Creek watershed (HUC-10: 1016000205) is situated within the glaciated Prairie Pothole Region of east-central North Dakota. Within this watershed lies the Cottonwood Lake Study Area (CLSA), which is a long-term U.S. Geological Survey (USGS) research site near Jamestown, North Dakota. Publicly available spatially gridded and vector data sets are used at the scale of the Lower Pipestem Creek watershed and complemented by site-specific data from the CLSA.",
+    "geo": [
+     {
+      "@type": "GeoCoordinates",
+      "name": "Northwest",
+      "latitude": 47.5,
+      "longitude": -99.45
+     },
+     {
+      "@type": "GeoCoordinates",
+      "name": "Southeast",
+      "latitude": 46.9,
+      "longitude": -98.7
+     }
+    ]
+   }
+  ],
+  "funder": [
+   {
+    "@type": "Organization",
+    "@id": "http://dx.doi.org/10.13039/100006206",
+    "name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+   },
+   {
+    "@type": "Organization",
+    "name": "U.S. Geological Survey > Ecosystems Land Change Science Program"
+   }
+  ],
+  "temporalCoverage": {
+   "startDate": "2000-07-27",
+   "endDate": "2020-07-27",
+   "@type": "DateTime"
+  },
+  "editor": {
+   "@type": "Person",
+   "@id": "https://orcid.org/0000-0002-2922-2315",
+   "givenName": "Jon K.",
+   "familyName": "Golla",
+   "affiliation": "Lawrence Livermore National Laboratory",
+   "email": "jonkgolla@gmail.com"
+  },
+  "citation": [
+   "Golla, J.K., Bansal, S., McFarlane, K.J., & Zavarin, M. (2026). Quantifying hydrological connectivity of geographically isolated freshwater wetlands in the Prairie Pothole Region by coupling satellite data with a water storage deficit model, Wetlands, https://doi.org/10.1007/s13157-026-02141-9"
+  ],
+  "provider": {
+   "@type": "Organization",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ess-dive",
+    "value": "e0b5a739-cc66-47d1-9d96-5123a0da1999"
+   },
+   "name": "Wetland Function SFA",
+   "member": {
+    "@type": "Person",
+    "givenName": "Roser",
+    "familyName": "Matamala",
+    "jobTitle": "principalInvestigator",
+    "affiliation": "Argonne National Lab",
+    "email": "matamala@anl.gov"
+   }
+  },
+  "measurementTechnique": [
+   "This dataset supports a modeling study of hydrological connectivity in geographically isolated wetlands in the Lower Pipestem Creek watershed (North Dakota, USA), part of the Prairie Pothole Region. Results were validated at the Cottonwood Lake Study Area within the watershed. No new field or laboratory data were collected. All inputs come from publicly available gridded climate, soil, terrain, and satellite surface water products, from national wetland and hydrography databases, and from published hydrologic and water chemistry data for the validation site.",
+   "All raster inputs were resampled to a common 30-m grid and checked for cell-by-cell alignment.",
+   "A storage deficit model, driven by precipitation and evapotranspiration with a snow-cover correction, was run for each grid cell for water years 2001–2020. Whenever satellite data showed inundation, the modeled deficit was set to zero. The water needed to close that gap is interpreted as lateral input, which serves as a proxy for hydrological connectivity. Months with dry or invalid satellite observations were excluded rather than gap-filled. Estimated lateral input was normalized by soil available water capacity.",
+   "Wetland polygons were filtered to keep only geographically isolated wetlands. These polygons were used to mask the model output and to calculate wetland-level summary statistics for the model results and for the climate, soil, terrain, and chemistry attributes.",
+   "Results were compared with observations at the validation site and analyzed with non-parametric statistical tests."
+  ],
+  "distribution": [
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6514f628274c5ac-20261110T042655985",
+    "encodingFormat": "application/octet-stream",
+    "identifier": "ess-dive-6514f628274c5ac-20261110T042655985",
+    "name": "gollaetal_wetlands_supp.zip",
+    "contentSize": 2347180.966796875
+   }
+  ]
+ }
+}

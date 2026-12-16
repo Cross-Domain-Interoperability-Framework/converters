@@ -1,0 +1,368 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/2519690",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/2519690",
+    "schema:url": "https://doi.org/10.15485/2519690"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/2519690",
+  "schema:name": "Reference Shapefiles and Pre-trained Random Forest Classification Models for Detecting Aufeis on the North Slope of Alaska in Landsat Imagery",
+  "schema:description": "This dataset provides shapefiles and trained machine learning models used for aufeis detection at four sites on the North Slope of Alaska. It includes reference data for evaluating Landsat-based detection methods, supporting research on remote sensing approaches for identifying aufeis. The ReferenceData folder contains ArcGIS shapefiles of semi-automated land cover classifications for 217 Landsat Collection 2 images, categorizing pixels into six classes: aufeis, snow, ground, none, water, and cloud. The SiteBuffers.zip file includes 10-kilometer buffer shapefiles defining regions of interest around four aufeis fields (Canning21, FH1, Firth, and Kuparuk), used to test three detection techniques. Additionally, the TrainedRFModels folder contains six pre-trained Scikit-Learn Random Forest classifiers (100 trees, max depth = 30) designed to predict aufeis presence in Landsat Collection 2 Surface Reflectance images using Red, Blue, SWIR2, NDVI, and NDWI bands. This dataset supports the development and validation of remote sensing methods for mapping aufeis in Arctic environments.\n\nThe Next-Generation Ecosystem Experiments: Arctic (NGEE Arctic), was a research effort to reduce uncertainty in Earth System Models by developing a predictive understanding of carbon-rich Arctic ecosystems and feedbacks to climate. NGEE Arctic was supported by the Department of Energy's Office of Biological and Environmental Research.\n\nThe NGEE Arctic project had two field research sites: 1) located within the Arctic polygonal tundra coastal region on the Barrow Environmental Observatory (BEO) and the North Slope near Utqiagvik (Barrow), Alaska and 2) multiple areas on the discontinuous permafrost region of the Seward Peninsula north of Nome, Alaska.\n\nThrough observations, experiments, and synthesis with existing datasets, NGEE Arctic provided an enhanced knowledge base for multi-scale modeling and contributed to improved process representation at global pan-Arctic scales within the Department of Energy's Earth system Model (the Energy Exascale Earth System Model, or E3SM), and specifically within the E3SM Land Model component (ELM).",
+  "schema:alternateName": [
+    "NGA559"
+  ],
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Dann, Julian",
+        "schema:givenName": "Julian",
+        "schema:familyName": "Dann",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-7378-8845",
+          "schema:url": "https://orcid.org/0000-0001-7378-8845"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alaska Fairbanks"
+        },
+        "schema:email": "julian.dann4@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Zwieback, Simon",
+        "schema:givenName": "Simon",
+        "schema:familyName": "Zwieback",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-1398-6046",
+          "schema:url": "https://orcid.org/0000-0002-1398-6046"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alaska Fairbanks"
+        },
+        "schema:email": "szwieback@alaska.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Bolton, Bob",
+        "schema:givenName": "Bob",
+        "schema:familyName": "Bolton",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4282-242X",
+          "schema:url": "https://orcid.org/0000-0002-4282-242X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "boltonwr@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Leonard, Paul",
+        "schema:givenName": "Paul",
+        "schema:familyName": "Leonard",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8032-7449",
+          "schema:url": "https://orcid.org/0000-0001-8032-7449"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "U.S. Fish and Wildlife Service"
+        },
+        "schema:email": "paul_leonard@fws.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Dann, Julian",
+        "schema:givenName": "Julian",
+        "schema:familyName": "Dann",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-7378-8845",
+          "schema:url": "https://orcid.org/0000-0001-7378-8845"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alaska Fairbanks"
+        },
+        "schema:email": "julian.dann4@gmail.com"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Next-Generation Ecosystem Experiments (NGEE) Arctic",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "43eb47ef-9201-468d-ae7a-a7ec6dff6bb7"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Iversen, Colleen",
+        "schema:givenName": "Colleen",
+        "schema:familyName": "Iversen",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "iversencm@ornl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2025",
+  "schema:dateModified": "2026-12-11",
+  "schema:keywords": [
+    "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE",
+    "EARTH SCIENCE > CRYOSPHERE",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SNOW/ICE"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER > LAND USE/LAND COVER CLASSIFICATION"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS > ICE EXTENT"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > ICE EXTENT"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "68.932273 -149.8824 69.045269 -149.506273"
+      },
+      "schema:description": "Kuparuk Aufeis Field, Large aufeis field along the Kuparuk River on the North Slope of Alaska ."
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "68.60794 -141.064125 68.741368 -140.737459"
+      },
+      "schema:description": "Firth Aufeis Field, Large Aufeis Field along the Firth River in Canada."
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "69.704094 -144.34566 69.82157 -143.9577"
+      },
+      "schema:description": "Fish Hole One (FH1), Large Aufeis Field along the Hulahula River on the North Slope of Alaska"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "69.147883 -146.073574 69.254226 -145.671689"
+      },
+      "schema:description": "Canning21 Aufeis field along the Canning River on the North Slope of Alaska"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "1984-09-17/2021-09-12"
+  ],
+  "schema:measurementTechnique": [
+    "To evaluate the aufeis detection methods, we created a labeled reference dataset using the Image Classification tools within ArcGIS Pro. Five hundred and fifteen (515) Landsat images were downloaded for the four aufeis fields, and more than 40% (N=217) of the images were selected at random for label creation.",
+    "To increase the speed of label creation, we clustered pixels using the Image Segmentation tool, which uses a mean shift approach where a moving window calculates the average pixel value in all bands and groups regions with similar spectral and spatial characteristics.",
+    "After segmentation, clusters were manually labeled into ground, snow, aufeis, water, cloud, and cloud shadow classes, exported as a shapefile, and used for pixel extraction.",
+    "The labeled reference dataset contained over 44 million pixels, of which 1.7% were identified as aufeis, resulting in an imbalance of the target feature for decision tree accuracy assessments. To account for this imbalance, we randomly undersampled the non-aufeis classes to generate a smaller dataset in which 25% are pixels identified as aufeis and the remaining 75% are stratified samples of the non-aufeis classes.",
+    "Three types of training and test dataset were created from the undersampled dataset (N ~ 3 million pixels), to evaluate method performance: (1) pixel-based stratification, which withholds a stratified sample of pixels from all images to test generalization across all labels), (2) image-based stratification which withholds entire images to assess robustness to variations in acquisition conditions; and (3) site-based stratification, which withholds entire aufeis fields to evaluate the method's ability to generalize to new geographic regions. An 80/20 split was used for training and testing, however this number varies slightly for image-based and site-based stratifications.",
+    "To evaluate the performance of the RF models, we used the F1 Score based on precision and recall statistics. Precision is the ratio of true positives to the total number of positive predictions. High precision indicates that most of the positive predictions made by the method are correct. Recall (or sensitivity) is calculated as the ratio of true positives (pixels where aufeis is predicted) to actual positives (pixels where aufeis is observed). High recall ensures the method identifies most of the positive cases. The F1 score is the harmonic mean of the precision and recall, ranging from 0.0 (worst) to 1.0 (perfect). A high F1 score indicates the classifier is both accurate (high precision) and effective at identifying most positive cases (high recall.",
+    "We trained and tested random forest (RF) classifiers using the SciKit-Learn package in Python on the labeled reference data (N=217).",
+    "Different combinations of predictor features were evaluated including: Red, Green, Blue, NIR, SWIR1, SWIR2, NDSI, NDVI, NDWI, and MDII. These predictor features were used in the RF model to construct complex decision trees to identify six land classes: bare ground, water, snow, ice, cloud, and cloud shadow.",
+    "To determine hyperparameters for the RF models, including the number of estimators, the depth of individual trees, the minimum number of features to split, and the minimum number of features at each leaf, we used Bayesian optimization. Our approach used stratified, 5-fold cross-validation to avoid overfitting and ensure the stability of the final estimate. The final hyperparameters were selected to optimize both the F1 Score and the speed of model fitting. The hyperparameters used in the RF method across all datasets were: n_trees = 100, max_depth = 30, min_samples_split = 5, min_samples_leaf = 2.",
+    "To evaluate the importance of individual predictor features in the RF models, we computed permutation importance, which measures the decrease in model performance when a single feature is randomly shuffled [56]. To account for correlations among predictor features, we applied recursive feature elimination (RFE), which iteratively removes the least important feature from an initial set of ten predictors. The final RF model selected through RFE includes Red, Blue, SWIR2, NDVI, and NDWI.",
+    "For more details, see Dann, Julian, et al. \"Evaluating aufeis detection methods using Landsat imagery: Comparative assessment and recommendations.\" Science of Remote Sensing 11 (2025): 100230."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Dann, Julian, et al. \"Evaluating aufeis detection methods using Landsat imagery: Comparative assessment and recommendations.\" Science of Remote Sensing 11 (2025): 100230."
+  ],
+  "dcterms:bibliographicCitation": "Dann J; Zwieback S; Bolton B; Leonard P (2025): Reference Shapefiles and Pre-trained Random Forest Classification Models for Detecting Aufeis on the North Slope of Alaska in Landsat Imagery. Next-Generation Ecosystem Experiments (NGEE) Arctic. Dataset. doi:10.15485/2519690",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Supplemental_Materials.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a0cebdd92d0ee6a-20250224T225256387",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "239652866 B",
+      "schema:identifier": "ess-dive-a0cebdd92d0ee6a-20250224T225256387"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-0ca64974c5b9ef0-20261211T194115801",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Reference Shapefiles and Pre-trained Random Forest Classification Models for Detecting Aufeis on the North Slope of Alas",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/2519690"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-0ca64974c5b9ef0-20261211T194115801",
+    "schema:dateModified": "2026-12-11"
+  }
+}

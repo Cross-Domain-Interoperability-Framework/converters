@@ -1,0 +1,603 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/17154916",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/17154916",
+    "schema:url": "https://doi.org/10.15485/17154916"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/17154916",
+  "schema:name": "Model Inputs, Outputs, and Scripts for Advanced Terrestrial Simulator (ATS) Simulations of Summer Rainfall Variability Effects on Supra-Permafrost Thermal Hydrology, Imnavait Creek Hillslope, North Slope, Alaska (Forcing Derived from 1981–2020).",
+  "schema:description": "This data package contains the reproducible model input files, some model output files, and scripts for the simulations in Mukherjee et al. (submitted to Water Resources Research), \"The Effects of Precipitation Variability on Supra-Permafrost Thermal Hydrology: Flashy Hillslopes with More Outflow.\" The simulations represent a 109 m long, 40 m deep two-dimensional hillslope-to-riparian transect at Imnavait Creek, North Slope, Alaska, USA (approximately 68.62° N, 149.30° W). They were simulated with the Advanced Terrestrial Simulator (ATS), a process-based model that couples surface and subsurface water flow, heat transport, freezing and thawing, and snow processes. The meteorological forcing is the day-of-year mean of daily outputs from the 1981–2020 SnowModel dataset of NASA's Arctic-Boreal Vulnerability Experiment (ABoVE), distributed by the Oak Ridge National Laboratory Distributed Active Archive Center (ORNL DAAC). Daily summer rainfall was replaced with synthetic series drawn from lognormal distributions. These cover nine levels of rainfall variability (lognormal shape parameter σ = 0.58 to 2.38, labelled σ1–σ9), all with the same seasonal rain total. Each variability level has 12 one-year thaw-season realizations, for 27 transect simulations in total. The package also includes the one-dimensional column simulations used to set up the initial conditions.\n\nThe package contains the following file types:\n\n(1) ATS input files in Extensible Markup Language (.xml) format, one per simulation.\n\n(2) Computational meshes in Exodus II (.exo) format.\n\n(3) Meteorological forcing, initial-condition, checkpoint (restart), and trimmed visualization files in Hierarchical Data Format version 5 (.h5).\n\n(4) Daily domain-averaged or domain-integrated model observations in comma-separated text files (.dat).\n\n(5) The Imnavait Creek weir discharge record (1985–2017) used to define the summer season (.csv).\n\n(6) Python scripts (.py) that generate the meshes, forcing, and initial conditions, and that trim the visualization output.\n\n(7) A Jupyter notebook (.ipynb) that regenerates the data panels of the manuscript figures.\n\n(8) A README file (.md), a file-level metadata file (flmd.csv), and a data dictionary (dd.csv).\n\nThe .dat, .csv, .md, and .xml files can be read with any text editor. The .h5 files can be read with any HDF5 reader, for example the Python package h5py or HDFView. The .exo meshes can be read with ParaView or the Sandia Engineering Analysis Code Access System (SEACAS) exodus library. To reproduce the simulations you need ATS version 1.6-dev (commit 414f81aa, https://github.com/amanzi/ats). The scripts and notebook require Python 3.10 or later with numpy, pandas, scipy, matplotlib, seaborn, and h5py, plus the ats_xdmf and meshing_ats modules distributed with the ATS source code.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Mukherjee, Neelarun",
+        "schema:givenName": "Neelarun",
+        "schema:familyName": "Mukherjee",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0517-6879",
+          "schema:url": "https://orcid.org/0000-0002-0517-6879"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Texas at Austin"
+        },
+        "schema:email": "neelarun@utexas.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Gao, Bo",
+        "schema:givenName": "Bo",
+        "schema:familyName": "Gao",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-5405-423X",
+          "schema:url": "https://orcid.org/0000-0001-5405-423X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "gaob@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Coon, Ethan T.",
+        "schema:givenName": "Ethan T.",
+        "schema:familyName": "Coon",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8124-9622",
+          "schema:url": "https://orcid.org/0000-0001-8124-9622"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "coonet@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Shuai, Pin",
+        "schema:givenName": "Pin",
+        "schema:familyName": "Shuai",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-2511-9828",
+          "schema:url": "https://orcid.org/0000-0003-2511-9828"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Utah State University"
+        },
+        "schema:email": "pin.shuai@usu.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Hill, Devon S.",
+        "schema:givenName": "Devon S.",
+        "schema:familyName": "Hill",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0007-5155-4299",
+          "schema:url": "https://orcid.org/0009-0007-5155-4299"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Utah State University"
+        },
+        "schema:email": "devon.hill@usu.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Neilson, Bethany T.",
+        "schema:givenName": "Bethany T.",
+        "schema:familyName": "Neilson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8829-5082",
+          "schema:url": "https://orcid.org/0000-0001-8829-5082"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Utah State University"
+        },
+        "schema:email": "bethany.neilson@usu.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Cory, Rose M.",
+        "schema:givenName": "Rose M.",
+        "schema:familyName": "Cory",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9867-7084",
+          "schema:url": "https://orcid.org/0000-0001-9867-7084"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Michigan"
+        },
+        "schema:email": "rmcory@umich.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kling, George W.",
+        "schema:givenName": "George W.",
+        "schema:familyName": "Kling",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-6349-8227",
+          "schema:url": "https://orcid.org/0000-0002-6349-8227"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Michigan"
+        },
+        "schema:email": "gwk@umich.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Chen, Jingyi",
+        "schema:givenName": "Jingyi",
+        "schema:familyName": "Chen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8493-6938",
+          "schema:url": "https://orcid.org/0000-0001-8493-6938"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Texas at Austin"
+        },
+        "schema:email": "jingyi.ann.chen@utexas.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Cardenas, M. Bayani",
+        "schema:givenName": "M. Bayani",
+        "schema:familyName": "Cardenas",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6270-3105",
+          "schema:url": "https://orcid.org/0000-0001-6270-3105"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Texas at Austin"
+        },
+        "schema:email": "cardenas@jsg.utexas.edu"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Mukherjee, Neelarun",
+        "schema:givenName": "Neelarun",
+        "schema:familyName": "Mukherjee",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0517-6879",
+          "schema:url": "https://orcid.org/0000-0002-0517-6879"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Texas at Austin, Jackson School of Geosciences"
+        },
+        "schema:email": "neelarun@utexas.edu"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Dynamics of Interconnected Surface- Subsurface Flow and Reactive Transport Processes Across the Hillslope-Riparian Zone-River Corridor Continuum of Cold, High-Latitude Watersheds",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "585713b9-0199-4094-8337-9d39f9f54128"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Cardenas, Meinhard",
+        "schema:givenName": "Meinhard",
+        "schema:familyName": "Cardenas",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Texas"
+        },
+        "schema:email": "Cardenas@jsg.utexas.edu"
+      }
+    }
+  ],
+  "schema:datePublished": "2026",
+  "schema:dateModified": "2026-10-14",
+  "schema:keywords": [
+    "EARTH SCIENCE > LAND SURFACE > FROZEN GROUND",
+    "EARTH SCIENCE > CLIMATE INDICATORS > CLIMATE FEEDBACKS",
+    "EARTH SCIENCE > CRYOSPHERE > FROZEN GROUND",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SNOW/ICE",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER",
+    "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION",
+    "EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS",
+    "Advanced Terrestrial Simulator (ATS)",
+    "precipitation variability",
+    "Imnavait Creek"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > AGRICULTURE > SOILS > PERMAFROST"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SOILS > SOIL MOISTURE/WATER CONTENT"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > TOTAL SURFACE PRECIPITATION RATE"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER PROCESSES/MEASUREMENTS > TOTAL SURFACE WATER"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > SNOW WATER EQUIVALENT"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS > SNOW DEPTH"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > SNOW DEPTH"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > SNOW DENSITY"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR PROCESSES > EVAPOTRANSPIRATION"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CLIMATE INDICATORS > TERRESTRIAL HYDROSPHERE INDICATORS > FRESHWATER RUNOFF"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER PROCESSES/MEASUREMENTS > RUNOFF > TOTAL RUNOFF"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER PROCESSES/MEASUREMENTS > INFILTRATION > INFILTRATION AMOUNT"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > LIQUID PRECIPITATION > RAIN"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SURFACE THERMAL PROPERTIES > LAND SURFACE TEMPERATURE"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > CRYOSPHERE > FROZEN GROUND > ACTIVE LAYER"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER FEATURES > WATER TABLE > WATER TABLE DEPTH"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "68.61 -149.316 68.611 -149.314"
+      },
+      "schema:description": "The study transect lies on a hillslope of the Imnavait Creek watershed, in the northern foothills of the Brooks Range on Alaska's North Slope, about 10 km east of Toolik Field Station and next to the Dalton Highway. Imnavait Creek is a small, north-flowing headwater stream of the Kuparuk River. It drains a gently sloping, glacially shaped valley underlain by continuous permafrost. The landscape is covered by moist acidic tussock tundra, and shallow water tracks run down its hillslopes."
+    }
+  ],
+  "schema:temporalCoverage": [
+    "1981-01-01/2024-12-31"
+  ],
+  "schema:measurementTechnique": [
+    "All simulations used the Advanced Terrestrial Simulator (ATS) version 1.6-dev (commit 414f81aa; https://github.com/amanzi/ats). ATS solves coupled surface and subsurface water flow and energy transport, including freezing and thawing of soil water and a surface energy balance with snow. Each ATS input file (.xml) in the inputs/ folder specifies the physics, parameters, mesh, forcing, initial conditions, and output for one simulation. All file paths in the input files are relative to that simulation's directory under runs/. A simulation is started from its run directory with: ats ../../inputs/<file>.xml.",
+    "The script scripts/gen_column_imnavait.py creates the one-dimensional column mesh (data/mesh_column_imnavait.exo). The script scripts/gen_imnavait_transect.py creates the two-dimensional hillslope-riparian transect mesh (data/mesh_transect_imnavait.exo). The transect mesh is built from a surveyed elevation profile at Imnavait Creek and divided into acrotelm (upper peat), catotelm (lower peat), and mineral soil layers.",
+    "data/forcing_daac_ABoVE_snowmodel_1981_2020.h5 contains daily meteorological variables at Imnavait Creek for 1981–2020. They were extracted from the NASA Arctic-Boreal Vulnerability Experiment (ABoVE) SnowModel dataset (Liston et al., 2023; Oak Ridge National Laboratory Distributed Active Archive Center, ORNL DAAC) and converted to ATS format. The variables are air temperature, incoming shortwave radiation, vapor pressure, wind speed, rain, and snow. The day-of-year (DOY) mean over 1981–2020 was used as a single repeating year of forcing. For the column spinup, the script scripts/smooth_met.py stacks the years, averages them by DOY, and applies a Savitzky-Golay filter (61-day window, 2nd-order polynomial). The result is data/forcing_smoothed4spinUp.h5.",
+    "The script scripts/gen_ensemble_rain_forcings.py reproduces data/synthetic_rainfall_ensemble_6yr.h5, data/synthetic_rainfall_ensemble_9yr.h5, and data/synthetic_rainfall_ensemble_4yr_new.h5 bit-for-bit. The summer season was defined from the Imnavait Creek weir discharge record (data/ImnavaitCr_Historical_Discharge_1985_2017_2018Aug6.csv; Kane et al.). It runs from the mean DOY of spring freshet (peak May discharge) to the mean DOY at which streamflow ends. A lognormal distribution was fitted to daily summer rain from the forcing file (fitted parameters μ = 0.40, σ = 1.48). This fit is the control level, σ5. Eight more levels were created by offsetting σ by ±0.4, ±0.7, ±0.8, and ±0.9 (σ1–σ9 = 0.58, 0.68, 0.78, 1.08, 1.48, 1.88, 2.18, 2.28, 2.38). For each level, daily summer rain was drawn from the lognormal distribution with a fixed random seed. Each series was then rescaled so that its mean equals the observed mean summer rain. Outside the summer season, and for every other variable, the DOY-mean forcing was kept. In the input files, run names, and forcing columns, the variability levels are indexed 0–8 (sigma0–sigma8, \"rain precipitation 0\" to \"rain precipitation 8\"). These correspond to σ1–σ9 in the manuscript.",
+    "(1) Column freeze-up (runs/run01_column_freezeup; inputs/column_freezeup_imnavait.xml). (2) Column spinup with the smoothed forcing (runs/run02_column_spinup_smoothedmet; inputs/column_spinup_imnavait_smoothedMet.xml), started from data/column_data_freezeup.h5. After each column run, scripts/column_data.py extracts a pressure and temperature profile versus depth. These profiles are data/column_data_freezeup.h5 and data/column_data_spinup_smoothedMet.h5. The latter is the initial condition for every transect run.",
+    "For each of the nine variability levels: - Base runs (6-year runs from the spun-up initial condition; runs/run03_transect_base_sigma{0–8}_6yr; inputs/transect_base_sigma{0–8}_6yr.xml) simulate 6 years with synthetic_rainfall_ensemble_6yr.h5. Year 1 is warm-up, and years 2–6 give realizations a–e. - Extra runs (3-year continuations; runs/run04_transect_extra_sigma{0–8}_3yr) restart from the base run's checkpoint_final.h5. They simulate 3 more years with years 7–9 of synthetic_rainfall_ensemble_9yr.h5, giving realizations f–h. Realizations a–h use the same random seeds at every variability level. - Seeds runs (4-year runs with new random seeds; runs/run05_transect_seeds_sigma{0–8}_4yr) restart from the base run's checkpoint_final.h5. They simulate 4 years with synthetic_rainfall_ensemble_4yr_new.h5, whose random seeds are unique to each variability level, giving realizations i–l.",
+    "Each run directory contains checkpoint_final.h5, an ATS restart file holding the full model state at the end of the run. Each transect run also contains observation_2D.dat, and the column spinup contains observation_columnSpinup.dat. These are daily, comma-separated time series of domain-integrated or domain-averaged quantities, such as water content, runoff, infiltration, evaporation, snow, thaw depth, and water table depth. Each column is defined in dd.csv. The base runs for σ1, σ5, and σ9 (run03_transect_base_sigma0_6yr, sigma4_6yr, sigma8_6yr) also include trimmed visualization output: ats_vis_data.h5, ats_vis_mesh.h5, ats_vis_surface_data.h5, and ats_vis_surface_mesh.h5. These hold subsurface saturation, temperature, pressure, and Darcy flux, and surface elevation, ponded depth, and rain, at simulation days 1294–1296 (output frames 1293–1295; 18–20 July of year 4). They were extracted with scripts/trim_vis_output.py. Water quantities reported in mol can be converted to m³ using 55,500 mol m⁻³.",
+    "Files not included -- The full visualization output of each transect run is not archived, because it is about 10 GB per run (2190 daily frames). Neither are intermediate checkpoints or ATS log files. All archived outputs can be regenerated by re-running the input files with the archived meshes, forcing, and initial conditions.",
+    "Figures: scripts/ICVar_Figures.ipynb reads only files in this package and regenerates the data panels of manuscript Figures 1–8 into scripts/figures/. Figure 9 is a conceptual diagram.",
+    "Acronyms.: ABoVE = Arctic-Boreal Vulnerability Experiment; ATS = Advanced Terrestrial Simulator; DOY = day of year; ESS-DIVE = Environmental System Science Data Infrastructure for a Virtual Ecosystem; HDF5 = Hierarchical Data Format version 5; NASA = National Aeronautics and Space Administration; ORNL DAAC = Oak Ridge National Laboratory Distributed Active Archive Center; SEACAS = Sandia Engineering Analysis Code Access System; SWE = snow water equivalent; XML = Extensible Markup Language."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-FOA-0002849"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100000104",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "National Aeronautics and Space Administration (NASA)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100000001",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "National Science Foundation (NSF)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Neelarun Mukherjee, Bo Gao, Ethan Coon, et al. The Effects of Precipitation Variability on Supra-Permafrost Thermal Hydrology: Flashy Hillslopes with More Outflow. (Under Review). Preprint: https://doi.org/10.22541/essoar.15005310/v1",
+    "Liston, G. E., Reinking, A. K., & Boleman, N. T. (2023). Daily SnowModel Outputs Covering the ABoVE Core Domain, 3-km Resolution, 1980–2020. ORNL DAAC, Oak Ridge, Tennessee, USA. https://doi.org/10.3334/ORNLDAAC/2105",
+    "Kane, D. L., Hinzman, L. D., Stuefer, S. L., et al. (2017). Hydrographic Data, Imnavait Creek Watershed, Alaska, 1985–2017. Arctic Data Center. https://doi.org/10.18739/A2N00ZS8T",
+    "Coon, E. T., Svyatsky, D., Jan, A., Kikinzon, E., Berndt, M., Atchley, A., Harp, D., Manzini, G., Shelef, E., Lipnikov, K., Garimella, R., Xu, C., Moulton, D., Karra, S., Painter, S., Jafarov, E., & Molins, S. (2019). Advanced Terrestrial Simulator [Computer software]. U.S. Department of Energy. https://doi.org/10.11578/dc.20190911.1"
+  ],
+  "dcterms:bibliographicCitation": "Mukherjee N; Gao B; Coon E T; Shuai P; Hill D S; Neilson B T; Cory R M; Kling G W; Chen J; Cardenas M B (2026): Model Inputs, Outputs, and Scripts for Advanced Terrestrial Simulator (ATS) Simulations of Summer Rainfall Variability Effects on Supra-Permafrost Thermal Hydrology, Imnavait Creek Hillslope, North Slope, Alaska (Forcing Derived from 1981–2020).. Dynamics of Interconnected Surface- Subsurface Flow and Reactive Transport Processes Across the Hillslope-Riparian Zone-River Corridor Continuum of Cold, High-Latitude Watersheds. Dataset. doi:10.15485/17154916",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Imnavait_RainVariability_ICVar_v1_2_tar.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b1bacdbeae5e8c1-20261012T201905090",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "289758130 B",
+      "schema:identifier": "ess-dive-b1bacdbeae5e8c1-20261012T201905090"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-0e1fd212fee225f-20261014T194645495",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Model Inputs, Outputs, and Scripts for Advanced Terrestrial Simulator (ATS) Simulations of Summer Rainfall Variability E",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/17154916"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-0e1fd212fee225f-20261014T194645495",
+    "schema:dateModified": "2026-10-17"
+  }
+}

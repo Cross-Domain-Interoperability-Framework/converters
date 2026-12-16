@@ -1,0 +1,1773 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
+    "cdif": "https://w3id.org/cdif/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://doi.org/10.15485/2478050",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/2478050",
+    "schema:url": "https://doi.org/10.15485/2478050"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/2478050",
+  "schema:name": "Plot-level soil temperature and moisture data for a tropical forest understory warming experiment (TRACE) in Luquillo, Puerto Rico, 2015-2025",
+  "schema:description": "The Tropical Responses to Altered Climate Experiment (TRACE) is a forest understory warming experiment aimed at understanding how increased temperature and disturbance affect carbon cycling and ecosystem processes in tropical forests. This dataset contains plot-level soil temperature and moisture data from six experimental plots at TRACE; three plots are experimentally warmed with infrared heaters to a target understory temperature of 4˚C above ambient, and three plots are un-warmed control plots. Each plot has five Campbell Scientific CS655 soil sensors: three at a depth of 0-10 cm, one at a depth of 20-30 cm, and another at a depth of 40-50 cm. Data in this package were cleaned and formatted to include information about sensor location within the plots. This data package contains one CSV file per year from October 2015 to December 2025, for a total of eleven data files, as well as a data dictionary describing the variables. This dataset was originally published in 2024 and was updated in 2026 with the addition of two years of data (2024 and 2025).",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Wood, Tana E.",
+        "schema:givenName": "Tana E.",
+        "schema:familyName": "Wood",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6322-6224",
+          "schema:url": "https://orcid.org/0000-0001-6322-6224"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "USDA Forest Service, International Institute of Tropical Forestry"
+        },
+        "schema:email": "tana.e.wood@usda.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Cavaleri, Molly A.",
+        "schema:givenName": "Molly A.",
+        "schema:familyName": "Cavaleri",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0984-611X",
+          "schema:url": "https://orcid.org/0000-0003-0984-611X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Michigan Technological University"
+        },
+        "schema:email": "macavele@mtu.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Reed, Sasha C.",
+        "schema:givenName": "Sasha C.",
+        "schema:familyName": "Reed",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-8597-8619",
+          "schema:url": "https://orcid.org/0000-0002-8597-8619"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "U.S. Geological Survey"
+        },
+        "schema:email": "screed@usgs.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Wood, Tana E.",
+        "schema:givenName": "Tana E.",
+        "schema:familyName": "Wood",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6322-6224",
+          "schema:url": "https://orcid.org/0000-0001-6322-6224"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "USDA Forest Service, International Institute of Tropical Forestry"
+        },
+        "schema:email": "tana.e.wood@usda.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Berberich, Megan",
+      "schema:givenName": "Megan",
+      "schema:familyName": "Berberich",
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": {
+          "@id": "https://registry.identifiers.org/registry/orcid"
+        },
+        "schema:value": "0000-0001-5363-892X",
+        "schema:url": "https://orcid.org/0000-0001-5363-892X"
+      },
+      "schema:email": "meberber@mtu.edu"
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Barreto-Vélez, Tatiana",
+      "schema:givenName": "Tatiana",
+      "schema:familyName": "Barreto-Vélez",
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": {
+          "@id": "https://registry.identifiers.org/registry/orcid"
+        },
+        "schema:value": "0009-0002-4234-5333",
+        "schema:url": "https://orcid.org/0009-0002-4234-5333"
+      },
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "USDA Forest Service, International Institute of Tropical Forestry"
+      },
+      "schema:email": "tatiana.barreto.trace@gmail.com"
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Effects of Hurricane Disturbance and Increased Temperature on Carbon Cycling and Storage of a Puerto Rican Forest: A Mechanistic Investigation of Above- and Belowground Processes",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "70dd8667-3962-444e-855f-05c7582fb939"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "Principal Investigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Cavaleri, Molly",
+        "schema:givenName": "Molly",
+        "schema:familyName": "Cavaleri",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Michigan Technological University"
+        },
+        "schema:email": "macavale@mtu.edu"
+      }
+    }
+  ],
+  "schema:datePublished": "2026",
+  "schema:dateModified": "2026-12-07",
+  "schema:keywords": [
+    "experimental warming",
+    "tropical forest",
+    "Luquillo Experimental Forest",
+    "Puerto Rico",
+    "Sabana Field Research Station",
+    "El Yunque National Forest",
+    "climate change",
+    "TRACE",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SOILS > SOIL TEMPERATURE",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SOILS > SOIL MOISTURE/WATER CONTENT",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 18.3246,
+        "schema:longitude": -65.7306
+      },
+      "schema:description": "These data were collected at the Tropical Responses to Altered Climate Experiment (TRACE) site. The TRACE plots are located near the Sabana Field Research Station in the Luquillo Experimental Forest (El Yunque National Forest) in Luquillo, Puerto Rico. See Kimball et al. (2018) in \"Related References\" for additional site information."
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2015-10-03/2025-12-31"
+  ],
+  "schema:measurementTechnique": [
+    "Each of the six experimental plots contain five Campbell Scientific CS655 soil moisture/temperature sensors logging to a Campbell Scientific CS1000 datalogger. In each plot, three sensors are at 0-10 cm depth; one is located at the edge of each plot, one is midway to the center of each plot, and one is at the center of each plot. The remaining two CS655 sensors in each plot are located in the center of the plot, at depths of 20-30 cm and 40-50 cm. The surface sensors (0-10 cm) were installed in 2015, and the deeper sensors (20-30 cm and 40-50 cm) were installed in 2016. Soil moisture represents volumetric water content. Data were filtered to remove timepoints when the dataloggers or sensors were not functioning properly; missing data represent when no data were collected (e.g. due to power outages) or when data were filtered.",
+    "This dataset was originally published in 2024 and was updated in 2026 with the addition of two years of data (2024 and 2025)."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-SC0018942"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "89243018SSC000014"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "89243018SSC000017"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-SC0011806"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-SC0012000"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100000001",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "National Science Foundation (NSF)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Kimball BA, Alonso-Rodríguez AM, Cavaleri MA, Reed SA, González G, Wood TE (2018) Infrared Heater System for Warming Tropical Forest Understory Plants and Soils. Ecology and Evolution 8 (4): 1932–44. https://doi.org/10.1002/ece3.3780"
+  ],
+  "dcterms:bibliographicCitation": "Wood T E; Cavaleri M A; Reed S C (2026): Plot-level soil temperature and moisture data for a tropical forest understory warming experiment (TRACE) in Luquillo, Puerto Rico, 2015-2025. Effects of Hurricane Disturbance and Increased Temperature on Carbon Cycling and Storage of a Puerto Rican Forest: A Mechanistic Investigation of Above- and Belowground Processes. Dataset. doi:10.15485/2478050",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2025.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6427c392be2c86e-20261207T141656535",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "12949077 B",
+      "schema:identifier": "ess-dive-6427c392be2c86e-20261207T141656535",
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2024.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-42e1579e50288e6-20261207T141656546",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "12852073 B",
+      "schema:identifier": "ess-dive-42e1579e50288e6-20261207T141656546",
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2017.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f7ef891432e10ff-20241121T014525771",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "16294293 B",
+      "schema:identifier": "ess-dive-f7ef891432e10ff-20241121T014525771",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2017. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2018.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-0d0e59409ca31b3-20241121T014525766",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "16908042 B",
+      "schema:identifier": "ess-dive-0d0e59409ca31b3-20241121T014525766",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2018. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "dd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2b91286f5bf4366-20241126T170940662",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "569 B",
+      "schema:identifier": "ess-dive-2b91286f5bf4366-20241126T170940662",
+      "schema:description": "Data dictionary describing column names, decription, and units",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2019.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-7bc60c3122f37a7-20241121T014525761",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "17013788 B",
+      "schema:identifier": "ess-dive-7bc60c3122f37a7-20241121T014525761",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2019. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2016.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-30387183cb361b3-20241121T014525777",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "14921306 B",
+      "schema:identifier": "ess-dive-30387183cb361b3-20241121T014525777",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2016. Deep sensor (20-30 and 40-50 cm) data starts in April 2016 when sensors were installed.",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2023.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-9c28df6a1af9bb4-20241121T014525743",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "16975585 B",
+      "schema:identifier": "ess-dive-9c28df6a1af9bb4-20241121T014525743",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2023. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2022.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fbf4d477a0d7039-20241121T014525748",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "16603343 B",
+      "schema:identifier": "ess-dive-fbf4d477a0d7039-20241121T014525748",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2022. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2021.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-60d675650199642-20241121T014525752",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "16371344 B",
+      "schema:identifier": "ess-dive-60d675650199642-20241121T014525752",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2021. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2020.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b76fa0bd4895d9c-20241121T014525757",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "15239583 B",
+      "schema:identifier": "ess-dive-b76fa0bd4895d9c-20241121T014525757",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2020. Includes three soil depths (0-10, 20-30, and 40-50 cm).",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TRACE_soil_temp_and_moisture_CS655_2015.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6934eaf5ac54c1e-20241121T014525783",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "2411211 B",
+      "schema:identifier": "ess-dive-6934eaf5ac54c1e-20241121T014525783",
+      "schema:description": "Soil temperature and moisture (volumetric water content) from experimental warming plots at TRACE project for 2015. Includes surface sensors (0-10 cm) only.",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "yyyy-mm-dd hh:mm:ss",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Timestamp"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Treatment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sensor"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#VWC"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-41a7e191e9234c4-20241126T192439380",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "2462 B",
+      "schema:identifier": "ess-dive-41a7e191e9234c4-20241126T192439380"
+    }
+  ],
+  "schema:variableMeasured": [
+    {
+      "@id": "#Timestamp",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Timestamp",
+      "schema:description": "timestamp of measurement",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#Treatment",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Treatment",
+      "schema:description": "experimental treatment: C is control plot and H is warmed plot",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Plot",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Plot",
+      "schema:description": "TRACE experiment plot number",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Sensor",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sensor",
+      "schema:description": "sensor model",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Location",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Location",
+      "schema:description": "location of sensor within plot: \"cen\" is center of the plot, \"mid\" is midway to the center, \"edg\" is edge of the plot",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Depth",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Depth",
+      "schema:description": "depth of the sensor relative to the soil surface",
+      "schema:unitText": "cm",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Temperature",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Temperature",
+      "schema:description": "soil temperature",
+      "schema:unitText": "˚C",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#VWC",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "VWC",
+      "schema:description": "soil volumetric water content",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-37bf68af12d61af-20261207T142550863",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Plot-level soil temperature and moisture data for a tropical forest understory warming experiment (TRACE) in Luquillo, P",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/2478050"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/data_description/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-37bf68af12d61af-20261207T142550863",
+    "schema:dateModified": "2026-12-07"
+  }
+}

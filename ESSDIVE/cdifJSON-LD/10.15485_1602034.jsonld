@@ -1,0 +1,989 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
+    "cdif": "https://w3id.org/cdif/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://doi.org/10.15485/1602034",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/1602034",
+    "schema:url": "https://doi.org/10.15485/1602034"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/1602034",
+  "schema:name": "Vegetation classification map and covariates associated with NEON AOP survey, East River, CO 2018",
+  "schema:description": "This package includes geospatial data layers developed to investigate how environmental gradients—specifically topography and near-surface soil properties—drive the spatial arrangement of dominant plant communities in mountainous watersheds. The geospatial products, which support the analysis of these ecological relationships, are derived from airborne hyperspectral and LiDAR datasets acquired by the National Ecological Observatory Network (NEON) Airborne Observation Platform (AOP), in conjunction with an extensive ground field campaign conducted in summer 2018.\n\nThis work is part of the DOE Watershed Function Science Focus Area (SFA) and features geospatial datasets developed based on observations and ground data collected at East River, Colorado, in collaboration with the National Ecological Observatory Network (NEON) Airborne Observation Platform (AOP) survey in June 2018.\n\nClassification Map:\n\n- Classification Map (PNG, GeoTIFF): Derived from hyperspectral and LiDAR airborne data using a machine learning approach.\n\n- Class Code Mapper (CSV): Associates pixel values with corresponding vegetation/non-vegetation classes.\n\n- Classification Reference Data (CSV): Reference data used in the machine learning procedure.\n\nLiDAR-Derived Products:\n\n- Topographical Metrics (GeoTIFFs): Elevation, slope, curvature, TWI, TPI, solar insolation, and canopy height model (CHM), smoothed with a 5x5 pixel window.\n\nVegetation Indices:\n\n- GeoTIFFs of NDVI, NDNI, NDWI: Vegetation indices derived from hyperspectral data.\n\nUrban Masks:\n\n- Urban Mask (GeoTIFF): Applied to the mapping to convert bare soil classes to urban classes.\n\nSoftware Compatibility:\n\nGeoTIFFs: Can be visualized with GIS software or libraries that support GeoTIFF images.\n\nCSV Files: Can be opened with any software that handles comma-separated values.\n\nThe FLMD file provides details and links to the source datasets used to derive the products. The manuscript (in the Method session) provides details on how each product was derived.\n\nThis work was supported by the Watershed Function Science Focus Area at Lawrence Berkeley National Laboratory funded by the US Department of Energy, Office of Science, Biological and Environmental Research under Contract No. DE-AC02-05CH11231.\n\nUpdate on 2026-03-25: Since the original dataset publication date of 02/28/2020, this package has a new classification map derived by an improved methodology. This update also includes additional ground data that improved the representation of some of the communities. See the methods for further details on what has changed between versions.",
+  "schema:alternateName": [
+    "paf_326"
+  ],
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Falco, Nicola",
+        "schema:givenName": "Nicola",
+        "schema:familyName": "Falco",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-3307-6098",
+          "schema:url": "https://orcid.org/0000-0003-3307-6098"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "nicolafalco@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "M. Wainwright, Haruko",
+        "schema:givenName": "Haruko",
+        "schema:familyName": "M. Wainwright",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-2140-6072",
+          "schema:url": "https://orcid.org/0000-0002-2140-6072"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "hmwainwright@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Chadwick, K. Dana",
+        "schema:givenName": "K. Dana",
+        "schema:familyName": "Chadwick",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5633-4865",
+          "schema:url": "https://orcid.org/0000-0002-5633-4865"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Stanford University"
+        },
+        "schema:email": "kdc@stanford.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Dafflon, Baptiste",
+        "schema:givenName": "Baptiste",
+        "schema:familyName": "Dafflon",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9871-5650",
+          "schema:url": "https://orcid.org/0000-0001-9871-5650"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "bdafflon@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "J. Enquist, Brian",
+        "schema:givenName": "Brian",
+        "schema:familyName": "J. Enquist",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Arizona"
+        },
+        "schema:email": "brianjenquist@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Unhlemann, Sebastian",
+        "schema:givenName": "Sebastian",
+        "schema:familyName": "Unhlemann",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-7673-7346",
+          "schema:url": "https://orcid.org/0000-0002-7673-7346"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "suhlemann@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Breckheimer, Ian",
+        "schema:givenName": "Ian",
+        "schema:familyName": "Breckheimer",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4698-977X",
+          "schema:url": "https://orcid.org/0000-0002-4698-977X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "RMBL"
+        },
+        "schema:email": "ikb@rmbl.org"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Lamb, Jack",
+        "schema:givenName": "Jack",
+        "schema:familyName": "Lamb",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-6584-7697",
+          "schema:url": "https://orcid.org/0000-0002-6584-7697"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "jlamb@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Chen, Jiancong",
+        "schema:givenName": "Jiancong",
+        "schema:familyName": "Chen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4970-1436",
+          "schema:url": "https://orcid.org/0000-0002-4970-1436"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "jiancongchen@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Tuvshintugs, Orgil",
+        "schema:givenName": "Orgil",
+        "schema:familyName": "Tuvshintugs",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Arizona State University"
+        },
+        "schema:email": "orgiltuvshintugs@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Balde, Abdoulaye",
+        "schema:givenName": "Abdoulaye",
+        "schema:familyName": "Balde",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-5743-2937",
+          "schema:url": "https://orcid.org/0000-0001-5743-2937"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "lamaranabalde02@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "H. Williams, Ken",
+        "schema:givenName": "Ken",
+        "schema:familyName": "H. Williams",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-3568-1155",
+          "schema:url": "https://orcid.org/0000-0002-3568-1155"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "khwilliams@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brodie, Eoin",
+        "schema:givenName": "Eoin",
+        "schema:familyName": "Brodie",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-8453-8435",
+          "schema:url": "https://orcid.org/0000-0002-8453-8435"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "elbrodie@lbl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Falco, Nicola",
+        "schema:givenName": "Nicola",
+        "schema:familyName": "Falco",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-3307-6098",
+          "schema:url": "https://orcid.org/0000-0003-3307-6098"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "nicolafalco@lbl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Watershed Function SFA",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "024b867d-25e3-4025-b68c-6598aded7aa2"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brodie, Eoin",
+        "schema:givenName": "Eoin",
+        "schema:familyName": "Brodie",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "elbrodie@lbl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2026-03-25",
+  "schema:dateModified": "2026-09-03",
+  "schema:keywords": [
+    "Hyperspectral imaging",
+    "Airborne remote sensing",
+    "watershed",
+    "Vegetation classification",
+    "NEON AOP",
+    "NEON Campaign 2018",
+    "2018 NEON and 2025 CHESS Campaigns",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    "EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER",
+    "EARTH SCIENCE > LAND SURFACE > SOILS",
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Modelling results",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Vegetation classification map",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Soil electrical conductivity",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Canopy height",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Vegetation indices",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > TOPOGRAPHY > TERRAIN ELEVATION > DIGITAL ELEVATION/TERRAIN MODEL (DEM)",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > VEGETATION > VEGETATION INDEX > NORMALIZED DIFFERENCE VEGETATION INDEX (NDVI)",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "38.82 -107.12 39.033 -106.88"
+      },
+      "schema:description": "The East River (ER) is a snow‐dominated, headwater basin of the Upper Colorado River Basin (UCRB) located in the western United States. The ER is the designated testbed of Lawrence Berkeley National Laboratory and SLAC Accelerator Laboratory's Watershed Function Scientific Focus Area (WFSFA). This portion of the ER watershed contains the project-defined boundaries of East River, Washington Gulch, Slate River, and Coal Creek, as described in the location metadata. Through WFSFA, observational networks have been established to measure stream discharge and precipitation chemistry. The ER is considered representative of many snow‐dominated headwaters of the Rocky Mountains. The study domain encompasses nearly 85 square km, a 1.4‐km vertical drop in elevation (4,120 to 2,760 m) and pristine alpine, subalpine, montane, and riparian ecosystems. The ER contains high‐energy mountain streams to low‐energy meandering floodplains and is eroding primarily into the Cretaceous, carbon‐rich, marine shale of the Mancos Formation. Additional metadata on specific locations within the watershed are provided in the following related data package: Varadharajan C. et al. (2023) doi:10.15485/1660962"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2018-06-18/2018-06-30"
+  ],
+  "schema:measurementTechnique": [
+    "Our classification procedure for mapping vegetation and non-vegetation classes involves a three-stage hierarchical approach. First, we use NDVI thresholding to classify regions as vegetation (NDVI ≥ 0.4) or non-vegetation (NDVI < 0.4). In the second stage, we employ a machine learning (ML) classification to estimate sub-classes within each category: for non-vegetation, we identify snow, water bodies, bare soil, and urban areas; for vegetation, we classify into forest, shrubland, and meadow. The third stage focuses on vegetation classes, where we develop separate predictive models to identify dominant communities within the forest, shrubland, and meadow groups. We utilize a Support Vector Machine (SVM) with a Radial Basis Function (RBF) kernel and optimize hyperparameters through grid search. Stratified nested cross-validation and class weighting ensured robust performance and addressed class imbalance. This approach yields five predictive models: mapping broad classes (forest, shrubs, meadows), dominant forest communities, dominant shrubland communities, dominant meadow communities, and non-vegetation classes. More details are shared in the referenced manuscript (Falco et al., 2024; DOI:10.2139/ssrn.4779350).",
+    "Update on 2026-03-25: The initial classification map was developed through a classification procedure designed to identify all dominant communities simultaneously. This procedure utilized a traditional k-fold cross-validation method for parameter tuning, ensuring the model's reliability and accuracy. However, recognizing the potential for improvement and the importance of precision in classification tasks, the methodology has since undergone significant updates. These updates include: 1. Development of a Three-Stage Hierarchical Procedure: This enhancement allows for a more nuanced and layered approach to classification. By breaking down the process into stages, the methodology can better capture complex community structures and relationships. 2. Incorporation of Additional Ground Observations: The addition of more ground observations has likely improved the richness and diversity of the data used for training the model. This can lead to more accurate classifications, as the model has access to a broader range of examples. 3. Implementation of a Nested Cross-Validation Approach: Moving beyond traditional k-fold cross-validation, the new methodology employs a nested cross-validation technique. This approach is particularly useful for model selection and parameter optimization. It helps in avoiding overfitting by ensuring that model performance is evaluated on unseen data, providing a more realistic estimate of its generalizability. The incorporation of these updates signifies a considerable advancement in the methodology, aiming to enhance the accuracy, robustness, and reliability of the classification maps produced."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DEAC0205CH11231"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Falco, N., Wainwright, H. M., Chadwick, K. D., Dafflon, B., Enquist, B. J., Uhlemann, S., Breckheimer, I. K., Lamb, J., Chen, J., Tuvshintugs, O., & others. (2024). Ecoimaging: Advanced Sensing to Investigate Plant and Abiotic Hierarchical Spatial Patterns in Mountainous Watersheds (No. SSRN 4779350). http://dx.doi.org/10.2139/ssrn.4779350",
+    "Falco N ; Lamb J ; Chen J ; Tuvshintugs O ; Balde A ; Dafflon B ; M. Wainwright H (2026): Geophysical survey associated with NEON AOP survey, East River, CO 2018. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/3013006 accessed via https://data.ess-dive.lbl.gov/datasets/doi:10.15485/3013006 on 2026-02-27",
+    "Chadwick K D ; Brodrick P ; Grant K ; Henderson A ; Bill M ; Breckheimer I ; Williams C F R ; Goulden T ; Falco N ; McCormick M ; Musinsky J ; Pierce S ; Hastings Porro M ; Scott A ; Brodie E ; Hancher M ; Steltzer H ; Wainwright H ; Williams K ; Maher K (2020): NEON AOP foliar trait maps, maps of model uncertainty estimates, and conifer map, East River, CO 2018. A Multiscale Approach to Modeling Carbon and Nitrogen Cycling within a High Elevation Watershed, ESS-DIVE repository. Dataset. doi:10.15485/1618133 accessed via https://data.ess-dive.lbl.gov/datasets/doi:10.15485/1618133 on 2026-02-27",
+    "Brodrick P ; Goulden T ; Chadwick K D (2020): Custom NEON AOP reflectance mosaics and maps of shade masks, canopy water content. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1618131 accessed via https://data.ess-dive.lbl.gov/datasets/doi:10.15485/1618131 on 2026-02-27",
+    "Chadwick K D ; Grant K ; Henderson A ; Breckheimer I ; Williams C F R ; Falco N ; Chen J ; Henry H ; Khurram A ; Lamb J ; McCormick M ; McOmber H ; Pierce S ; Polussa A ; Hastings Porro M ; Scott A ; Wu Singh H ; Whitney B ; Brodie E ; Carroll R ; Dewey C ; Kueppers L ; Maavara T ; Steltzer H ; Williams K ; Maher K (2020): Locations, metadata, and species cover from field sampling survey associated with NEON AOP survey, East River, CO 2018. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1618130 accessed via https://data.ess-dive.lbl.gov/datasets/doi:10.15485/1618130 on 2026-02-27",
+    "Goulden T ; Hass B ; Brodie E ; Chadwick K D ; Falco N ; Maher K ; Wainwright H ; Williams K (2020): NEON AOP Survey of Upper East River CO Watersheds: LAZ Files, LiDAR Surface Elevation, Terrain Elevation, and Canopy Height Rasters. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1617203 accessed via https://data.ess-dive.lbl.gov/datasets/doi:10.15485/1617203 on 2026-02-27",
+    "Additional metadata on specific locations within the watershed are provided in the following related data package:",
+    "Varadharajan C ; Burrus M ; O'Ryan D ; Kakalia Z ; Alper E ; Banfield J ; Berkelhammer M ; Beutler C ; Brodie E ; Brown W ; Carbone M S ; Carroll R ; Christianson D ; Chou C ; Crystal-Ornelas R ; Chadwick K D ; Christensen J ; Dafflon B ; de Boer G ; Elbashandy H ; Enquist B J ; Feldman D ; Fox P ; Gilbert B ; Gochis D ; Henderson M ; Johnson D ; Kueppers L ; Li L ; Matheus Carnevali P ; Newman A ; Powell T ; Singha K ; Sorensen P ; Sprenger M ; Tokunaga T ; Versteeg R ; Wilkins M ; Williams K ; Worsham M ; Wong C ; Wu Y ; Zhang D ; Agarwal D (2023): Location Identifiers, Metadata, and Map for Field Measurements at the East River Watershed, Colorado, USA (Version 3.1). Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1660962"
+  ],
+  "dcterms:bibliographicCitation": "Falco N; Wainwright H M; Chadwick K D; Dafflon B; Enquist B J; Unhlemann S; Breckheimer I; Lamb J; Chen J; Tuvshintugs O; Balde A; Williams K H; Brodie E (2026): Vegetation classification map and covariates associated with NEON AOP survey, East River, CO 2018. Watershed Function SFA. Dataset. doi:10.15485/1602034",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Urban_mask.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-ffa42f1565fec7e-20260325T135944294337",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "2335478 B",
+      "schema:identifier": "ess-dive-ffa42f1565fec7e-20260325T135944294337"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Classification_map.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-cae428205bf4d74-20260325T135533497887",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "130406531 B",
+      "schema:identifier": "ess-dive-cae428205bf4d74-20260325T135533497887"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Vegetation_indices.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5db851819d705a9-20260325T135944326674",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "2635122086 B",
+      "schema:identifier": "ess-dive-5db851819d705a9-20260325T135944326674"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Classification_reference_data.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f8b651caa1ea7c0-20260325T135533987087",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "88063 B",
+      "schema:identifier": "ess-dive-f8b651caa1ea7c0-20260325T135533987087"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "LiDAR_derived_products.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-34523515fb664cd-20260325T135533995065",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "4881663222 B",
+      "schema:identifier": "ess-dive-34523515fb664cd-20260325T135533995065"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "dd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-eaa1d6bf183b77d-20260325T224341202",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "2599 B",
+      "schema:identifier": "ess-dive-eaa1d6bf183b77d-20260325T224341202",
+      "schema:description": "Data dictionary defining column headers and other terms contained within data files across the dataset.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "contact",
+          "schema:value": "Nicola Falco"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "date_start",
+          "schema:value": "2018-06-14"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "date_end",
+          "schema:value": "2018-06-28"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "missing_value_codes",
+          "schema:value": "N/A; -9999"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-396f0a21137ed1d-20260325T224341192",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "5344 B",
+      "schema:identifier": "ess-dive-396f0a21137ed1d-20260325T224341192",
+      "schema:description": "File-level metadata associated with dataset describing files contained within dataset.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "contact",
+          "schema:value": "Nicola Falco"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "date_start",
+          "schema:value": "2018-06-14"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "date_end",
+          "schema:value": "2018-06-28"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "missing_value_codes",
+          "schema:value": "N/A; -9999"
+        }
+      ]
+    }
+  ],
+  "schema:variableMeasured": [
+    {
+      "@id": "#File_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "File_Name",
+      "schema:description": "Name of the files in the dataset/data package.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#File_Description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "File_Description",
+      "schema:description": "A brief description of the files in the dataset/data package.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#File_path",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "File_path",
+      "schema:description": "Location of the file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Standard",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Standard",
+      "schema:description": "Standard applied to the data file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Contact",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Contact",
+      "schema:description": "Contact for the associated file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Date_Start",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Date_Start",
+      "schema:description": "Start of data contained within file.",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#Date_End",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Date_End",
+      "schema:description": "End of data contained within file.",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#Missing_Value_Codes",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Missing_Value_Codes",
+      "schema:description": "Missing value codes used within dataset.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Data_Orientation",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Data_Orientation",
+      "schema:description": "Orientation of the field name row or column.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Column_or_Row_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Column_or_Row_Name",
+      "schema:description": "Column or row name contained within a file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Unit",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Unit",
+      "schema:description": "Unit of column or row name within file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Definition",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Definition",
+      "schema:description": "Definition of column or row name.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Data_Type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Data_Type",
+      "schema:description": "Type of data that the column or row contains.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Class",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Class",
+      "schema:description": "Map class category. For trees, shrubs, and herbs, this is the botanical genus name.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Subclass",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Subclass",
+      "schema:description": "Map class subcategory. For trees, shrubs, and herbs, this is the botanical species name.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Type",
+      "schema:description": "Map class type. In \"reference_data_veg.csv\" and \"reference_data_no-veg.csv\", this provides the coarser class granulatiry aggregating samples in non vegetation, forest, shurbs, and meadow groups. In \"supplemental_points_tree_shrub_herb_supp_bare.csv\", this provides a similar aggregation while including more groups.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Pixel%20code",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Pixel code",
+      "schema:description": "Numeric code for each class category used for the classification map",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#SampleSiteCode",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "SampleSiteCode",
+      "schema:description": "Unique identifier for each sample. This ID link to the data collection package published in this package https://doi.org/10.15485/1671826 contianing geospatial location of each sample as well as canopy crown delineation",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#SampleID",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "SampleID",
+      "schema:description": "Unique identifier for each sample for non vegetation classes and samples wihtin the supplemental data.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Easting",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Easting",
+      "schema:description": "X coordinate of sample in projected coordinates (EPSG:32613, WGS84/UTM Zone 13N).",
+      "schema:unitText": "meter",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Northing",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Northing",
+      "schema:description": "Y coordinate of sample in projected coordinates (EPSG:32613, WGS84/UTM Zone 13N).",
+      "schema:unitText": "meter",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Longitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Longitude",
+      "schema:description": "Measure of distance north or south of the equator of sample in WGS84 geographic coordinates.",
+      "schema:unitText": "Decimal degrees",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Latitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Latitude",
+      "schema:description": "Measure of distance east or west of the prime meridian of sample in WGS84 geographic coordinates.",
+      "schema:unitText": "Decimal degrees",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Classnum",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Classnum",
+      "schema:description": "Numeric code for each map class category. Specific for \"supplemental_points_tree_shrub_herb_supp_bare.csv\"",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Source",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Source",
+      "schema:description": "The source of the points. Specific for \"supplemental_points_tree_shrub_herb_supp_bare.csv\"",
+      "cdif:hasIntendedDataType": "xsd:string"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-46699da2f774f20-20260903T220007032",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Vegetation classification map and covariates associated with NEON AOP survey, East River, CO 2018",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/1602034"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/data_description/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-46699da2f774f20-20260903T220007032",
+    "schema:dateModified": "2026-09-03"
+  }
+}

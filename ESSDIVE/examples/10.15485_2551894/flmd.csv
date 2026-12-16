@@ -1,0 +1,149 @@
+﻿file_name,file_description,data_orientation,header_rows,column_or_row_name_position,notes
+README.md,ReadMe file with more information about the organization and set up of the project.,,,,location: /UCRB-drought/
+requirements_ucrb-drought_v2.yml,File that tells you what packages you need to run the workflow,,,,location: /UCRB-drought/
+UCRB_Drought_Workflow_Impacts.ipynb,Main workflow of code package 2. Jupyter notebook that uses the outputs from the _Preprocessing.ipynb and produces figures in the OUTPUT folder,,,,location: /UCRB-drought/
+UCRB_Drought_Workflow_Preprocessing.ipynb,"Main workflow of code package 1. Jupyter notebook that uses preprocessing.py, calculations.py, and thornthwaite.py and uses data from the INPUT folder and outputs results to the OUTPUT folder",,,,location: /UCRB-drought/
+dd.csv,Data Dictionary for the data files in INPUT and OUTPUT folders,horizontal,1,1,"location: top level, outside of zipped files"
+flmd.csv,"This file, lists all of the files in the data package.",horizontal,1,1,"location: top level, outside of zipped files"
+__init__.py,Part of code package. Allows jupyter notebook to treat calculations.py like imported library of functions. Lists functions of calculations.py,,,,location: /UCRB-drought/calculations/
+calculations.py,Part of code package. Contains all Python functions used in calculations and some plotting for the mainworkflow.,,,,location: /UCRB-drought/calculations/
+setup.py,Part of code package. Allows jupyter notebook to treat calculations.py like imported library of functions.,,,,location: /UCRB-drought/calculations/
+Readme.txt,Part of code package. Additional information for using the jupyter notebook catchments_climatic_spatial_aggregation.ipynb,,,,location: /UCRB-drought/climatic_variables/
+catchments_climatic_spatial_aggregation.ipynb,Part of code package. Jupyter notebook that interfaces with Google Earth Engine to gather precipitation and temperature data for sites in the UCRB.,,,,location: /UCRB-drought/climatic_variables/
+requirements.txt,Part of code package. Text file that lists package requirements for running the code in the climatic_variables folder,,,,location: /UCRB-drought/climatic_variables/
+__init__.py,Part of code package. Allows jupyter notebook to treat feature_importance_utils.py like imported library of functions. Lists functions of feature_importance_utils.py,,,,location: /UCRB-drought/feature_importance/
+chatGPT_prompt_categories.txt,Part of code package. Prompts given to ChatGPT to ask for human readable names for catchment categories.,,,,location: /UCRB-drought/feature_importance/
+feature_importance_utils.py,Part of code package. Python file with all of the functions used in the jupyter notebooks to calculate the feature importance,,,,location: /UCRB-drought/feature_importance/
+setup.py,Part of code package. Allows jupyter notebook to treat feature_importance_utils.py like imported library of functions.,,,,location: /UCRB-drought/feature_importance/
+Readme.md,Part of code package. File containing additional information about the feature importance workflow.,,,,location: /UCRB-drought/feature_importance/
+xgb_optimizer_for_regression.ipynb,Part of code package. Jupyter notebook for using XGBoost to optimize regression,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+traits_categories_labels.json,Part of code package. File for labeling of the trait categories.,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+results_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_permutation.json,Part of code package. Model attributes for the Permutation without outliers (outliers removed),,,,location: /UCRB-drought/feature_importance/permutation_importance/
+results_drought_withnans_relchange_1-13-2025_all_nanmedian_new_permutation.json,Part of code package. Model attributes for the Permutation WITH outliers,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+feature_importance_utils.py,"Part of code package. Python file with all of the functions used in the jupyter notebooks to calculate the feature importance (same as file at higher level, but in Permutation folder for ease of use)",,,,location: /UCRB-drought/feature_importance/permutation_importance/
+drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers.csv,"Part of code package. Results - importance of gagesii attributes for predictive power for relative change of RDC during drought, for Permutation method without outlier sites (outliers removed).",,,,location: /UCRB-drought/feature_importance/permutation_importance/
+drought_withnans_relchange_1-13-2025_all_nanmedian_new.csv,"Part of code package. Results - importance of gagesii attributes for predictive power for relative change of RDC during drought, for Permutation method WITH outlier sites.",,,,location: /UCRB-drought/feature_importance/permutation_importance/
+dict_trait_names.json,Part of code package. Dictionary of names of Gagesii attributes and readable names,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+communities_attr.json,Part of code package. List of attribute clusters from network.,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_permutation.png,Part of code package. Figure showing bar plot results (important features) for Permutation method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_permutation.csv,Part of code package. CSV with results (important features) for Permutation method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_aggr_permutation.png,Part of code package. Figure showing bar plot results for aggregated features for Permutation method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_aggr_permutation.csv,Part of code package. CSV with results for aggregated features for Permutation method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_permutation.png,Part of code package. Figure showing bar plot results (important features) for Permutation method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_permutation.csv,Part of code package. CSV with results (important features) for Permutation method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_aggr_permutation.png,Part of code package. Figure showing bar plot results for aggregated features for Permutation method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_aggr_permutation.csv,Part of code package. CSV with results for aggregated features for Permutation method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/permutation_importance/
+xgb_optimizer_for_regression.ipynb,Part of code package. Jupyter notebook for using XGBoost to optimize regression (same as previous but for Shapley),,,,location: /UCRB-drought/feature_importance/shapley_values/
+traits_categories_labels.json,Part of code package. File for labeling of the trait categories. (same as previous but in Shapley folder),,,,location: /UCRB-drought/feature_importance/shapley_values/
+results_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_shapley.json,Part of code package. Model attributes for the Shapley without outliers (outliers removed),,,,location: /UCRB-drought/feature_importance/shapley_values/
+results_drought_withnans_relchange_1-13-2025_all_nanmedian_new_shapley.json,Part of code package. Model attributes for the Shapley WITH outliers,,,,location: /UCRB-drought/feature_importance/shapley_values/
+feature_importance_utils.py,"Part of code package. Python file with all of the functions used in the jupyter notebooks to calculate the feature importance (same as file at higher level, but in Shapley folder for ease of use)",,,,location: /UCRB-drought/feature_importance/shapley_values/
+drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers.csv,"Part of code package. Results - importance of gagesii attributes for predictive power for relative change of RDC during drought, for Shapley method without outlier sites (outliers removed).",,,,location: /UCRB-drought/feature_importance/shapley_values/
+drought_withnans_relchange_1-13-2025_all_nanmedian_new.csv,"Part of code package. Results - importance of gagesii attributes for predictive power for relative change of RDC during drought, for Shapley method WITH outlier sites.",,,,location: /UCRB-drought/feature_importance/shapley_values/
+dict_trait_names.json,Part of code package. Dictionary of names of Gagesii attributes and readable names (same as other file but in Shapley folder),,,,location: /UCRB-drought/feature_importance/shapley_values/
+communities_attr.json,Part of code package. List of attribute clusters from network. (same as other file but in Shapley folder),,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_shapley.png,Part of code package. Figure showing bar plot results (important features) for Shapley method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_shapley.csv,Part of code package. CSV with results (important features) for Shapley method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_aggr_shapley.png,Part of code package. Figure showing bar plot results for aggregated features for Shapley method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_noOutliers_aggr_shapley.csv,Part of code package. CSV with results for aggregated features for Shapley method without outlier sites (outliers removed).,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_shapley.png,Part of code package. Figure showing bar plot results (important features) for Shapley method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_shapley.csv,Part of code package. CSV with results (important features) for Shapley method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_aggr_shapley.png,Part of code package. Figure showing bar plot results for aggregated features for Shapley method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/shapley_values/
+best_RFE_traits_importance_new_drought_withnans_relchange_1-13-2025_all_nanmedian_new_aggr_shapley.csv,Part of code package. CSV with results for aggregated features for Shapley method WITH outlier sites.,,,,location: /UCRB-drought/feature_importance/shapley_values/
+gagesII_metadata.csv,Input data. File with physical catchment attribute variables for catchments across the country from GAGESII,horizontal,1,1,location: /UCRB-drought/INPUTS/GAGESII/
+processed_dataset.csv,Input data. Preprocessed gagesii dataset that does not include the full list of columns.,horizontal,1,1,location: /UCRB-drought/INPUTS/GAGESII/
+HUC14_OREGONSTATE-PRISM-AN81m_tmean_ppt_1980-01-01_2024-09-01.csv,"Input data. Monthly meteorological data (air temperature and precipitation) for the sites in the UCRB, obtained via code in the climatic_variables folder from PRISM, starting 1980.",horizontal,1,1,location: /UCRB-drought/INPUTS/MET_RAW/
+HUC14_OREGONSTATE-PRISM-AN81m_tmean_ppt_1971-01-01_2024-09-01.csv,"Input data. Monthly meteorological data (air temperature and precipitation) for the sites in the UCRB, obtained via code in the climatic_variables folder from PRISM, starting 1971.",horizontal,1,1,location: /UCRB-drought/INPUTS/MET_RAW/
+AZ*County.csv,Input data. Annual county landcover/landuse percentages from 1985 to 2023 for the named county in Arizona,vertical,1,1,location: /UCRB-drought/INPUTS/NLCD_RAW/
+CO*County.csv,Input data. Annual county landcover/landuse percentages from 1985 to 2023 for the named county in Colorado,vertical,1,1,location: /UCRB-drought/INPUTS/NLCD_RAW/
+NM*County.csv,Input data. Annual county landcover/landuse percentages from 1985 to 2023 for the named county in New Mexico,vertical,1,1,location: /UCRB-drought/INPUTS/NLCD_RAW/
+UT*County.csv,Input data. Annual county landcover/landuse percentages from 1985 to 2023 for the named county in Utah,vertical,1,1,location: /UCRB-drought/INPUTS/NLCD_RAW/
+WY*County.csv,Input data. Annual county landcover/landuse percentages from 1985 to 2023 for the named county in Wyoming,vertical,1,1,location: /UCRB-drought/INPUTS/NLCD_RAW/
+USGS-14_RDC-WT-SC_1950-01-01_2022-12-31_DAY.h5,"Input data. RDC, WT, SC raw daily data from 1950 to 2022 from gages across the UCRB. Gathered from BASIN3D.",,,,location: /UCRB-drought/INPUTS/RDC_WT_SC_RAW/
+reservoirs_meta_NOTCLEAN.csv,Input data. Metadata for the reservoirs in the UCRB. Gathered from Bureau of Reclamation.,vertical,1,1,location: /UCRB-drought/INPUTS/RESERVOIR_ALL/
+CO*.csv,Input data. Reservoir storage over time for the named reservoir in Colorado (* indicates reservoir name). Gathered from Bureau of Reclamation,vertical,1,1,location: /UCRB-drought/INPUTS/RESERVOIR_ALL/RESERVOIR_RAW/
+AZ*.csv,Input data. Reservoir storage over time for the named reservoir in Arizona (* indicates reservoir name). Gathered from Bureau of Reclamation,vertical,1,1,location: /UCRB-drought/INPUTS/RESERVOIR_ALL/RESERVOIR_RAW/
+UT*.csv,Input data. Reservoir storage over time for the named reservoir in Utah (* indicates reservoir name). Gathered from Bureau of Reclamation,vertical,1,1,location: /UCRB-drought/INPUTS/RESERVOIR_ALL/RESERVOIR_RAW/
+NM*.csv,Input data. Reservoir storage over time for the named reservoir in New Mexico (* indicates reservoir name). Gathered from Bureau of Reclamation,vertical,1,1,location: /UCRB-drought/INPUTS/RESERVOIR_ALL/RESERVOIR_RAW/
+WY*.csv,Input data. Reservoir storage over time for the named reservoir in Wyoming (* indicates reservoir name). Gathered from Bureau of Reclamation,vertical,1,1,location: /UCRB-drought/INPUTS/RESERVOIR_ALL/RESERVOIR_RAW/
+UCRB_RESERVOIR_storage.csv,Input data. Compiled reservoir storage for all reservoirs in UCRB. Gathered from Bureau of Reclamation,vertical,1,1,location: /UCRB-drought/INPUTS/
+Upper_Colorado_River_Basin_Boundary.dbf,Input data. Part of shapefile boundary package of UCRB,,,,location: /UCRB-drought/INPUTS/Upper_Colorado_River_Basin_Boundary/
+Upper_Colorado_River_Basin_Boundary.prj,Input data. Part of shapefile boundary package of UCRB,,,,location: /UCRB-drought/INPUTS/Upper_Colorado_River_Basin_Boundary/
+Upper_Colorado_River_Basin_Boundary.sbn,Input data. Part of shapefile boundary package of UCRB,,,,location: /UCRB-drought/INPUTS/Upper_Colorado_River_Basin_Boundary/
+Upper_Colorado_River_Basin_Boundary.sbx,Input data. Part of shapefile boundary package of UCRB,,,,location: /UCRB-drought/INPUTS/Upper_Colorado_River_Basin_Boundary/
+Upper_Colorado_River_Basin_Boundary.shp,Input data. Part of shapefile boundary package of UCRB,,,,location: /UCRB-drought/INPUTS/Upper_Colorado_River_Basin_Boundary/
+Upper_Colorado_River_Basin_Boundary.shx,Input data. Part of shapefile boundary package of UCRB,,,,location: /UCRB-drought/INPUTS/Upper_Colorado_River_Basin_Boundary/
+Upper_Colorado_River_Basin_Boundary.zip,"Input data. Zipped archive of the shapefile folder above, provided as a convenience.",,,,location: /UCRB-drought/INPUTS/
+full_274attr_lstm_outputs_all_huc_14_sites.csv,"Input data. Calculated WT (Willard, 2023)",horizontal,1,1,location: /UCRB-drought/INPUTS/WT_LSTM_data/
+full_274attr_lstm_RMSEs_all_huc_14_sites.csv,"Input data. Associated RMSEs from calculating WT (Willard, 2023)",horizontal,1,1,location: /UCRB-drought/INPUTS/WT_LSTM_data/
+pet_calc_thorn.csv,"Output data. Calculated PET (using Thornthwaite method, Pyeto code package)",horizontal,1,1,location: /UCRB-drought/OUTPUTS/MET_data/
+precip_raw_2024_09_01.csv,Output data. Processed monthly precipitation data for the sites used in the analysis.,horizontal,1,1,location: /UCRB-drought/OUTPUTS/MET_data/
+temp_raw_2024_09_01.csv,Output data. Processed monthly temperature data for the sites used in the analysis.,horizontal,1,1,location: /UCRB-drought/OUTPUTS/MET_data/
+UCRB_NLCD_percentcover_counties_*.csv,Output data. Landcover/landuse percentages for one year (1985 to 2023) for all counties in the UCRB,horizontal,1,1,location: /UCRB-drought/OUTPUTS/NLCD_data/
+UCRB_NLCD_percentcover_counties_CHANGE2022_1998.csv,Output data. Difference in landcover/landuse percentages from 2022 to 1998 (study period) for all counties in the UCRB,horizontal,1,1,location: /UCRB-drought/OUTPUTS/NLCD_data/
+trait_categories_clusteredGAGESII.csv,Output data. Table of trait categories (clusters) and the individual attributes in each cluster,horizontal,1,1,location: /UCRB-drought/OUTPUTS/Paper_Tables/
+SPEI_allsites_1998_2022.csv,Output data. Table of the SPEI for all sites used in analysis and their mean elevation of the basin,horizontal,1,1,location: /UCRB-drought/OUTPUTS/Paper_Tables/
+all_sites_id_name_availability.csv,Output data. Table of all sites used in analysis and which variable they have data for,horizontal,4,4,location: /UCRB-drought/OUTPUTS/Paper_Tables/
+*_availability_wy.csv,"Output data. Availability of data for gage sites in the UCRB for each variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/RDC_WT_SC_data/Water_year/
+*_metadata_wy.csv,"Output data. Metadata from gages for the sites in the UCRB that pass data criteria for each variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/RDC_WT_SC_data/Water_year/
+*_semicleaned_wy.csv,"Output data. Daily data from gages for the sites in the UCRB that pass data criteria for each variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/RDC_WT_SC_data/Water_year/
+annual_runoff.csv,Output data. Calculated annual runoff.,vertical,1,1,location: /UCRB-drought/OUTPUTS/RDC_WT_SC_data/
+annual_runoff_efficiency.csv,Output data. Calculated annual runoff efficiency.,vertical,1,1,location: /UCRB-drought/OUTPUTS/RDC_WT_SC_data/
+UCRB_reservoir_storage.csv,Output data. Processed version of INPUTS/UCRB_RESERVOIR_storage.csv,vertical,1,1,location: /UCRB-drought/OUTPUTS/RESERVOIR_data/
+ann_spei_wy.csv,Output data. Calculated SPEI (1980-2022),vertical,1,1,location: /UCRB-drought/OUTPUTS/SPEI_data/
+TRUN_ann_spei_wy.csv,"Output data. Calculated SPEI, truncated to overlap with other study variables (1998-2022)",vertical,1,1,location: /UCRB-drought/OUTPUTS/SPEI_data/
+spei_ann_wyElevation.csv,Output data. Calculated SPEI with associated elevations by site (1998-2022),vertical,1,1,location: /UCRB-drought/OUTPUTS/Figures/
+ALL_longterm_trend_MKtest_combined.jpeg/.svg,Figure. Combined long-term Mann-Kendall trend test results across variables,,,,location: /UCRB-drought/OUTPUTS/Figures/
+ALL3_dr_ep_scatter_GAP.jpeg/.svg,"Figure. Scatter plot comparing drought episode responses across RDC, SC, and WT",,,,location: /UCRB-drought/OUTPUTS/Figures/
+ALL3_locations_percentiles_Wpristine.jpeg/.svg,"Figure. Map of site locations by percentile values across RDC, SC, and WT, including pristine (unregulated) sites",,,,location: /UCRB-drought/OUTPUTS/Figures/
+ALL3_locations_Wpristine_Wreservoirs.jpeg/.svg,"Figure. Map of site locations across RDC, SC, and WT, showing pristine sites and reservoir locations",,,,location: /UCRB-drought/OUTPUTS/Figures/
+ALL3_locations_Wpristine.jpeg/.svg,"Figure. Map of site locations across RDC, SC, and WT, showing pristine (unregulated) sites",,,,location: /UCRB-drought/OUTPUTS/Figures/
+ALL3_SPEI_wy_elevation_VARSITES_wlabels.jpeg/.svg,"Figure. SPEI by water year and elevation across sites, with site labels",,,,location: /UCRB-drought/OUTPUTS/Figures/
+All3_yearstorecoveryhist.jpeg/.svg,"Figure. Histogram of years-to-recovery after drought across RDC, SC, and WT",,,,location: /UCRB-drought/OUTPUTS/Figures/
+ALL3seasonal_relchangeWY_colocated.jpeg/.svg,"Figure. Seasonal relative change by water year for co-located sites across RDC, SC, and WT",,,,location: /UCRB-drought/OUTPUTS/Figures/
+All3var_pos_neg_differences_dist.jpeg/.svg,"Figure. Distribution of positive vs. negative differences across RDC, SC, and WT",,,,location: /UCRB-drought/OUTPUTS/Figures/
+combined_annual_relchange_CoLoc.jpeg/.svg,Figure. Combined annual relative change for co-located sites,,,,location: /UCRB-drought/OUTPUTS/Figures/
+Combined_Seasonal_Analysis.jpeg/.svg,Figure. Combined seasonal analysis across variables,,,,location: /UCRB-drought/OUTPUTS/Figures/
+dataavailability.jpeg/.svg,Figure. Data availability by site and variable over the study period,,,,location: /UCRB-drought/OUTPUTS/Figures/
+graphical_abstract.jpeg/.svg,Figure. Graphical abstract for the associated paper,,,,location: /UCRB-drought/OUTPUTS/Figures/
+p_q_examplesites_adjintercept.jpeg/.svg,"Figure. Example precipitation-runoff (P-Q) relationships for selected sites, with adjusted intercept",,,,location: /UCRB-drought/OUTPUTS/Figures/
+reservoirs_data_overtime.jpeg/.svg,Figure. Reservoir storage data over time,,,,location: /UCRB-drought/OUTPUTS/Figures/
+WT_July_allsites_timeseries.jpeg/.svg,Figure. Time series of WT in July for all sites,,,,location: /UCRB-drought/OUTPUTS/Figures/
+*_MKtest_decreasing.csv,"Output data. Mann-Kendall trend test results: sites/variables with a statistically significant decreasing trend (precip, RDC, reservoirs, runoff_efficiency, SC, temp, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_MKtest_increasing.csv,"Output data. Mann-Kendall trend test results: sites/variables with a statistically significant increasing trend (precip, RDC, reservoirs, runoff_efficiency, SC, temp, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_MKtest_notrend.csv,"Output data. Mann-Kendall trend test results: sites/variables with no statistically significant trend (precip, RDC, reservoirs, runoff_efficiency, SC, temp, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_ann_values_1998-2022.csv,"Output data. Annual values (1998-2022) for the given variable (precip, RDC, reservoirs, runoff_efficiency, SC, temp, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_avail_df.csv,"Output data. Dataframe of site data availability for the given variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_MED_relchange_map.csv,"Output data. Median relative change (%) for mapping, for the given variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_relchange_map_percen_5.csv,"Output data. Relative change (%) at the 5th percentile, for mapping, for the given variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_relchange_map_percen_95.csv,"Output data. Relative change (%) at the 95th percentile, for mapping, for the given variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_mon_MED_drought_*.csv,"Output data. Monthly median values during the named drought episode (2001_2002, 2012, 2018, or 2020_2021), for the given variable (precip, RDC, SC, temp, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_mon_MED_ref_*.csv,"Output data. Monthly median values for the reference (non-drought) period corresponding to the named drought episode, variable RDC/SC/WT.",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_mon_MED_relchange_*.csv,"Output data. Monthly median relative change (%) for the named drought episode, for the given variable (precip, RDC, SC, temp, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_ann_MED_drought_*.csv,"Output data. Annual median values during the named drought episode, for the given variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_ann_MED_ref_*.csv,"Output data. Annual median values for the reference (non-drought) period corresponding to the named drought episode, variable RDC/SC/WT.",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_ann_MED_relchange_*.csv,"Output data. Annual median relative change (%) for the named drought episode, for the given variable (RDC, SC, WT)",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_notrecov_nomissing_neg*.csv,"Output data. Sites with no missing data for the period that did not recover (negative change) after the drought episode, variable RDC/SC/WT.",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_notrecov_nomissing_pos*.csv,"Output data. Sites with no missing data for the period that did not recover (positive change) after the drought episode, variable RDC/SC/WT.",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_recyears_nononrec_neg*.csv,"Output data. Years-to-recovery for sites excluding non-recovering sites, negative direction, named drought episode, variable RDC/SC/WT.",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+*_recyears_nononrec_pos*.csv,"Output data. Years-to-recovery for sites excluding non-recovering sites, positive direction, named drought episode, variable RDC/SC/WT.",vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+all3vars.csv,Output data. Colocated sites.,vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+I_all.csv,Output data. Drought indicator (I) used in the PQ regression.,vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+mon_basin_avg_1998-2022.csv,Output data. Monthly basin average longterm data for all variables,horizontal,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+P_years.csv,Output data. Annual precipitation that is used in the PQ regression.,vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+pq_regression_results.csv,Output data. Regression results between precipitation (P) and discharge/runoff (Q),horizontal,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+runoff_boxcox.csv,Output data. Box-Cox transformed runoff data.,vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+sites_plot.csv,Output data. List of sites plotted for the PQ regression examples.,vertical,1,0,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+WT_daily_fordrsites.csv,Output data. Daily WT data for drought episode sites,vertical,1,1,location: /UCRB-drought/OUTPUTS/FIGURE_data/
+__init__.py,Part of code package. Allows jupyter notebook to treat pyeto.py like imported library of functions. Lists functions of pyeto.py,,,,location: /UCRB-drought/pyeto/
+_check.py,Part of code package. Part of Pyeto package from online download.,,,,location: /UCRB-drought/pyeto/
+convert.py,"Part of code package. Part of Pyeto package from online download, helper functions for calculating PET in other code files.",,,,location: /UCRB-drought/pyeto/
+fao.py,Part of code package. Part of Pyeto package from online download (not used in this workflow).,,,,location: /UCRB-drought/pyeto/
+setup.py,Part of code package. Allows jupyter notebook to treat thornthwaite.py like imported library of functions (from Pyeto download),,,,location: /UCRB-drought/pyeto/
+thornthwaite.py,Part of code package. Python package from Pyeto that calculates PET using the Thornthwaite method (used in this workflow).,,,,location: /UCRB-drought/pyeto/
+__init__.py,Part of code package. Allows jupyter notebook to treat preprocessing.py like imported library of functions. Lists functions of preprocessing.py,,,,location: /UCRB-drought/preprocessing/
+preprocessing.py,Part of code package. Contains all Python functions used in preprocessing and cleaning the data for the mainworkflow.,,,,location: /UCRB-drought/preprocessing/
+setup.py,Part of code package. Allows jupyter notebook to treat preprocessing.py like imported library of functions.,,,,location: /UCRB-drought/preprocessing/
+__init__.py,Part of code package. Allows jupyter notebook to treat plotting.py like imported library of functions.,,,,location: /UCRB-drought/plotting/
+plotting.py,Part of code package. Contains all Python functions used for plotting in the mainworkflow.,,,,location: /UCRB-drought/plotting/
+setup.py,Part of code package. Allows jupyter notebook to treat plotting.py like imported library of functions.,,,,location: /UCRB-drought/plotting/

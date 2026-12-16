@@ -1,0 +1,785 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/3024348",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/3024348",
+    "schema:url": "https://doi.org/10.15485/3024348"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/3024348",
+  "schema:name": "Multi-resolution Arctic Shrub Cover Dataset Derived from UAS and Airborne SfM and LiDAR (2013-2025)",
+  "schema:description": "We synthesized 177 unoccupied aerial system flights and 76 airborne flights across the Arctic and created a multi-resolution benchmark data of low-to-tall shrub fractional cover leveraging Structure-from-Motion and Light Detection and Ranging. The resulting dataset covered a total of 1899 km2 across Alaska, Western Canada, Sweden, and Siberian Arctic, including key sites from the Oro Arctic to the High Arctic. The dataset is organized into 6 primary data collection directories (“Abisko,” “AWI,” “ERE,” “Fairbanks,” “NGEE,” “Toolik”), each containing site and flight subdirectories. Flight directories include shrub cover rasters (*.tifs) at 1 m, 5 m, and 30 m resolution, the canopy height model at 1 m resolution (*.tifs), and a bounding box *.kml file. For the AWI, Abisko, NGEE, and Fairbanks collections, we also include the GCC raster at 1 m resolution (*.tif). Files are organized by Collection > Site > Flight Name > Data Files. Flight rasters are in the local UTM zone and the .kml files are in the geographic coordinate system EPSG 4326. We also include a .csv file that details the source datasets for every flight.\n\nThe Next-Generation Ecosystem Experiments in the Arctic (NGEE Arctic) project is a research effort to reduce uncertainty in the Department of Energy’s Energy Exascale Earth System Model (E3SM) by developing a predictive understanding of Arctic tundra ecosystems underlain by permafrost and to quantify feedbacks from the Arctic tundra to the Earth system. NGEE Arctic is supported by the Department of Energy's Office of Biological and Environmental Research.\n\n***UPDATE IN PROGRESS: On 12-03-2026\n\nA new version of the “Supplemental_Flight_Information.csv” file was uploaded as “Flight_Information_v2.csv.” In this updated file, we added the following columns: Collection_Month, Collection_Day, Dataset_Processing_Workflow, ShrubCover_1m_ValueType, Source_Dataset_doi_1, Source_Dataset_doi_2, Source_Paper_doi_1, Source_Paper_doi_2. New columns are described in the updated data dictionary (*_dd.csv) and file name change is reflected in the updated file level metadata (*_flmd.csv). Count of airborne flights listed in abstract changed to 77 from 76 as a result of a duplicate row (NoatakValleyS_2021_airborne_sfm_01) in the previous version of the “Supplemental_Flight_Metadata.csv”, which was removed in new version. In the data files, the directory “AWI/Kougraok” was renamed to “AWI/Kougarok” including files names within and the directory “AWI/KoubukDelta” was renamed to “AWI/KobukDelta” including files names within. The files within the directory “AWI/HerschelIslandEast” were renamed from 2021 to 2018. This change is collection year was also edited in the new version “Flight_Information.csv.”\n\n***\n\nOver Phases 1–3, observations made by the NGEE Arctic team across a gradient of permafrost landscapes in Arctic Alaska improved the representation of tundra processes in the land surface component of E3SM (the E3SM Land Model, ELM). Model improvements emphasized unique aspects of permafrost environments and explored reductions in model complexity while retaining predictive power. The Arctic-informed ELM developed by NGEE Arctic has been used to make novel predictions on processes ranging from permafrost thaw to soil biogeochemical cycling to Earth system feedbacks associated with the unique characteristics of tundra plants.\n\nIn Phase 4, the NGEE Arctic team is evaluating our new predictive understanding under novel conditions across the Arctic domain. In collaboration with partners at long-term pan-Arctic research sites we are examining whether an Arctic-informed ELM can faithfully simulate interactions among surface and subsurface processes at site, regional, and pan-Arctic scales. In turn, we are using variety of tools to dynamically extend and evaluate ELM inference, with an emphasis on data synthesis and pan-Arctic model evaluation, reintegration of code with an evolving E3SM, scaling across heterogeneous Arctic landscapes, and the appropriate representation of the impacts of increasingly frequent Arctic disturbances.",
+  "schema:alternateName": [
+    "NGA705"
+  ],
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Farley, Margaret",
+        "schema:givenName": "Margaret",
+        "schema:familyName": "Farley",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0009-2595-9158",
+          "schema:url": "https://orcid.org/0009-0009-2595-9158"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "mafarley@lanl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Yang, Daryl",
+        "schema:givenName": "Daryl",
+        "schema:familyName": "Yang",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1705-7823",
+          "schema:url": "https://orcid.org/0000-0003-1705-7823"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "yangd@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Dillard, Shannon",
+        "schema:givenName": "Shannon",
+        "schema:familyName": "Dillard",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-2139-2010",
+          "schema:url": "https://orcid.org/0000-0002-2139-2010"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "sldillard@lanl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Di Domenico, Nicolle",
+        "schema:givenName": "Nicolle",
+        "schema:familyName": "Di Domenico",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-4329-4689",
+          "schema:url": "https://orcid.org/0000-0003-4329-4689"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "didomenicont@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Steckler, Morgan",
+        "schema:givenName": "Morgan",
+        "schema:familyName": "Steckler",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5620-6716",
+          "schema:url": "https://orcid.org/0000-0002-5620-6716"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "stecklermr@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Zhang, Tianqi",
+        "schema:givenName": "Tianqi",
+        "schema:familyName": "Zhang",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0967-0599",
+          "schema:url": "https://orcid.org/0000-0003-0967-0599"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "zhangt1@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Paff, Kirsten",
+        "schema:givenName": "Kirsten",
+        "schema:familyName": "Paff",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5967-7871",
+          "schema:url": "https://orcid.org/0000-0002-5967-7871"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "kpaff@lanl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "DeRolph, Christopher",
+        "schema:givenName": "Christopher",
+        "schema:familyName": "DeRolph",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-8321-9539",
+          "schema:url": "https://orcid.org/0000-0002-8321-9539"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "derolphcr@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Schwaner, Geoff",
+        "schema:givenName": "Geoff",
+        "schema:familyName": "Schwaner",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "schwanergw@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Lara, Mark",
+        "schema:givenName": "Mark",
+        "schema:familyName": "Lara",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4670-7031",
+          "schema:url": "https://orcid.org/0000-0002-4670-7031"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Illinois at Urbana-Champaign"
+        },
+        "schema:email": "mjlara@illinois.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Orndahl, Kathleen",
+        "schema:givenName": "Kathleen",
+        "schema:familyName": "Orndahl",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4873-4375",
+          "schema:url": "https://orcid.org/0000-0002-4873-4375"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Northern Arizona University"
+        },
+        "schema:email": "kathleen.orndahl@nau.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Hantson, Wouter",
+        "schema:givenName": "Wouter",
+        "schema:familyName": "Hantson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-2882-6897",
+          "schema:url": "https://orcid.org/0000-0002-2882-6897"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Maine"
+        },
+        "schema:email": "wouter.hantson@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Alonzo, Michael",
+        "schema:givenName": "Michael",
+        "schema:familyName": "Alonzo",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9409-2740",
+          "schema:url": "https://orcid.org/0000-0001-9409-2740"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "American University"
+        },
+        "schema:email": "alonzo@american.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Crumley, Ryan",
+        "schema:givenName": "Ryan",
+        "schema:familyName": "Crumley",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-7179-9321",
+          "schema:url": "https://orcid.org/0000-0001-7179-9321"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "rcrumley@lanl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Schwenk, Jon",
+        "schema:givenName": "Jon",
+        "schema:familyName": "Schwenk",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-5803-9686",
+          "schema:url": "https://orcid.org/0000-0001-5803-9686"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "jschwenk@lanl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Boike, Julia",
+        "schema:givenName": "Julia",
+        "schema:familyName": "Boike",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Alfred Wegener Institute"
+        },
+        "schema:email": "julia.boike@awi.de"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Rettelbach, Tabea",
+        "schema:givenName": "Tabea",
+        "schema:familyName": "Rettelbach",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4187-4113",
+          "schema:url": "https://orcid.org/0000-0002-4187-4113"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Technical University of Denmark"
+        },
+        "schema:email": "stare@dtu.dk"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Grünberg, Inge",
+        "schema:givenName": "Inge",
+        "schema:familyName": "Grünberg",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5748-8102",
+          "schema:url": "https://orcid.org/0000-0002-5748-8102"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Alfred Wegener Institute"
+        },
+        "schema:email": "inge.gruenberg@awi.de"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Mannerfelt, Erik",
+        "schema:givenName": "Erik",
+        "schema:familyName": "Mannerfelt",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-9146-557X",
+          "schema:url": "https://orcid.org/0000-0002-9146-557X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Oslo"
+        },
+        "schema:email": "e.s.mannerfelt@geo.uio.no"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kruse, Stefan",
+        "schema:givenName": "Stefan",
+        "schema:familyName": "Kruse",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1107-1958",
+          "schema:url": "https://orcid.org/0000-0003-1107-1958"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Alfred Wegener Institute"
+        },
+        "schema:email": "Stefan.Kruse@awi.de"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Bennett, Katrina",
+        "schema:givenName": "Katrina",
+        "schema:familyName": "Bennett",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-2433-8607",
+          "schema:url": "https://orcid.org/0000-0003-2433-8607"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "kbennett@lanl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Bolton, Bob",
+        "schema:givenName": "Bob",
+        "schema:familyName": "Bolton",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-4282-242X",
+          "schema:url": "https://orcid.org/0000-0002-4282-242X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "boltonwr@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Iversen, Colleen",
+        "schema:givenName": "Colleen",
+        "schema:familyName": "Iversen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8293-3450",
+          "schema:url": "https://orcid.org/0000-0001-8293-3450"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "iversencm@ornl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Farley, Margaret",
+        "schema:givenName": "Margaret",
+        "schema:familyName": "Farley",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0009-2595-9158",
+          "schema:url": "https://orcid.org/0009-0009-2595-9158"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Los Alamos National Laboratory"
+        },
+        "schema:email": "mafarley@lanl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Next-Generation Ecosystem Experiments (NGEE) Arctic",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "43eb47ef-9201-468d-ae7a-a7ec6dff6bb7"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Iversen, Colleen",
+        "schema:givenName": "Colleen",
+        "schema:familyName": "Iversen",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "iversencm@ornl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2026-06-30",
+  "schema:dateModified": "2026-12-08",
+  "schema:keywords": [
+    "EARTH SCIENCE > LAND SURFACE > LAND USE/LAND COVER",
+    "EARTH SCIENCE > SPECTRAL/ENGINEERING > LIDAR",
+    "EARTH SCIENCE > SPECTRAL/ENGINEERING > VISIBLE WAVELENGTHS",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "canopy height model"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > VEGETATION > CANOPY CHARACTERISTICS"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "68.043999 18.974955 68.04518 18.977456"
+      },
+      "schema:description": "Sweden site, Abisko Collection"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "59.970583 112.958985 68.46781 168.7107"
+      },
+      "schema:description": "Russian sites from Kruse et. al 2021"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "66.891828 -162.596509 71.287301 -133.500104"
+      },
+      "schema:description": "North American sites, NGEE, AWI, Toolik, Fairbanks, and part of the ERE collections"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2013-08-01/2025-09-01"
+  ],
+  "schema:measurementTechnique": [
+    "To generate the multi-resolution fractional shrub cover maps and CHM, we assembled high-resolution UAS and airborne datasets across the Arctic in one or more of the following types: (1) optical RGB, (2) surface point clouds, (3) AWI point clouds (special case), (4) CHM, and (5) classified vegetation map. To leverage the diverse data formats and address heterogeneous data quality, we tailored our approach to identify low-to-tall shrubs (pixels >0.4 m and <6 m in height, to exclude trees), as well as high-resolution CHM, depending on the data source and type. CHM values ≤0.4 m were set to 0 in fractional shrub cover maps and CHM values >6 m were set to no-data values. Once low-to-tall shrubs were identified, the high-resolution binary shrub cover maps were aggregated into fractional shrub cover maps at each of the 1, 5, 30 m resolutions by calculating the fraction of low-to-tall shrubs within each pixel. For datasets with optical RGB, high-resolution GCC imagery were also calculated and provided.",
+    "(1) Optical RGB: For datasets that were provided as raw RGB photos (mostly UAS data), we processed the data to generate 3-dimensional (3D) dense point clouds using Agisoft Metashape. From this workflow, we also derived a high-resolution (< 5 cm) RGB orthomosaic, as well as a digital surface model (DSM), for each UAS flight. Geo-reference errors were corrected by matching land features in high-resolution UAS imagery to Google Earth. To create CHM, we processed the point clouds using the lidR catalog in R. The progressive morphological filter (PMF), triangulated irregular network (TIN), and point-to-raster (P2R) functions were used, respectively, to classify point clouds, construct surface DTM, and create rasterized CHM. The high-resolution (2-5 cm) CHM was then used to identify shrubs that are >0.4 m tall for generating fractional cover maps.",
+    "(2) Surface Point Clouds: For these datasets, we directly applied the point cloud processing workflow as to (1) Optical RGB to generate DTM, CHM, and low-to-tall shrub cover maps.",
+    "(3) Alfred Wegener Institute (AWI) Point Clouds: In this dataset, we included an airborne SfM product collected by the AWI using the Modular Aerial Camera System (MACS) developed by the German Aerospace Center (Rettelbach et al. 2024). Though the dataset includes point clouds generated from SfM, data quality was impacted by flight path parallel striping and changing in-flight sky conditions, which resulted in inconsistent RGB imagery and CHM across flight line strips. To address this problem, we identified a vegetation index that is less affected by this stripping issue , i.e., Green Chromatic Coordinate (GCC), a measure of canopy greenness calculated as green band divided by the sum of blue, green, and red. We determined a GCC threshold (0.4) that generally separated low-to-tall shrubs from other land cover types and used it as an initial filter to distinguish low-to-tall shrubs from the AWI collection. We further applied the CHM threshold > 0.4 m (see above for CHM creation) to remove any low vegetation from the initial low-to-tall shrub layer.",
+    "(4) Canopy Height Model: For several datasets were only high-resolution CHM (<10 cm) was provided, we used an approach analogous to the point cloud-based processing by classifying pixels that have a CHM > 0.4 m.",
+    "(5) Classified Vegetation Map: For source data where raw RGB, point cloud, or CHM data is not available, we assembled high-resolution (20 cm) vegetation maps derived from UAS or airborne imagery. These maps include detailed classification of tundra vegetation that allowed us to directly extract low-to-tall shrub classes (Greaves et al. 2019). From these maps, we extracted the vegetation classes defined as low and tall shrubs, e.g., “Tall Shrub,” and aggregate them to generate shrub cover map at 1, 5, and 30 m spatial resolutions"
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "dcterms:bibliographicCitation": "Farley M; Yang D; Dillard S; Domenico N D; Steckler M; Zhang T; Paff K; DeRolph C; Schwaner G; Lara M; Orndahl K; Hantson W; Alonzo M; Crumley R; Schwenk J; Boike J; Rettelbach T; Grünberg I; Mannerfelt E; Kruse S; Bennett K; Bolton B; Iversen C (2026): Multi-resolution Arctic Shrub Cover Dataset Derived from UAS and Airborne SfM and LiDAR (2013-2025). Next-Generation Ecosystem Experiments (NGEE) Arctic. Dataset. doi:10.15485/3024348",
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-a04525fc41d5ac6-20261208T171303108",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Multi-resolution Arctic Shrub Cover Dataset Derived from UAS and Airborne SfM and LiDAR (2013-2025)",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/3024348"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-a04525fc41d5ac6-20261208T171303108",
+    "schema:dateModified": "2026-12-08"
+  }
+}

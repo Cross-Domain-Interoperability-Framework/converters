@@ -1,0 +1,2548 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
+    "cdif": "https://w3id.org/cdif/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://doi.org/10.15485/3484503",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/3484503",
+    "schema:url": "https://doi.org/10.15485/3484503"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/3484503",
+  "schema:name": "Soil nitrogen mineralization rates, nutrient stocks, stable isotopes, and water volumetric measurements across terrestrial-aquatic interfaces from three wetlands at the Tanglewood Biological Station, Alabama",
+  "schema:description": "This dataset supports a broader study investigating wetland hydrologic and biogeochemical responses to inundation events. Soil samples were collected across four sampling events along terrestrial-aquatic gradients at three wetland sites located within the Tanglewood Biological Station in Alabama from April 2024 to June 2025. The contents in this data package include soil in-situ nitrogen mineralization rates (measurements of net nitrification, net ammonification, and net mineralization), nutrient stocks (total carbon, total nitrogen, and organic matter), stable isotopes (carbon and nitrogen), and water volumetric measurements (water-filled pore space). Water level data related to each wetland location can be found at https://data.ess-dive.lbl.gov/view/doi:10.15485/2530253 (Kirker et al., 2024), related water geochemistry data can be found at https://data.ess-dive.lbl.gov/datasets/doi:10.15485/3001967 (Forbes et al., 2025), and related surface water sediment chemistry data can be found at https://data.ess-dive.lbl.gov/datasets/doi:10.15485/3377325 (Molina Serpas et al., 2026).\n\nIn addition to this readme, this data package also includes a file-level metadata (FLMD) file that describes each file and a data dictionary (DD) that describes all column/row headers and variable definitions.\n\nThis dataset is comprised of (1) file-level metadata; (2) data dictionary; (3) field metadata and international generic sample numbers (IGSNs); (4) readme; (5) the field protocol; and (6) a subfolder with sample data. The sample data subfolder contains (1) net nitrification rate, (2) net ammonification rate, (3) areal net mineralization rate, (4) percent organic matter, (5) water-filled pore space, (6) total carbon content, (7) total nitrogen content, (8) stable carbon isotope (delta carbon-13), and (9) stable nitrogen isotope (delta nitrogen-15), and (10) methods codes. All files are .csv or .pdf.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Molina Serpas, Lidia",
+        "schema:givenName": "Lidia",
+        "schema:familyName": "Molina Serpas",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alabama"
+        },
+        "schema:email": "ldmolinaserpas@crimson.ua.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Jones, C. Nathan",
+        "schema:givenName": "C. Nathan",
+        "schema:familyName": "Jones",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5804-0510",
+          "schema:url": "https://orcid.org/0000-0002-5804-0510"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alabama"
+        },
+        "schema:email": "cnjones7@ua.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Tatariw, Corianne",
+        "schema:givenName": "Corianne",
+        "schema:familyName": "Tatariw",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-9573-7528",
+          "schema:url": "https://orcid.org/0000-0002-9573-7528"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Rowan University"
+        },
+        "schema:email": "tatariw@rowan.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kirker, Ashleigh",
+        "schema:givenName": "Ashleigh",
+        "schema:familyName": "Kirker",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-2156-7917",
+          "schema:url": "https://orcid.org/0000-0002-2156-7917"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Virginia Tech"
+        },
+        "schema:email": "akirker@vt.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Rice, Elaine",
+        "schema:givenName": "Elaine",
+        "schema:familyName": "Rice",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alabama"
+        },
+        "schema:email": "serice@crimson.ua.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Morejon, Jasmine",
+        "schema:givenName": "Jasmine",
+        "schema:familyName": "Morejon",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Boise State University"
+        },
+        "schema:email": "jasminemorejon@u.boisestate.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Mortazavi, Behzad",
+        "schema:givenName": "Behzad",
+        "schema:familyName": "Mortazavi",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-1912-1940",
+          "schema:url": "https://orcid.org/0000-0002-1912-1940"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Syracuse University"
+        },
+        "schema:email": "behzadm@syr.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Forbes, Brieanne",
+        "schema:givenName": "Brieanne",
+        "schema:familyName": "Forbes",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9240-9687",
+          "schema:url": "https://orcid.org/0000-0001-9240-9687"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "brieanne.forbes@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Goldman, Amy E.",
+        "schema:givenName": "Amy E.",
+        "schema:familyName": "Goldman",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0490-6451",
+          "schema:url": "https://orcid.org/0000-0003-0490-6451"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "amy.goldman@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Chen, Xingyuan",
+        "schema:givenName": "Xingyuan",
+        "schema:familyName": "Chen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1928-5555",
+          "schema:url": "https://orcid.org/0000-0003-1928-5555"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "Xingyuan.Chen@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Stegen, James C.",
+        "schema:givenName": "James C.",
+        "schema:familyName": "Stegen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9135-7424",
+          "schema:url": "https://orcid.org/0000-0001-9135-7424"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "James.Stegen@pnnl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Jones, C. Nathan",
+        "schema:givenName": "C. Nathan",
+        "schema:familyName": "Jones",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5804-0510",
+          "schema:url": "https://orcid.org/0000-0002-5804-0510"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alabama"
+        },
+        "schema:email": "cnjones7@ua.edu"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Investigating hydrologic connectivity as a driver of biogeochemical flood response in wetland systems",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "4afb1791-40c4-4fa0-961f-da99b33a09a4"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Mortazav, Behzad",
+        "schema:givenName": "Behzad",
+        "schema:familyName": "Mortazav",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Alabama"
+        },
+        "schema:email": "bmortazavi@ua.edu"
+      }
+    }
+  ],
+  "schema:datePublished": "2026",
+  "schema:dateModified": "2026-08-24",
+  "schema:keywords": [
+    "Freshwater wetlands",
+    "Nitrogen mineralization",
+    "Nitrification",
+    "Ammonification",
+    "Soil nutrient stocks",
+    "Seasonal",
+    "Temporal",
+    "In-situ",
+    "Surface soil",
+    "Sediment",
+    "Hillslope-connected wetlands",
+    "Floodplain-connected wetlands",
+    "Intermediate-connected wetlands",
+    "Wetlands",
+    "Tanglewood Biological Station",
+    "Inundation regime",
+    "Biogeochemical function",
+    "Wetland function",
+    "Disturbance",
+    "ESS-DIVE Water-Soil-Sediment Chemistry Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE Sample ID and Metadata Reporting Format",
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Net Nitrification",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Net Ammonification",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Total C",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Total carbon",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Total N",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Total nitrogen",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Organic Matter",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "d13C",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "d15N",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "13C",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "13-C",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Del-13-C",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "15N",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "15-N",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Del-15-N",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Stable isotopes",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "Soil Water-filled Pore Space",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8547,
+        "schema:longitude": -87.6684
+      },
+      "schema:description": "HS1_5, Hillslope; Upland, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8547,
+        "schema:longitude": -87.6684
+      },
+      "schema:description": "HS1_T, Hillslope; Transition Zone, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8547,
+        "schema:longitude": -87.6685
+      },
+      "schema:description": "HS1_2, Hillslope; Wetland, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8553,
+        "schema:longitude": -87.6642
+      },
+      "schema:description": "IT1_9, Riparian; Upland, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8553,
+        "schema:longitude": -87.6642
+      },
+      "schema:description": "IT1_T, Riparian; Transition Zone, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8552,
+        "schema:longitude": -87.6643
+      },
+      "schema:description": "IT1_10, Riparian; Wetland, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8559,
+        "schema:longitude": -87.6589
+      },
+      "schema:description": "FP2_2, Floodplain; Upland, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8559,
+        "schema:longitude": -87.6589
+      },
+      "schema:description": "FP2_T, Floodplain; Transition Zone, Tanglewood Biological Station, Akron, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.856,
+        "schema:longitude": -87.6589
+      },
+      "schema:description": "FP2_1, Floodplain; Wetland, Tanglewood Biological Station, Akron, Alabama"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2024-04-22/2025-06-10"
+  ],
+  "schema:measurementTechnique": [
+    "Soil samples were retrieved temporally in triplicate from April 2024 to June 2025 across terrestrial-aquatic interfaces (upland to wetland gradients) at three wetlands that range from subsurface to surface water connected systems (hillslope, intermediate, and floodplain-connected wetlands). In-situ net nitrogen mineralization rates were measured along upland, transition zone, and wetland landscape positions at the Tanglewood Biological Station in Alabama. The wetlands are classified as hillslope, intermediate, and floodplain-connected systems. The hillslope-connected wetland has subsurface connectivity to the riparian corridor and is found in the upland area of the watershed. The intermediate-connected system has surface and subsurface connectivity to the stream network and is situated in transitional areas. The floodplain-connected site has surface connectivity to the riparian corridor and is located at the lowland area of the watershed. Soil samples were processed and analyzed at the University of Alabama. For details regarding laboratory and instrument methods, see the alphanumeric methods codes located in the header rows of the sample data csv files and their associated definitions in TBS_Mineralization_Methods_Codes.csv. Data formats follow ESS-DIVE Reporting Formats."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DOE Award #79759"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Forbes B ; Danczak R E ; Delgado D ; Garayburu-Caruso V A ; Goldman A E ; Jones C N ; Kirker A ; Laan M ; McKever S A ; Molina Serpas L ; Morejon J ; Mortazavi B ; Renteria L ; Rice E ; Tatariw C ; Stegen J C (2025): Surface water and groundwater FTICR-MS, NPOC, and TN from nine wetlands and three upland wells at the Tanglewood Biological Station, Alabama. Investigating hydrologic connectivity as a driver of biogeochemical flood response in wetland systems, ESS-DIVE repository. Dataset. doi:10.15485/3001967",
+    "Kirker A ; Jones C N ; Tatariw C ; Peterson D ; Rice E ; Morejon J ; Molina Serpas L ; Mortazavi B ; Chen X ; Stegen J (2024): 15-Min Water Level Data collected at Tanglewood Biological Station, Alabama. Investigating hydrologic connectivity as a driver of biogeochemical flood response in wetland systems, ESS-DIVE repository. Dataset. doi:10.15485/2530253",
+    "Molina Serpas L ; Jones C N ; Tatariw C ; Kirker A ; Rice E ; Morejon J ; Mortazavi B ; Forbes B ; Chen X ; Garayburu-Caruso V A ; Stegen J C (2026): Surface water nitrogen and sediment potential nitrate reduction rates, nutrient stocks, and stable isotopes from nine wetlands at the Tanglewood Biological Station, Alabama. Investigating hydrologic connectivity as a driver of biogeochemical flood response in wetland systems, ESS-DIVE repository. Dataset. doi:10.15485/3377325",
+    "Agarwal, D., Cholia, S., Hendrix, V. C., Crystal-Ornelas, R., Snavely, C., Damerow, J., & Varadharajan. (2022). ESS-DIVE Reporting Format for Dataset Metadata. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE repository. https://doi.org/10.15485/1866026",
+    "Boye, K., Crystal-Ornelas, R., O’Ryan, D., Goldman, A. E., Damerow, J., Varadharajan, C., & Agarwal, D. (2022). ESS-DIVE Reporting Format for Sample-based Water and Soil Chemistry Measurements. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE repository. https://doi.org/10.15485/1865731",
+    "Velliquette, T., Welch, J., Crow, M., Devarakonda, R., Heinz, S., Crystal-Ornelas, R. (2021). ESS-DIVE Reporting Format for Comma-separated Values (CSV) File Structure. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE Repository. https://doi.org/10.15485/1734841",
+    "Velliquette, T., Welch, J., Crow, M., Devarakonda, R., Heinz, S., Crystal-Ornelas, R. (2021). ESS-DIVE Reporting Format for File-level Metadata. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE Repository. https://doi.org/10.15485/1734840"
+  ],
+  "dcterms:bibliographicCitation": "Serpas L M; Jones C N; Tatariw C; Kirker A; Rice E; Morejon J; Mortazavi B; Forbes B; Goldman A E; Chen X; Stegen J C (2026): Soil nitrogen mineralization rates, nutrient stocks, stable isotopes, and water volumetric measurements across terrestrial-aquatic interfaces from three wetlands at the Tanglewood Biological Station, Alabama. Investigating hydrologic connectivity as a driver of biogeochemical flood response in wetland systems. Dataset. doi:10.15485/3484503",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TBS_Mineralization_dd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-4d51f0693103b7e-20260819T204132195",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "11041 B",
+      "schema:identifier": "ess-dive-4d51f0693103b7e-20260819T204132195",
+      "schema:description": "Data dictionary that defines column and row headers across all tabular data files (files ending in \".csv\" or \".tsv\") in the data package.",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1; ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "file_path",
+          "schema:value": "/"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Column_or_Row_Name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Unit"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Definition"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Data_Type"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Term_Type"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Missing_Value_Code"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:nullSequence": "-9999",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Reported_Precision"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TBS_Mineralization_Metadata_IGSN.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1d5284468d6848a-20260819T204132209",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "68378 B",
+      "schema:identifier": "ess-dive-1d5284468d6848a-20260819T204132209",
+      "schema:description": "Sample metadata including Sample_ID information for each vial used during the campaign and accompanying information captured in the field (i.e., coordinates, date, etc.).",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "file_path",
+          "schema:value": "/"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sample_Name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#IGSN"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Parent_IGSN"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Material"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Field_Name_Informal_Classification"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Collection_Method"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Collection_Method_Description"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Comment"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:nullSequence": "-9999",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Latitude"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:nullSequence": "-9999",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Longitude"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Primary_Physiographic_Feature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Physiographic_Feature_Name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Locality"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Locality_Description"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Country"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#State_or_Province"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#City_or_Township"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Field_Program_Cruise"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 18,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Collector_Chief_Scientist"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 19,
+          "cdif:format": "YYYY-MM-DD",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:nullSequence": "-9999",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Collection_Date"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "TBS_Mineralization_Field_Protocol.pdf",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1b6c900fec34b70-20260819T204132200",
+      "schema:encodingFormat": [
+        "application/pdf"
+      ],
+      "schema:contentSize": "286917 B",
+      "schema:identifier": "ess-dive-1b6c900fec34b70-20260819T204132200",
+      "schema:description": "Step-by-step instructions used to complete sampling in the field.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "file_path",
+          "schema:value": "/"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "TBS_Mineralization_flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-dce0020e3e7cd75-20260819T204132205",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "1995 B",
+      "schema:identifier": "ess-dive-dce0020e3e7cd75-20260819T204132205",
+      "schema:description": "File-level metadata that lists and describes all of the files contained in the data package.",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1; ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "file_path",
+          "schema:value": "/"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#File_Name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#File_Description"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Standard"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:nullSequence": "-9999",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Header_Rows"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:nullSequence": "-9999",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Column_or_Row_Name_Position"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:nullSequence": "N/A",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#File_Path"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "readme_TBS_Mineralization.pdf",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3990fe7adceada0-20260819T204132174",
+      "schema:encodingFormat": [
+        "application/pdf"
+      ],
+      "schema:contentSize": "780938 B",
+      "schema:identifier": "ess-dive-3990fe7adceada0-20260819T204132174",
+      "schema:description": "Data package level readme. Contains data package summary; acknowledgements; and contact information.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "file_path",
+          "schema:value": "/"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "schema:Collection"
+      ],
+      "schema:name": "TBS_Mineralization_Sample_Data.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3338b171c6dd50e-20260819T204132214",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "6798 B",
+      "schema:identifier": "ess-dive-3338b171c6dd50e-20260819T204132214",
+      "schema:hasPart": [
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "TBS_Mineralization_Methods_Codes.csv",
+          "schema:description": "Definitions of methods codes used in sample data files. The file follows the Environmental System Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE) Reporting Format for Soil; Sediment; and Water Chemistry data (Boye et al. 2022).",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE Water-Soil-Sediment Chem v1; ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "file_path",
+              "schema:value": "/TBS_Mineralization_Sample_Data"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "TBS_Nitrogen_Mineralization_Data.csv",
+          "schema:description": "Net nitrification, net ammonification, areal net mineralization, percent organic matter, percent water filled pore spaces, total carbon, total nitrogen, and stable isotopes (delta carbon-13, delta nitrogen-15) from soil samples. Methods information is embedded with methods codes that are defined in the file ending in \"Methods_Codes.csv\". The file follows the Environmental System Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE) Reporting Format for Soil; Sediment; and Water Chemistry data (Boye et al. 2022).",
+          "cdif:headerRowCount": 11,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE Water-Soil-Sediment Chem v1; ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "file_path",
+              "schema:value": "/TBS_Mineralization_Sample_Data"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schema:variableMeasured": [
+    {
+      "@id": "#Analysis_DetectionLimit",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Analysis_DetectionLimit",
+      "schema:description": "Analytical detection limit.",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Analysis_Precision",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Analysis_Precision",
+      "schema:description": "Precision of the data values.",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Areal_Net_Mineralization",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Areal_Net_Mineralization",
+      "schema:description": "Net soil nitrogen mineralization rate expressed on an areal basis. The negative values indicate immobilization which is representative of inorganic nitrogen losses from the soils.Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "micromoles nitrogen per square meter per day",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#City_or_Township",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "City_or_Township",
+      "schema:description": "City or township.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Collection_Date",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Collection_Date",
+      "schema:description": "Date of sample collection.",
+      "cdif:hasIntendedDataType": "xsd:date",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Collection_Method",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Collection_Method",
+      "schema:description": "Method of sample collection registered in the System for Earth Sample Registration (SESAR; https://www.geosamples.org/about/services#igsnregistration) system. Controlled vocabulary from SESAR.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Collection_Method_Description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Collection_Method_Description",
+      "schema:description": "Description of how sample was collected.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Collector_Chief_Scientist",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Collector_Chief_Scientist",
+      "schema:description": "Name of person who collected the sample or primary contact.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Column_or_Row_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Column_or_Row_Name",
+      "schema:description": "Column or row headers from each tabular file (csv or tsv) in the dataset.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Column_or_Row_Name_Position",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Column_or_Row_Name_Position",
+      "schema:description": "The location of the column or row that contains the header names (i.e., column name or row name). The count used to identify the location assumes the numbering begins at 1 (rather than 0) and excludes columns or rows that begin with \"#\". Most data in this data package is oriented in columns, so this field indicates the tabular location of the row that holds the column names (e.g., If row 1 has the column headers, row 2 has the units, and row 3 has the data values, then this value would be 1 - to indicate the location of the column header row).",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "#Comment",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Comment",
+      "schema:description": "Name of study associated with sample.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Country",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Country",
+      "schema:description": "Country where sample was collected.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Data_Status",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Data_Status",
+      "schema:description": "State of data readiness for publication and use.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Data_Type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Data_Type",
+      "schema:description": "Type of data (numeric; text; date; time; datetime).",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Definition",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Definition",
+      "schema:description": "Description of the information in a given column or row in the dataset.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#del_13C_per_mil",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "del_13C_per_mil",
+      "schema:description": "Delta-13-C; stable isotopic composition of carbon in soil samples. Presented in units of per mil, also known as permil, per mille, or parts per thousand. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "per mil",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#del_15N_per_mil",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "del_15N_per_mil",
+      "schema:description": "Delta-15-N; stable isotopic composition of nitrogen in soil samples. Presented in units of per mil, also known as permil, per mille, or parts per thousand. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "per mil",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Field_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Field_Name",
+      "schema:description": "Name of field of header rows before data.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Field_Name_Informal_Classification",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Field_Name_Informal_Classification",
+      "schema:description": "Informal classification of sample.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Field_Program_Cruise",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Field_Program_Cruise",
+      "schema:description": "Name of field program or cruise registered in the System for Earth Sample Registration (SESAR; https://www.geosamples.org/about/services#igsnregistration) system.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#File_Description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "File_Description",
+      "schema:description": "A brief description of the files in the data package.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#File_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "File_Name",
+      "schema:description": "Name of files in the data package.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#File_Path",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "File_Path",
+      "schema:description": "File path within the data package.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Header_Rows",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Header_Rows",
+      "schema:description": "The number of rows or the number of columns that occur before the start of tabular data. This count assumes the numbering begins at 1 (rather than 0), excludes columns or rows that begin with \"#\", and includes the column or row that the header names are on. For example, if the file has columns with variable names but does not have any other metadata header rows, then this value is 1. Most data in this data package is oriented in columns, so this field indicates the number of rows before the start of the data (e.g., If row 1 has the column headers, row 2 has the units, and row 3 has the data values, then this value would be 2 - to indicate the count of the rows prior to the data values).",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "#IGSN",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "IGSN",
+      "schema:description": "International Generic Sample Numbers (IGSNs) registered with System for Earth Sample Registration (SESAR; https://www.geosamples.org/about/services#igsnregistration).",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Latitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Latitude",
+      "schema:description": "Geographic location (latitude).",
+      "schema:unitText": "decimal degrees WGS84",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.00001"
+        }
+      ]
+    },
+    {
+      "@id": "#Locality",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Locality",
+      "schema:description": "Name of field site where sample was collected.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Locality_Description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Locality_Description",
+      "schema:description": "Description of the locality.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Longitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Longitude",
+      "schema:description": "Geographic location (longitude).",
+      "schema:unitText": "decimal degrees WGS84",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.00001"
+        }
+      ]
+    },
+    {
+      "@id": "#Material",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Material",
+      "schema:description": "Type of sample (e.g. Liquid>aqueous; sediment; etc.). Uses a controlled vocabulary from System for Earth Sample Registration (SESAR; https://www.geosamples.org/about/services#igsnregistration) system.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Method_Description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Method_Description",
+      "schema:description": "Description of method code.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Method_ID",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Method_ID",
+      "schema:description": "Alphanumeric ID associated with method code.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Method_Instrument",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Method_Instrument",
+      "schema:description": "Instrument used in method code.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Method_Lab",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Method_Lab",
+      "schema:description": "Laboratory in which methods were completed.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Method_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Method_Name",
+      "schema:description": "Name of method code category.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Method_Type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Method_Type",
+      "schema:description": "Type of method.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#MethodID_Analysis",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "MethodID_Analysis",
+      "schema:description": "Method code defining information about analysis of the samples that led to the data presented in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#MethodID_DataProcessing",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "MethodID_DataProcessing",
+      "schema:description": "Method code defining information about data processing that led to the data presented in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#MethodID_Inspection",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "MethodID_Inspection",
+      "schema:description": "Method code defining information about inspection of the samples that led to the data presented in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#MethodID_Preparation",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "MethodID_Preparation",
+      "schema:description": "Method code defining information about preparation of the samples that led to the data presented in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#MethodID_Preservation",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "MethodID_Preservation",
+      "schema:description": "Method code defining information about preservation of the samples that led to the data presented in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#MethodID_Storage",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "MethodID_Storage",
+      "schema:description": "Method code defining information about storage of the samples that led to the data presented in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Missing_Value_Code",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Missing_Value_Code",
+      "schema:description": "Cells with missing data are represented with a missing value code rather than an empty cell. This column describes which missing value codes were used. In most cases, the missing value code for numeric data is \"-9999\" and for character data is \"N/A\". Some files also use a missing value format specific to when a data value is below the limit of detection or above/below the standard curve. For these cases: a text string is included in the format \"[data type]_*|*_Raw_Not_Corrected|*_Final_Corrected\" in which the asterisks are the denoted individual data values. See the associated methods deviation (DTL_003) description for more details.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Net_Ammonification",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Net_Ammonification",
+      "schema:description": "Net rate of ammonium production in soil during the incubation period. The negative values indicate immobilization which is representative of inorganic nitrogen (ammonium) losses from the soils. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "micromoles nitrogen per square meter per day",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Net_Nitrification",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Net_Nitrification",
+      "schema:description": "Net rate of nitrate production in soil during the incubation period. The negative values indicate immobilization which is representative of inorganic nitrogen (nitrogen oxides, NOx) losses from the soils. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "micromoles nitrogen per square meter per day",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Organic_Matter_percent",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Organic_Matter_percent",
+      "schema:description": "Percent organic matter content in soil samples. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "percent",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Parent_IGSN",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Parent_IGSN",
+      "schema:description": "The International Generic Sample Number (IGSN) for each site ID.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Physiographic_Feature_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Physiographic_Feature_Name",
+      "schema:description": "Name of the physiographic feature (stream).",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Primary_Physiographic_Feature",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Primary_Physiographic_Feature",
+      "schema:description": "Type of physical feature that sample was collected from using suggested vocabulary from System for Earth Sample Registration (SESAR; https://www.geosamples.org/about/services#igsnregistration) system. Controlled vocabulary from SESAR.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Reported_Precision",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Reported_Precision",
+      "schema:description": "Precision of the reported data values. For example, if the values are rounded to 1 decimal place, the precision would be 0.1. Similarly, if a value like 5.24 is reported (rounded to 2 decimal places), its precision would be 0.01.",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Sample_Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sample_Name",
+      "schema:description": "Name of sample.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Standard",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Standard",
+      "schema:description": "ESS-DIVE Reporting Format (https://ess-dive.lbl.gov/data-reporting-formats/) or other standard applied to the data file.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#State_or_Province",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "State_or_Province",
+      "schema:description": "State or province where sample was collected.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Term_Type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Term_Type",
+      "schema:description": "Indicates how the term is used in the data package (e.g., a column_header, row_header, data_flag, or other variable).",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Total_C_percent",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Total_C_percent",
+      "schema:description": "Total carbon content in soil samples. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "percent",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Total_N_percent",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Total_N_percent",
+      "schema:description": "Total nitrogen content in soil samples. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "percent",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.01"
+        }
+      ]
+    },
+    {
+      "@id": "#Unit",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Unit",
+      "schema:description": "Unit of measurement that applies to a given column or row in the data package.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header; column_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Unit_Basis",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Unit_Basis",
+      "schema:description": "Basis of the units listed in the column.",
+      "cdif:hasIntendedDataType": "xsd:string",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "row_header"
+        }
+      ]
+    },
+    {
+      "@id": "#Water_Filled_Pore_Space",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Water_Filled_Pore_Space",
+      "schema:description": "Percentage of the total soil pore volume occupied by water. Values greater than 100 assume that all pore spaces are completely filled with water. Methods information is embedded in first few rows with methods codes that are defined in the file that ends in \"Methods_Codes.csv\".",
+      "schema:unitText": "percent",
+      "cdif:hasIntendedDataType": "xsd:decimal",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "term_type",
+          "schema:value": "column_header"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "reported_precision",
+          "schema:value": "0.1"
+        }
+      ]
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-2bfd93022283825-20260824T185435492",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Soil nitrogen mineralization rates, nutrient stocks, stable isotopes, and water volumetric measurements across terrestri",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/3484503"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/data_description/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/manifest/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-2bfd93022283825-20260824T185435492",
+    "schema:dateModified": "2026-08-25"
+  }
+}

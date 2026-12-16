@@ -1,0 +1,3940 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
+    "cdif": "https://w3id.org/cdif/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://doi.org/10.15485/3021477",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/3021477",
+    "schema:url": "https://doi.org/10.15485/3021477"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/3021477",
+  "schema:name": "Depth-resolved sagebrush root metabolomics, rhizosphere microbial communities, and geochemistry at the East River Watershed",
+  "schema:description": "This data set consists of results from soil nutrient profile, untargeted metabolomics, mass spec imaging, and amplicon sequencing. Data for soil nutrient profile includes common cations (Ca, Mg, Na, and K etc.) extracted from 3 digesting steps – ammonia acetate (for exchangeable cations), nitric acid (for acid dissolved fraction), and hydrofluoric acid/perchloric acid (HF/HClO4) for whole soil digestion. It also includes concentration of organic carbon, inorganic nitrogen (ammonia and nitrate) and phosphorus (Bray-1 P and nitric acid extract), and total nitrogen and phosphorus. Data for untargeted metabolomics includes metabolomic profile for root exudate/tissues and soil extracts from depths at surface soil to saprolite, that were measured using gas chromatography – mass spectrometry (GC-MS), and liquid chromatography – tandem mass spectrometry (LC-MS/MS). Data for mass spec imaging includes spatial distribution of metabolites that were detected and annotated with Fourier transformation ion cyclotron resonance mass spectrometer (FTICR-MS). Data for amplicon sequencing includes the base paired 16S and ITS ribosomal RNA sequences from Miseq Illumina sequencing. All samples were collected from 2 sampling campaign October 2022 and June 2023. Collectively, these datasets enable a mechanistic evaluation of how nutrient acquisition, especially nitrogen and phosphorus, differs between shallow roots operating in soil and deep roots functioning within the fractured bedrock zone.\n\nAll files are provided as comma-separated values (CSV) fies (.csv) and (GZIP) file (.gz). The compressed .gz FASTQ files can be read directly in R using the dada2 package as part of the amplicon sequence analysis workflow.\n\nThis work was supported by the Watershed Function Science Focus Area at Lawrence Berkeley National Laboratory funded by the US Department of Energy, Office of Science, Biological and Environmental Research under Contract No. DE-AC02-05CH11231. This research was performed on a project award 60563 (https://dx.doi.org/10.46936/expl.proj.2022.60563/60008727) from the Environmental Molecular Sciences Laboratory, a DOE Office of Science User Facility sponsored by the Biological and Environmental Research program under Contract No. DE-AC05-76RL01830.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Li, Langlang",
+        "schema:givenName": "Langlang",
+        "schema:familyName": "Li",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8153-241X",
+          "schema:url": "https://orcid.org/0000-0001-8153-241X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "langlang-li@berkeley.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Munoz, Nathalie",
+        "schema:givenName": "Nathalie",
+        "schema:familyName": "Munoz",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory (PNNL)"
+        },
+        "schema:email": "nathalie.munozmunoz@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Velickovic, Dusan",
+        "schema:givenName": "Dusan",
+        "schema:familyName": "Velickovic",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory (PNNL)"
+        },
+        "schema:email": "dusan.velickovic@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Dong, Wenming",
+        "schema:givenName": "Wenming",
+        "schema:familyName": "Dong",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "wenmingdong@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Christensen, John",
+        "schema:givenName": "John",
+        "schema:familyName": "Christensen",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "jnchristensen@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Bill, Markus",
+        "schema:givenName": "Markus",
+        "schema:familyName": "Bill",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "mbill@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Bouskill, Nicholas",
+        "schema:givenName": "Nicholas",
+        "schema:familyName": "Bouskill",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "njbouskill@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Williams, Kenneth",
+        "schema:givenName": "Kenneth",
+        "schema:familyName": "Williams",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "khwilliams@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Gilbert, Benjamin",
+        "schema:givenName": "Benjamin",
+        "schema:familyName": "Gilbert",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "bgilbert@lbl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Li, Langlang",
+        "schema:givenName": "Langlang",
+        "schema:familyName": "Li",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8153-241X",
+          "schema:url": "https://orcid.org/0000-0001-8153-241X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "langlang-li@berkeley.edu"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Watershed Function SFA",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "024b867d-25e3-4025-b68c-6598aded7aa2"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brodie, Eoin",
+        "schema:givenName": "Eoin",
+        "schema:familyName": "Brodie",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "elbrodie@lbl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2026-02-27",
+  "schema:dateModified": "2026-11-26",
+  "schema:keywords": [
+    "EARTH SCIENCE > LAND SURFACE > SOILS",
+    "EARTH SCIENCE > SOLID EARTH > ROCKS/MINERALS/CRYSTALS",
+    "EARTH SCIENCE > BIOLOGICAL CLASSIFICATION > PLANTS",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SOILS > CALCIUM",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > AGRICULTURE > SOILS > CARBON",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > AGRICULTURE > SOILS > NITROGEN",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "EARTH SCIENCE > LAND SURFACE > SOILS > PHOSPHORUS",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "38.82 -107.12 39.033 -106.88"
+      },
+      "schema:description": "The East River (ER) is a snow‐dominated, headwater basin of the Upper Colorado River Basin (UCRB) located in the western United States. The ER is the designated testbed of Lawrence Berkeley National Laboratory and SLAC Accelerator Laboratory's Watershed Function Scientific Focus Area (WFSFA). This portion of the ER watershed contains the project-defined boundaries of East River, Washington Gulch, Slate River, and Coal Creek, as described in the location metadata. Through WFSFA, observational networks have been established to measure stream discharge and precipitation chemistry. The ER is considered representative of many snow‐dominated headwaters of the Rocky Mountains. The study domain encompasses nearly 85 square km, a 1.4‐km vertical drop in elevation (4,120 to 2,760 m) and pristine alpine, subalpine, montane, and riparian ecosystems. The ER contains high‐energy mountain streams to low‐energy meandering floodplains and is eroding primarily into the Cretaceous, carbon‐rich, marine shale of the Mancos Formation. This data package contains geographic metadata for specific observation points throughout the watershed. Additional metadata on specific locations within the watershed are provided in the following related data package: Varadharajan C. et al. (2025) doi:10.15485/1660962"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2022-10-16/2023-06-16"
+  ],
+  "schema:measurementTechnique": [
+    "Soil and root sample collection The sampling campaign was conducted in mid-October 2022 and July 2023 (monthly temperature: 14.0 C). Two sampling sites with shallower (~ 40 cm) and deeper (~ 80 cm) soil thickness at same elevation (2, 272 m) were selected for soil pit and plant excavation. Soil samples were collected were collected in Whirl-Pak bag and 50 ml centrifuge tubes (Eppendorf, LoBind) and immediately stored in cooler with dry ice. Sagebrush roots were excavated following the taproot down to saprolite zone and fine roots were harvested for root metabolomic analysis. Soil and shale saprolite samples for bulk and rhizosphere environment at every 30 cm intervals were immediately flash frozen on dry ice in the field, and archived for metabolomics, MSI, genomic analysis. Soil and shale rhizosphere were collected and stored at 4 C for geochemical and biochemical characterization. Geochemical analysis for nitrogen, phosphorus, and other cation nutrients in soil and plant tissues Soil exchangeable cation nutrients were extracted using 1 g of dried soil mixed and shaken for 2 hours with 10 ml of unbuffered NH4Ac extractant. Available P were extracted using 1 g of dried soil shaken for 5 mins with Bray-1 extractant (0.025 M HCl and 0.03 NH4F). Calcium and iron mineral bound P, and total iron were extracted using residue of exchangeable extraction, shaken with 1M HNO3 overnight at room temperature. The cation nutrients, and phosphorus concentrations in all solutions were acidified to 2% ultra-pure HNO3, and measured using inductively coupled plasma mass spectrometry (ICP-MS, Elan DRC II, PerkinElemer SCIEX, USA). Soil nitrate and ammonia were extracted using 2 M K2SO4, shaken for 30 mins, and measured using Ion Chromatography. Plant tissues were rinsed twice with 0.1 M HNO3 to remove soil particles, prior to plant nutrient content assessment. Subsamples of ground plant tissues were being burned to ashes using muffle furnace at 450 C for 8 hrs, with a rate of 30 – 40 C/hr of ramping up temperature. The plant ashes were then dissolved in 1 M HNO3 several times until all ash being dissolved. Solutions were then combined and filter through 0.22 um PES membrane and acidified to 2% ultra-pure HNO3 and measured using ICP-MS. Plant carbon and nitrogen content and isotopes were measured. Soil microbial biomass carbon and nitrogen; Soil microbial biomass carbon and nitrogen were measured using the chloroform-fumigation extraction method. Soil total dissolved nitrogen (TDN) was extracted using 2 M K2SO4 on an orbital shaker table for 30 mins, then gravity filtered through pre-leached #42 Whatman filter paper. Microbial biomass C and N were quantified as total dissolved C and N measured in the fumigated minus non-fumigated extracts. TDN and dissolve organic carbon (DOC) were filter through 0.22 um PES membrane, and combined for analyzed using a Shimadzu total nitrogen module (TNM-1) with TOC-VCSH analyzer (Shimadzu Corporation, Japan).",
+    "Root and soil metabolite extraction and analysis Root exudation and tissue collection Root exudates were collected from harvested fine roots in field using a combination of previously described methods. Briefly, 5 mL of 0.1 mM CaCl2 was added per 1 g of root in a 50 mL conical tube for ~ 45 seconds, and a hand-held homogenizer was used to sonicate and facilitate root dispersal and exudation. After extraction, the supernatant was immediately filtered through 0.22 um PES membrane and stored on dry ice with residue root materials separately. Root tissue and soil metabolites were extracted using the MPLEx protocol, developed at Pacific Northwest National Laboratory (PNNL). Untargeted metabolomics using GCMS and LCMS, and data processing Both root exudate, root tissue and soil extracted metabolites were analyzed by untargeted GC-MS and LC-MS/MS system. Solutions were acidified to pH (~2) for GC-MS system (Agilent Technologies, Inc. Santa Clara, CA). The collection of MS data covered the mass range of 50 – 600 m/z. The GC-MS data files were converted to CDF format, and deconvoluted and aligned using the software Metabolite Detector 2.5. Metabolites were identified by matching with PNNL metabolomic databases – augmented version of Fiehn database. This database contains mass spectra and retention index information of over 1, 000 authentic chemical standards and has been cross-checked with other commercial GC-MS databases such as NIST20 and Wiley 11th version GC-MS database. MALDI-MSI analysis The cryo-sectioning, sample preparation, and data collection for MALDI-MSI were performed with adjusted protocols. Root samples with ~1 mm sections were thaw mounted on two indium tin oxide (ITO)-coated glass slides for analysis in positive and negative ion mode. The sections were vaccum dried and coated with 2,5-DHB (2,5-dihydroxybenzoic acid) and NEDC (N-naphthylethylenediamine dihydrochloride) MALDI matrices using M5-Sprayer (HTX Technologies, Chapel Hill, NC) for analysis. All imaging was performed on a Bruker Daltonics 12T solariX FTICR-MS, equipped with a ParaCell. This instrument has an Apollo II ESI and MALDI source with a SmartBeam II frequency-tripled (355 nm) Nd: YAG laser (Bremen, Germany). Data was acquired using broadband excitations with m/z from 100 to 500 to detect small molecules and from 500 to 2000 to detect liquid and larger molecules in both positive and negative ion mode analyses. The observed mass resolution was 110k at m/z 400. The ion images were generated via FlexImaging (Bruker Daltonics, v.5.0) with a 25*25 um2 spatial resolution, and annotated automatedly based on the centroided database using the METASPACE platform. Each root image was partitioned into three anatomical layers including epidermis, cortex, and xylem. All organic molecules analyzed in this study were derived from positive-ion mode data. Metabolites were classified into superclasses and subclasses using ClassyFire Batch of Fiehn Lab at University of California, Davis. For relative quantification of root metabolites, FTICR counts for each metabolite were obtained from the epidermis layer.",
+    "DNA extraction and analysis Soil DNA extraction and quantification DNA were extracted from 0.3 g of soil and fracture shale samples for triplicates using Qiagen DNEasy Powersoil Pro Kit. To amplify DNA yield, ATL buffer (Qiagen), a tissue lysis buffer in purification of nucleic acids, was used to incubated with soil and shale samples at 65 C for 10 – 15 mins, prior to standard protocol. The extracted DNA was quantified using Qubit fluorometer (Life Technologies, Carlsbad, CA, USA). The bacterial/archaeal 16S rRNA gene was amplified using primers 515F and 806R, and the fungal ITS rRNA gene was amplified using primer ITS1F and ITS2R. The thermo cycler conditions of 16S amplification were: 1 cycle of 3 mins at 95 C for denaturation; 30 cycles of 30 s at 95 C, 45 s at 52 C and 90 s at 72 C for annealing; and 1 cycle of 12 mins at 72 C for extension. The conditions for ITS amplification were: 1 cycle of 3 mins at 95 C for enzyme activation; 30 cycles of 30 s at 95 C, 30 s at 51 C and 30 s at 72 C for annealing; and 1 cycle of 5 mins at 72 C for extension. The PCR products were purified using SPRI bead (AMPure XP, Beckman Coulter Genomics, Danvers, MA) and the quality of amplicons and average size distribution were evaluated using Bioanalyzer 2100 with a DNA 7500 Chip (Agilent Technologies, Santa Clara, CA). Purified amplicons of 16S and ITS was quantified using Qubit and pooled in two libraries at the same concentration (8 ng of each sample), and sequenced using v3 Illumina Miseq at QB3 Genomic Laboratory at the University of California, Berkeley. 16S and ITS amplicon sequencing Paired-end forward and reverse reads were processed using the Dada2 pipeline following standard protocols, including quality assessment, primer removal, quality filtering, denoising, merging of paired reads, and chimera removal. ASVs were inferred from the resulting reads with high quality. Fungal ASVs were assigned to functional guilds using the FUNGuildR v0.3.0."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-AC02-05CH11231"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    },
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-AC05-76RL01830"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Additional metadata on specific locations within the watershed are provided in the following related data package:",
+    "Varadharajan C ; Burrus M ; O'Ryan D ; Kakalia Z ; Alper E ; Banfield J ; Berkelhammer M ; Beutler C ; Boye K ; Brodie E ; Brown W ; Carbone M S ; Carroll R ; Christianson D ; Chou C ; Crystal-Ornelas R ; Chadwick K D ; Christensen J ; Dafflon B ; de Boer G ; Elbashandy H ; Enquist B J ; Feldman D ; Fox P ; Gilbert B ; Gochis D ; Henderson M ; Johnson D ; Kueppers L ; Li L ; Matheus Carnevali P ; Newman A ; Perzan Z ; Pierce S ; Powell T ; Singha K ; Sorensen P ; Sprenger M ; Thibaut R ; Tokunaga T ; Versteeg R ; Wielandt S ; Wilkins M ; Williams K ; Worsham M ; Wong C ; Wu Y ; Zhang D ; Agarwal D (2025): Location Identifiers, Metadata, and Map for Field Measurements at the East-Taylor Watershed Community Observatory, Colorado, USA (Version 3.2). Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1660962"
+  ],
+  "dcterms:bibliographicCitation": "Li L; Munoz N; Velickovic D; Dong W; Christensen J; Bill M; Bouskill N; Williams K; Gilbert B (2026): Depth-resolved sagebrush root metabolomics, rhizosphere microbial communities, and geochemistry at the East River Watershed. Watershed Function SFA. Dataset. doi:10.15485/3021477",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_302C3_S73_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d12f22b9b80fc97-20260227T190708667",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "5821257 B",
+      "schema:identifier": "ess-dive-d12f22b9b80fc97-20260227T190708667",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "dd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3033d0c8ebb17e4-20260320T183812164",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "9493 B",
+      "schema:identifier": "ess-dive-3033d0c8ebb17e4-20260320T183812164",
+      "schema:description": "Data dictionary defining column headers and other terms contained within data files across the dataset.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#column_or_row_name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#unit"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#definition"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#data_type"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP7A1_S91_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d8c02331c6a962f-20260227T190708613",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "36411757 B",
+      "schema:identifier": "ess-dive-d8c02331c6a962f-20260227T190708613",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "MSI_Counts_Neg_mode.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-32223964ca6886b-20260928T152715153",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "192382 B",
+      "schema:identifier": "ess-dive-32223964ca6886b-20260928T152715153",
+      "schema:description": "Metadata file with FTICR-MS counts (negative mode) of identified metabolites in 3 anatomic layers for fine roots",
+      "cdif:headerRowCount": 2,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "2"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#formula"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#adduct"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#mz"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#msm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#fdr"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#moleculeNames"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#KEGG_ID"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#cortex"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epider"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vasc"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#cortex"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epider"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vasc"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epid"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vasc"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#cortex"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epider"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vasc"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 18,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#InCHIKey"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 19,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Kingdom"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 20,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Superclass"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 21,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 22,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Subclass"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 23,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Parent%20Level%201"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "Soil_and_plant_ICPMS_v2.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-faff86edfb912dd-20260928T152655522",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "13023 B",
+      "schema:identifier": "ess-dive-faff86edfb912dd-20260928T152655522",
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sample_ID"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#IGSN"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sample_Type"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:format": "YYYY-MM-DD",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Start_Date"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:format": "YYYY-MM-DD",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#End_Date"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Location"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Elevation_m"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Latitude"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Longtitude"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Depth"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sample_extraction"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Na_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Mg_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Al_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Si_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#P_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#K_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Ca_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 18,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Mn_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 19,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Fe_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 20,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sr_ppb"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 21,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#C_percent"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 22,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/C_STD_Error_percent"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 23,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N_percent"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 24,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Ammonia_ppm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 25,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Ammonia_STD_Error"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 26,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Nitrate_ppm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 27,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Nitrate_STD_Error_ppm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 28,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Bray-P_ppm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 29,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Bray-P_STD_Error_ppm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 30,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Note"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP150_2A5_S59_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f0f180899ce91f5-20260227T192647054",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "13781358 B",
+      "schema:identifier": "ess-dive-f0f180899ce91f5-20260227T192647054",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP150_2A5_S59_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-aab4b0a9566690b-20260227T190708630",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "24345166 B",
+      "schema:identifier": "ess-dive-aab4b0a9566690b-20260227T190708630",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_302A3_S75_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-bb669a50e1bf3d6-20260227T193327577",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "16782452 B",
+      "schema:identifier": "ess-dive-bb669a50e1bf3d6-20260227T193327577",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP90_2G4_S61_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1f52bbb14799922-20260227T190708619",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "11600570 B",
+      "schema:identifier": "ess-dive-1f52bbb14799922-20260227T190708619",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP90_2G4_S61_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-c22e166f1c4df26-20260227T190708621",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "20410354 B",
+      "schema:identifier": "ess-dive-c22e166f1c4df26-20260227T190708621",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP7A1_S91_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fc39e74739739b3-20260227T190708606",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "20975371 B",
+      "schema:identifier": "ess-dive-fc39e74739739b3-20260227T190708606",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "Raw_Data_RootExudate_GCMS.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d9234539898ad98-20260928T163428909",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "8699 B",
+      "schema:identifier": "ess-dive-d9234539898ad98-20260928T163428909",
+      "schema:description": "Metadata file with GCMS peak area measurement of identified metabolites in root exudates",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Metabolite"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Shallow_3"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Deep_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Deep_3"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Deep_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Deep_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N6_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N6_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N6_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 18,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N6_Deep_2"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_100C5_S56_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1ad13204478b4d8-20260227T190708636",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "15614153 B",
+      "schema:identifier": "ess-dive-1ad13204478b4d8-20260227T190708636",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_30H2_S76_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-9968da993ae320d-20260227T190708634",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "10409211 B",
+      "schema:identifier": "ess-dive-9968da993ae320d-20260227T190708634",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_110D5_S55_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-893d01b28009dde-20260303T201525154",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "31948394 B",
+      "schema:identifier": "ess-dive-893d01b28009dde-20260303T201525154",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_110D5_S55_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-cc729995aa1061f-20260227T190708642",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "17437277 B",
+      "schema:identifier": "ess-dive-cc729995aa1061f-20260227T190708642",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_110E5_S54_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e6b548e17a80d70-20260227T190708660",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "13255067 B",
+      "schema:identifier": "ess-dive-e6b548e17a80d70-20260227T190708660",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP30B1_S90_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e1a45b9cdbb3235-20260227T190708615",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "13835431 B",
+      "schema:identifier": "ess-dive-e1a45b9cdbb3235-20260227T190708615",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_302C3_S73_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-aaf720b90fc960c-20260227T190708669",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "10084882 B",
+      "schema:identifier": "ess-dive-aaf720b90fc960c-20260227T190708669",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP110A4_S67_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-9b63066ce0160ee-20260227T190708623",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "8310829 B",
+      "schema:identifier": "ess-dive-9b63066ce0160ee-20260227T190708623",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_110F5_S53_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1fb2717c804ec63-20260227T192807320",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "21943010 B",
+      "schema:identifier": "ess-dive-1fb2717c804ec63-20260227T192807320",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_100C5_S56_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-c5a4ca3d3e511b1-20260227T190708639",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "27468231 B",
+      "schema:identifier": "ess-dive-c5a4ca3d3e511b1-20260227T190708639",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-26c601095aa42a9-20260320T214551018",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "1392 B",
+      "schema:identifier": "ess-dive-26c601095aa42a9-20260320T214551018",
+      "schema:description": "File level metadata associated with dataset describing files contained within dataset.",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#file_name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#file_description"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#standard"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/header_rows"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/column_or_row_name_position"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_30H2_S76_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-4ff2e33ca2b3769-20260227T190708632",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "5863806 B",
+      "schema:identifier": "ess-dive-4ff2e33ca2b3769-20260227T190708632",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP110A4_S67_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-60769b3f2425440-20260227T190708625",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "14546932 B",
+      "schema:identifier": "ess-dive-60769b3f2425440-20260227T190708625",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_100E5_S54_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-03dd029ef8a179e-20260227T190708657",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "23996455 B",
+      "schema:identifier": "ess-dive-03dd029ef8a179e-20260227T190708657",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_30B3_S74_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1f9a75b1502f954-20260227T192855604",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "24801974 B",
+      "schema:identifier": "ess-dive-1f9a75b1502f954-20260227T192855604",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_30B3_S74_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2f17a3e20b596fc-20260227T190708652",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "14363548 B",
+      "schema:identifier": "ess-dive-2f17a3e20b596fc-20260227T190708652",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "MSI_Counts_Pos_mode.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-919abdce67aba0f-20260928T152709800",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "472173 B",
+      "schema:identifier": "ess-dive-919abdce67aba0f-20260928T152709800",
+      "schema:description": "Metadata file with FTICR-MS counts (postive mode) of identified metabolites in 3 anatomic layers for fine roots",
+      "cdif:headerRowCount": 2,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "2"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#formula"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#adduct"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#ion"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#mz"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#msm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#fdr"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#moleculeNames"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epidermis"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vascular"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#cortex"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epidermis"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vascular"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#cortex"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epidermis"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vascular"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epidermis"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vascular"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#cortex"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 18,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#epidermis"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 19,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#vascular"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 20,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/first_molecules"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 21,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#KEGG_ID"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 22,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/InChIKey"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 23,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Kingdom"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 24,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Superclass"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 25,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 26,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Subclass"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 27,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Parent%20Level%201"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 28,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Parent%20Level%202"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 29,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Parent%20Level%203"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N6_110F5_S53_L001_R1_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2569a22c52cf388-20260227T190708663",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "11901541 B",
+      "schema:identifier": "ess-dive-2569a22c52cf388-20260227T190708663",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Rhizo_N5_302A3_S75_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-37b6c510d1d2611-20260227T190708649",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "29406910 B",
+      "schema:identifier": "ess-dive-37b6c510d1d2611-20260227T190708649",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "Raw_Data_Pre_Extracted_Root_GCMS.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-7d0a6bee7e6e66f-20260928T163500236",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "7364 B",
+      "schema:identifier": "ess-dive-7d0a6bee7e6e66f-20260928T163500236",
+      "schema:description": "Metadata file with GCMS peak area measurement of identified metabolites in root extracts",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Metabolite"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Shallow_3"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Deep_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N3_Deep_3"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N4_Deep_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Deep_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N5_Deep_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N6_Shallow_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#N6_Shallow_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N6_Deep"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "DP30B1_S90_L001_R2_001_fastq.gz",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a6736cee66fd552-20260227T190708617",
+      "schema:encodingFormat": [
+        "application/x-gzip"
+      ],
+      "schema:contentSize": "24280750 B",
+      "schema:identifier": "ess-dive-a6736cee66fd552-20260227T190708617",
+      "schema:description": "Raw sequencing data file for bulk and rhizosphere soils"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "Raw_LC_MS_Root_Exudate.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f1935dcede6011a-20261126T221304792",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "8343 B",
+      "schema:identifier": "ess-dive-f1935dcede6011a-20261126T221304792",
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#m%2Fz"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#RT_minute"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Standardized%20name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Super%20class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Main%20class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sub%20class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Formula"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Annotation%20MW"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Reference%20Ion"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N3-Shallow"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N3-Deep"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N4-Shallow"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N4-Deep"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N6-Shallow"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N6-Deep"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "Raw_LCMS_Soil_Extract_Metabolites.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-aa0ce1ded082a43-20261126T221413364",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "52987 B",
+      "schema:identifier": "ess-dive-aa0ce1ded082a43-20261126T221413364",
+      "schema:description": "Metadata file with LCMS peak area measurement of identified metabolites in soil extracts",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#m%2Fz"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#RT_minute"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Name"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Standardized"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Superclass"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Main%20class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Sub%20class"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Formula"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Annotation%20MW"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Annot.%20DeltaMass_ppm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#Reference%20Ion"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N3-120cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N3-30cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N3-80cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 14,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N4-120cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 15,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N4-90cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 16,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N4-30cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 17,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N5-120cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 18,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N5-30cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 19,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N5-120cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 20,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N6-110cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 21,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N6-90cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 22,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N6-30cm"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 23,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/N5-150cm.PrinstineShale"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 24,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/PBlank_1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 25,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Pblank_2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 26,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Soils_PooledR1"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 27,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Soils_PooledR2"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 28,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/Soils_PooledR3"
+          }
+        }
+      ]
+    }
+  ],
+  "schema:variableMeasured": [
+    {
+      "@id": "#file_name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "file_name",
+      "schema:description": "Name of the files in the dataset/data package.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#file_description",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "file_description",
+      "schema:description": "A brief description of the files in the dataset/data package.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#standard",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "standard",
+      "schema:description": "Standard applied to the data file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#column_or_row_name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "column_or_row_name",
+      "schema:description": "Column or row name contained within a file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#unit",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "unit",
+      "schema:description": "Unit of column or row name within file.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#definition",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "definition",
+      "schema:description": "Definition of column or row name.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#data_type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "data_type",
+      "schema:description": "Type of data that the column or row contains.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#formula",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "formula",
+      "schema:description": "Molecular formula of the detected metabolite feature.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#adduct",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "adduct",
+      "schema:description": "Ion adduct detected by mass spectrometry.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#mz",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "mz",
+      "schema:description": "Mass-to-charge ratio of the detected ion.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#msm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "msm",
+      "schema:description": "Metabolite identification score from mass spectral matching or annotation confidence.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#fdr",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "fdr",
+      "schema:description": "False discovery rate associated with metabolite identification or statistical testing.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#moleculeNames",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "moleculeNames",
+      "schema:description": "Annotated name(s) of the detected metabolite corresponding to the measured feature.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#KEGG_ID",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "KEGG_ID",
+      "schema:description": "Kyoto Encyclopedia of Genes and Genomes (KEGG) identifier associated with the metabolite.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#cortex",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "cortex",
+      "schema:description": "Relative metabolite signal intensity detected in the cortex tissue.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#epider",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "epider",
+      "schema:description": "Relative metabolite signal intensity detected in the epidermis tissue.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#vasc",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "vasc",
+      "schema:description": "Relative metabolite signal intensity detected in the vascular tissue.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#epid",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "epid",
+      "schema:description": "Relative metabolite signal intensity detected in the epidermis tissue.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#InCHIKey",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "InCHIKey",
+      "schema:description": "Unique hashed chemical identifier derived from the InChI representation of the molecule.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Kingdom",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Kingdom",
+      "schema:description": "Top-level chemical classification from ClassyFire.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Superclass",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Superclass",
+      "schema:description": "High-level chemical class assigned by ClassyFire.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Class",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Class",
+      "schema:description": "Intermediate chemical classification assigned by ClassyFire.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Subclass",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Subclass",
+      "schema:description": "Detailed chemical subclass assigned by ClassyFire.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#ion",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "ion",
+      "schema:description": "Ionization state or detected ion species in the mass spectrometer.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#epidermis",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "epidermis",
+      "schema:description": "Relative metabolite signal intensity detected in the epidermis tissue.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#vascular",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "vascular",
+      "schema:description": "Relative metabolite signal intensity detected in the vascular tissue.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Parent%20Level%201",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Parent Level 1",
+      "schema:description": "Broad metabolite grouping category used for pathway or chemical classification.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Parent%20Level%202",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Parent Level 2",
+      "schema:description": "Broad metabolite grouping category used for pathway or chemical classification.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Parent%20Level%203",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Parent Level 3",
+      "schema:description": "Broad metabolite grouping category used for pathway or chemical classification.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Metabolite",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Metabolite",
+      "schema:description": "Annotated name(s) of the detected metabolite corresponding to the measured feature.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#N3_Shallow_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_Shallow_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N3 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_Shallow_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_Shallow_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N3 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_Shallow_3",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_Shallow_3",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N3 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_Deep_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_Deep_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N3 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_Deep_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_Deep_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N3 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_Deep_3",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_Deep_3",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N3 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N4_Shallow_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4_Shallow_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N4 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N4_Shallow_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4_Shallow_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N4 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N4_Deep_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4_Deep_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N4 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N4_Deep_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4_Deep_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N4 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N5_Shallow_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5_Shallow_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N5 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N5_Shallow_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5_Shallow_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N5 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N5_Deep_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5_Deep_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N5 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N5_Deep_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5_Deep_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N5 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N6_Shallow_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6_Shallow_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N6 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N6_Shallow_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6_Shallow_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N6 shallow root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N6_Deep_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6_Deep_1",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N6 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N6_Deep_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6_Deep_2",
+      "schema:description": "Relative metabolite signal intensity measured in shallow soil sample replicate from plant N6 deep root extract.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#m%2Fz",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "m/z",
+      "schema:description": "Mass-to-charge ratio of the detected metabolite ion.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#RT_minute",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "RT_minute",
+      "schema:description": "Chromatographic retention time of the detected metabolite feature.",
+      "schema:unitText": "minutes",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Name",
+      "schema:description": "Metabolite annotation assigned to the detected feature.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Tags",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Tags",
+      "schema:description": "Annotation tags describing metabolite identification confidence or classification.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Standardized%20name",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Standardized name",
+      "schema:description": "Harmonized metabolite name used for consistent annotation across databases.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Super%20class",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Super class",
+      "schema:description": "High-level chemical classification of the metabolite according to ClassyFire.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Main%20class",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Main class",
+      "schema:description": "Intermediate chemical classification of the metabolite.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Sub%20class",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sub class",
+      "schema:description": "Detailed chemical subclass assigned to the metabolite.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Formula",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Formula",
+      "schema:description": "Molecular formula of the annotated metabolite.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Annotation%20MW",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Annotation MW",
+      "schema:description": "Molecular weight of the annotated metabolite.",
+      "schema:unitText": "Da",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Reference%20Ion",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Reference Ion",
+      "schema:description": "Reference mass-to-charge ratio used for metabolite annotation.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#N2_RR110",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N2_RR110",
+      "schema:description": "Relative metabolite signal intensity measured in reference sample N2 deep exudate.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_S_BRE30_RR",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_S_BRE30_RR",
+      "schema:description": "Relative metabolite signal intensity measured in reference sample N3 shallow root exudate.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_S_RE15_RR",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_S_RE15_RR",
+      "schema:description": "Relative metabolite signal intensity measured in reference sample N3 shallow root exudate.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N3_BRE150_RR",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3_BRE150_RR",
+      "schema:description": "Relative metabolite signal intensity measured in reference sample N3 deep root exudate.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N4_RE080_RH_RR",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4_RE080_RH_RR",
+      "schema:description": "Relative metabolite signal intensity measured in reference sample N4 deep root exudate.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Sample_ID",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sample_ID",
+      "schema:description": "Identifier assigned to each collected sample.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#IGSN",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "IGSN",
+      "schema:description": "International Geo Sample Number (IGSN) assigned to the sample.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Sample_Type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sample_Type",
+      "schema:description": "Type of sample collected (e.g., soil, rock, or root exudate etc).",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Start_Date",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Start_Date",
+      "schema:description": "Date when sampling or measurement began.",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#End_Date",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "End_Date",
+      "schema:description": "Date when sampling or measurement ended.",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#Location",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Location",
+      "schema:description": "Sampling site name or location description.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Elevation_m",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Elevation_m",
+      "schema:description": "Elevation of the sampling location above sea level.",
+      "schema:unitText": "meters",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Latitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Latitude",
+      "schema:description": "Latitude of the sampling location.",
+      "schema:unitText": "decimal degrees",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Longtitude",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Longtitude",
+      "schema:description": "Longitude of the sampling location.",
+      "schema:unitText": "decimal degrees",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Depth",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Depth",
+      "schema:description": "Sampling depth below the soil surface.",
+      "schema:unitText": "cm",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Sample_extraction",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sample_extraction",
+      "schema:description": "Chemical extraction method used for elemental or nutrient analysis.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#Na_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Na_ppb",
+      "schema:description": "Concentration of sodium measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Mg_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Mg_ppb",
+      "schema:description": "Concentration of magnesium measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Al_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Al_ppb",
+      "schema:description": "Concentration of aluminum measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Si_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Si_ppb",
+      "schema:description": "Concentration of silicon measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#P_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "P_ppb",
+      "schema:description": "Concentration of phosphorus measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#K_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "K_ppb",
+      "schema:description": "Concentration of potassium measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Ca_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Ca_ppb",
+      "schema:description": "Concentration of calcium measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Mn_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Mn_ppb",
+      "schema:description": "Concentration of manganese measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Fe_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Fe_ppb",
+      "schema:description": "Concentration of iron measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Sr_ppb",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Sr_ppb",
+      "schema:description": "Concentration of strontium measured in the extracted pool per gram soil.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#C_percent",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "C_percent",
+      "schema:description": "Total organic carbon content of the sample.",
+      "schema:unitText": "%",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#C_STD_Error",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "C_STD_Error",
+      "schema:description": "Standard error associated within sample replicates.",
+      "schema:unitText": "%",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#N_percent",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N_percent",
+      "schema:description": "Total nitrogen content of the sample.",
+      "schema:unitText": "%",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Ammonia_ppm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Ammonia_ppm",
+      "schema:description": "Concentration of ammonium.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Ammonia_STD_Error",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Ammonia_STD_Error",
+      "schema:description": "Standard error associated within sample replicates.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Nitrate_ppm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Nitrate_ppm",
+      "schema:description": "Concentration of nitrate.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Nitrate_STD_Error",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Nitrate_STD_Error",
+      "schema:description": "Standard error associated within sample replicates.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Bray-P_ppm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Bray-P_ppm",
+      "schema:description": "Concentration of extracted phosphorus using Bray-1 methods.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#Bray-P_STD_Error",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Bray-P_STD_Error",
+      "schema:description": "Standard error associated within sample replicates.",
+      "schema:unitText": "ppb",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#undocumented/C_STD_Error_percent",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "C_STD_Error_percent"
+    },
+    {
+      "@id": "#undocumented/Nitrate_STD_Error_ppm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Nitrate_STD_Error_ppm"
+    },
+    {
+      "@id": "#undocumented/Bray-P_STD_Error_ppm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Bray-P_STD_Error_ppm"
+    },
+    {
+      "@id": "#undocumented/Note",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Note"
+    },
+    {
+      "@id": "#undocumented/header_rows",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "header_rows"
+    },
+    {
+      "@id": "#undocumented/column_or_row_name_position",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "column_or_row_name_position"
+    },
+    {
+      "@id": "#undocumented/first_molecules",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "first_molecules"
+    },
+    {
+      "@id": "#undocumented/InChIKey",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "InChIKey"
+    },
+    {
+      "@id": "#undocumented/N6_Deep",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6_Deep"
+    },
+    {
+      "@id": "#undocumented/N3-Shallow",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3-Shallow"
+    },
+    {
+      "@id": "#undocumented/N3-Deep",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3-Deep"
+    },
+    {
+      "@id": "#undocumented/N4-Shallow",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4-Shallow"
+    },
+    {
+      "@id": "#undocumented/N4-Deep",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4-Deep"
+    },
+    {
+      "@id": "#undocumented/N6-Shallow",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6-Shallow"
+    },
+    {
+      "@id": "#undocumented/N6-Deep",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6-Deep"
+    },
+    {
+      "@id": "#undocumented/Standardized",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Standardized"
+    },
+    {
+      "@id": "#undocumented/Annot.%20DeltaMass_ppm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Annot. DeltaMass_ppm"
+    },
+    {
+      "@id": "#undocumented/N3-120cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3-120cm"
+    },
+    {
+      "@id": "#undocumented/N3-30cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3-30cm"
+    },
+    {
+      "@id": "#undocumented/N3-80cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N3-80cm"
+    },
+    {
+      "@id": "#undocumented/N4-120cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4-120cm"
+    },
+    {
+      "@id": "#undocumented/N4-90cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4-90cm"
+    },
+    {
+      "@id": "#undocumented/N4-30cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N4-30cm"
+    },
+    {
+      "@id": "#undocumented/N5-120cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5-120cm"
+    },
+    {
+      "@id": "#undocumented/N5-30cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5-30cm"
+    },
+    {
+      "@id": "#undocumented/N6-110cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6-110cm"
+    },
+    {
+      "@id": "#undocumented/N6-90cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6-90cm"
+    },
+    {
+      "@id": "#undocumented/N6-30cm",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N6-30cm"
+    },
+    {
+      "@id": "#undocumented/N5-150cm.PrinstineShale",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "N5-150cm.PrinstineShale"
+    },
+    {
+      "@id": "#undocumented/PBlank_1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "PBlank_1"
+    },
+    {
+      "@id": "#undocumented/Pblank_2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Pblank_2"
+    },
+    {
+      "@id": "#undocumented/Soils_PooledR1",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Soils_PooledR1"
+    },
+    {
+      "@id": "#undocumented/Soils_PooledR2",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Soils_PooledR2"
+    },
+    {
+      "@id": "#undocumented/Soils_PooledR3",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "Soils_PooledR3"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-c1c7af0e11cbe63-20261126T221415935",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Depth-resolved sagebrush root metabolomics, rhizosphere microbial communities, and geochemistry at the East River Waters",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/3021477"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/data_description/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-c1c7af0e11cbe63-20261126T221415935",
+    "schema:dateModified": "2026-11-26"
+  }
+}

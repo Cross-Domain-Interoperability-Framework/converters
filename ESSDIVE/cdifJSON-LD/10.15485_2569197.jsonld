@@ -1,0 +1,403 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/2569197",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/2569197",
+    "schema:url": "https://doi.org/10.15485/2569197"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/2569197",
+  "schema:name": "Hydrologic Model Data for the East Fork Poplar Creek Watershed Simulated with the Advanced Terrestrial Simulator (ATS): Streamflow and Network Expansion–Contraction Dynamics",
+  "schema:description": "This dataset supports hydrologic modeling and stream network expansion–contraction analysis for the East Fork Poplar Creek (EFPC) Watershed in Tennessee. It includes a Jupyter notebook for model setup, model configuration files, simulation outputs, and derived products used to evaluate model performance and investigate stream dynamics under varying hydrologic conditions. The dataset was generated using the Watershed Workflow Python package and the Advanced Terrestrial Simulator (ATS), enabling integrated surface–subsurface hydrologic simulations using a stream-aligned mesh. Outputs include high-resolution time series of streamflow, active network length, water table depth, and related hydrologic variables. Also included are spatially explicit stream persistency indices and classifications of reaches as perennial or non-perennial. These data facilitate reproducibility and support further research on stream intermittency and variability in network extent.\n\nThe model data archive is organized in following directories:\n\n1) model_setup_inputs\n\nContains the Watershed Workflow Jupyter notebooks (accessed through any open source code editor), selected input datasets, and resulting ATS input files, including XML files (access through any open source code editor), computational mesh (.exo files can be viewed using Paraview), and meteorological forcing files (.h5 files can be accessed through h5py python package and HDFView open source software).\n\n2) model_outputs\n\nIncludes ATS simulation outputs relevant to this study. Time series of spatially integrated or averaged variables (e.g., streamflow, water table depth) are provided as CSV files. Select spatial fields (e.g., ponded depth and water table depth) are saved as pickled Python objects to reduce file size, and can be accessed through pickle package in Python. Key geometry objects from Watershed Workflow—such as the surface mesh and river tree—are also included to support analysis of streamflow persistency and expansion–contraction dynamics. These files can also be accessed through Watershed Workflow Python package.\n\n3) model_evaluation\n\nProvides observed streamflow time series and field survey-based flow regime classifications used to evaluate model performance. Jupyter notebooks for processing ATS outputs and comparing model predictions with observations to build confidence in the model prior to scientific analysis are also included.\n\n4) Q_L_relationships\n\nContains workflows for generating time series of discharge, active network length, and related hydrologic variables used in the stream network expansion–contraction analysis. Includes routines for delineating baseflow-dominated periods. For each catchment, notebooks and processed data (as pickled DataFrames accessed through Pandas Python package) are provided.\n\n5) figure_scripts\n\nProvides the Jupyter notebooks used to generate the figures presented in the paper.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Rathore, Saubhagya",
+        "schema:givenName": "Saubhagya",
+        "schema:familyName": "Rathore",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0469-2959",
+          "schema:url": "https://orcid.org/0000-0003-0469-2959"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "rathoress@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Herndon, Elizabeth",
+        "schema:givenName": "Elizabeth",
+        "schema:familyName": "Herndon",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-9194-5493",
+          "schema:url": "https://orcid.org/0000-0002-9194-5493"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "herndonem@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Gomez-Velez, Jesus",
+        "schema:givenName": "Jesus",
+        "schema:familyName": "Gomez-Velez",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-8045-5926",
+          "schema:url": "https://orcid.org/0000-0001-8045-5926"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "gomezvelezjd@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Painter, Scott",
+        "schema:givenName": "Scott",
+        "schema:familyName": "Painter",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0901-6987",
+          "schema:url": "https://orcid.org/0000-0002-0901-6987"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "paintersl@ornl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Rathore, Saubhagya",
+        "schema:givenName": "Saubhagya",
+        "schema:familyName": "Rathore",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0469-2959",
+          "schema:url": "https://orcid.org/0000-0003-0469-2959"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "rathoress@ornl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Watershed Dynamics and Evolution (WaDE) SFA",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "79a70ddf-4e6d-41b5-a343-a0bb6369d1f3"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Pierce, Eric",
+        "schema:givenName": "Eric",
+        "schema:familyName": "Pierce",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "pierceem@ornl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2025",
+  "schema:dateModified": "2026-10-28",
+  "schema:keywords": [
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER",
+    "ESS-DIVE Model Data Archiving Guidelines"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER PROCESSES/MEASUREMENTS > DISCHARGE/FLOW > PEAK FLOW"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER PROCESSES/MEASUREMENTS > DISCHARGE/FLOW > BASE FLOW"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER FEATURES > WATER TABLE > WATER TABLE DEPTH"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > FRESHWATER ECOSYSTEMS > RIVERS/STREAM > PERENNIAL STREAM/RIVER"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > FRESHWATER ECOSYSTEMS > RIVERS/STREAM > EPHEMERAL STREAM"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > FRESHWATER ECOSYSTEMS > RIVERS/STREAM > HEADWATER STREAM"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > FRESHWATER ECOSYSTEMS > RIVERS/STREAM > INTERMITTENT STREAM"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "35.925567 -84.387598 36.031096 -84.228128"
+      },
+      "schema:description": "East Fork Poplar Creek watershed in Tennessee River Basin."
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2013-10-01/2020-09-30"
+  ],
+  "schema:measurementTechnique": [
+    "Using the Watershed Workflow package, generate model input files for integrated hydrology simulation in ATS. This includes: - ATS input files - mesh - meteorological forcings (Daymet) - MODIS LAI",
+    "Run ATS-integrated hydrology simulations at daily and hourly resolution. - steady-state spinup - transient cyclic spinup - transient run (production run)",
+    "Post-process ATS outputs using Python: - generate Stream Persistency Index (SPI) - estimate active network length time series",
+    "- delineate events - separate baseflow - develop and analyze relationships between active network length and discharge for baseflow period and events."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "dcterms:bibliographicCitation": "Rathore S; Herndon E; Gomez-Velez J; Painter S (2025): Hydrologic Model Data for the East Fork Poplar Creek Watershed Simulated with the Advanced Terrestrial Simulator (ATS): Streamflow and Network Expansion–Contraction Dynamics. Watershed Dynamics and Evolution (WaDE) SFA. Dataset. doi:10.15485/2569197",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Q_L_relationships.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-73141e26c3d586f-20251023T121317645",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "5654211 B",
+      "schema:identifier": "ess-dive-73141e26c3d586f-20251023T121317645"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "model_outputs.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8cc5be94930584d-20251111T164809848571",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "18897907038 B",
+      "schema:identifier": "ess-dive-8cc5be94930584d-20251111T164809848571"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "model_data_overview.pdf",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-660a1c597c72446-20251122T100756102",
+      "schema:encodingFormat": [
+        "application/pdf"
+      ],
+      "schema:contentSize": "59069 B",
+      "schema:identifier": "ess-dive-660a1c597c72446-20251122T100756102"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "model_setup_inputs.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3f74e55e6b3961c-20251111T164858303992",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "14959682926 B",
+      "schema:identifier": "ess-dive-3f74e55e6b3961c-20251111T164858303992"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "Q_L_relationships_threshold_sensitivity.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-4cea60ec5e70060-20261028T233841093",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "4137477 B",
+      "schema:identifier": "ess-dive-4cea60ec5e70060-20261028T233841093"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "figure_scripts.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-866248b9daa4439-20261028T232351902",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "686033776 B",
+      "schema:identifier": "ess-dive-866248b9daa4439-20261028T232351902"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-db0a0ee5a648f70-20261028T233854036",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Hydrologic Model Data for the East Fork Poplar Creek Watershed Simulated with the Advanced Terrestrial Simulator (ATS): ",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/2569197"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-db0a0ee5a648f70-20261028T233854036",
+    "schema:dateModified": "2026-10-28"
+  }
+}

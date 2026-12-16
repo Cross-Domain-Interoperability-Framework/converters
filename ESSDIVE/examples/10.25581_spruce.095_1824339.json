@@ -1,0 +1,264 @@
+{
+ "id": "ess-dive-27d4da6b9be9724-20261211T215220869",
+ "viewUrl": "https://data.ess-dive.lbl.gov/view/doi:10.25581/spruce.095/1824339",
+ "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-27d4da6b9be9724-20261211T215220869",
+ "next": null,
+ "previous": "https://api.ess-dive.lbl.gov/packages/ess-dive-2522d14e554c65c-20261211T215035161",
+ "dateUploaded": "2026-12-11T21:52:22.094Z",
+ "dateModified": "2026-12-16T00:20:51.751Z",
+ "isPublic": true,
+ "citation": "Schädel C; Richardson A D; Milliman T; Nettles W R; Krassovski M B; Hanson P J (2021): SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2020. ORNL Terrestrial Ecosystem Science SFA. Dataset. doi:10.25581/spruce.095/1824339",
+ "dataset": {
+  "@context": "http://schema.org/",
+  "@type": "Dataset",
+  "@id": "doi:10.25581/spruce.095/1824339",
+  "name": "SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2020",
+  "description": [
+   "USER NOTE: This dataset has been SUPERSEDED by a later version. For most recent version, please see Richardson et al (2025 - https://doi.org/10.25581/spruce.125/2569521). The estimated transition dates between released datasets may differ slightly (in most cases, by ±3 days or less), because following standard PhenoCam processing protocols (Richardson et al. 2018), smoothing and interpolation, outlier removal, and transition date estimation are always conducted using the full data record.",
+   "This dataset consists of PhenoCam data from the SPRUCE experiment from the beginning of whole ecosystem warming (Hanson et al. 2017) in August 2015 through March 31 of 2021, with start- and end-of-season phenological transition dates derived through the end of autumn 2020.",
+   "Digital cameras, or phenocams, installed in each SPRUCE enclosure track seasonal variation in vegetation “greenness”, a proxy for vegetation phenology and associated physiological activity. Three separate regions of interest (ROIs) were defined for each camera field of view, corresponding to different vegetation types and demarcating (1) Picea trees (vegetation type EN, for evergreen needleleaf); (2) Larix trees (vegetation type DN, for deciduous needleleaf); and (3) the mixed shrub layer (vegetation type SH).",
+   "This dataset consists of three sets of data files:",
+   "(1) 3-day summary product files: One file for each camera and each ROI (i.e. vegetation type), characterizing vegetation color at a 3-day time step. Contains 35 files in comma-separate values (*.csv) format inside a compressed (*.zip) file.",
+   "(2) Transition date file: Estimates “greenness rising” (spring) and “greenness falling” (autumn) transition dates derived from the smoothed daily green chromatic coordinate (GCC) values, for each camera and each ROI (i.e. vegetation type). Contains one file in *.csv format",
+   "(3) Snow flag files: Indicate days with snow on trees or snow on ground for each experimental enclosure. Contains two files in *.csv format, one for snow on trees and one for snow on ground",
+   "This dataset consists of two sets of companion files:",
+   "(1) Accompanying HTML files show the 90th quantiles of the mean GCC plotted together with transition dates for each vegetation type and plot. Contains three files in HTML format, one for each vegetation type",
+   "(2) R files for processing Phenocam files and flags. Contains five files in R file(*.R) format and the components of the phenocamr package (Version 1.1.4) used for calculating transition dates for 2015-2020. These are contained in a compressed (*.zip) file.",
+   "Additional metadata are provided: a data dictionary and a file-level metadata file in comma-separate values (.csv) format and a user guide in PDF (*.pdf) format."
+  ],
+  "alternateName": [
+   "10.25581/spruce.095/1824339",
+   "spruce.095"
+  ],
+  "creator": [
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-2145-6210",
+    "givenName": "Christina",
+    "familyName": "Schädel",
+    "affiliation": "Northern Arizona Univ., Flagstaff, AZ (United States)",
+    "email": "christina.schaedel@nau.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-0148-6714",
+    "givenName": "Andrew D.",
+    "familyName": "Richardson",
+    "affiliation": "Northern Arizona Univ., Flagstaff, AZ (United States)",
+    "email": "Andrew.Richardson@nau.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-6234-8967",
+    "givenName": "Thomas",
+    "familyName": "Milliman",
+    "affiliation": "Univ. of New Hampshire, Durham, NH (United States)",
+    "email": "thomas.milliman@unh.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-5829-8941",
+    "givenName": "W. Robert",
+    "familyName": "Nettles",
+    "affiliation": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)",
+    "email": "nettleswr@ornl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-6166-0289",
+    "givenName": "Misha B.",
+    "familyName": "Krassovski",
+    "affiliation": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)",
+    "email": "krassovskimb@ornl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-7293-3561",
+    "givenName": "Paul J.",
+    "familyName": "Hanson",
+    "affiliation": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)",
+    "email": "hansonpj01@gmail.com"
+   }
+  ],
+  "datePublished": "2021-12-21",
+  "keywords": [
+   "SPRUCE Experiment",
+   "Spruce and Peatland Responses Under Changing Environments",
+   "vegetation phenology",
+   "spring green-up",
+   "Peatland",
+   "phenology transition dates",
+   "Marcell Experimental Forest",
+   "fall green-down",
+   "ESS-DIVE File Level Metadata Reporting Format",
+   "ESS-DIVE CSV File Formatting Guidelines Reporting Format"
+  ],
+  "variableMeasured": [
+   "phenology transition date",
+   "green chromatic coordinate"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "spatialCoverage": [
+   {
+    "@type": "Place",
+    "description": "SPRUCE Experiment Site",
+    "geo": [
+     {
+      "@type": "GeoCoordinates",
+      "name": "Northwest",
+      "latitude": 47.50656,
+      "longitude": -93.45399
+     },
+     {
+      "@type": "GeoCoordinates",
+      "name": "Southeast",
+      "latitude": 47.5047,
+      "longitude": -93.45256
+     }
+    ]
+   }
+  ],
+  "award": [
+   "DEAC0500OR22725"
+  ],
+  "funder": [
+   {
+    "@type": "Organization",
+    "@id": "http://dx.doi.org/10.13039/100006206",
+    "name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+   }
+  ],
+  "temporalCoverage": {
+   "startDate": "2015-08-24",
+   "endDate": "2021-03-31",
+   "@type": "DateTime"
+  },
+  "editor": {
+   "@type": "Person",
+   "@id": "https://orcid.org/0000-0003-2145-6210",
+   "givenName": "Christina",
+   "familyName": "Schädel",
+   "affiliation": "Northern Arizona Univ., Flagstaff, AZ (United States)",
+   "email": "christina.schaedel@nau.edu"
+  },
+  "citation": [
+   "Richardson, A.D., C. Schädel, O. Zimmerman, P.J. Giambuzzi, E.T. Cottrell, D. Watkins, T. Milliman, K. J. Pearson, M.P. Guilliams, M.B. Krassovski, and P.J. Hanson. 2025. SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2024. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.125/2569521",
+   "Richardson, AD, KJ Pearson, MP Guilliams, C Schädel, O Zimmerman, JM Warren, and PJ Hanson. 2024. SPRUCE Ground Observations of Phenology in Experimental Plots, 2023. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.116/2377637",
+   "Richardson, A.D., K. J. Pearson, C. Schädel, J. Blais, J.M. Warren, and P. J. Hanson. 2023. SPRUCE Ground Observations of Phenology in Experimental Plots, 2022. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.107/1996808",
+   "Schädel, C., K. J. Pearson, A. D. Richardson, J.M. Warren, and P. J. Hanson. 2022 SPRUCE Ground Observations of Phenology in Experimental Plots 2021. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.099/1874936.",
+   "Schädel, C., K. J. Pearson, A. D. Richardson, J.M. Warren, and P. J. Hanson. 2021 SPRUCE Ground Observations of Phenology in Experimental Plots 2020.ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.094/1824175.",
+   "Schädel, C., K. J. Pearson, W. R. Nettles, A.D. Richardson, and P. J. Hanson. 2020. SPRUCE Ground Observations of Phenology in Experimental Plots, 2019. Oak Ridge National Laboratory, TES SFA, U. S. Department of Energy, Oak Ridge, Tennessee, U.S.A. https://doi.org/10.25581/spruce.087/1693415.",
+   "Schädel, C., W.R. Nettles, R.R. Heiderman, K.J. Pearson, A.D. Richardson, and P.J. Hanson. 2019. SPRUCE Ground Observations of Phenology in Experimental Plots 2018. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.073/1557731.",
+   "Richardson, A.D., J.M. Latimer, W.R. Nettles, R.R. Heiderman, J.M. Warren, and P.J. Hanson. 2018. SPRUCE Ground Observations of Phenology in Experimental Plots, 2016-2017. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.3334/CDIAC/spruce.044.",
+   "Pearson K.J., M.P. Guilliams, R.R. Heiderman, W.R. Nettles, T.A. Ontl, J.M. Latimer, A.D. Richardson & P.J. Hanson. 2023. SPRUCE Manual Phenology Observations and Photographs Beginning in 2011. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.054/1444106",
+   "Krassovski, MB, PJ Hanson, JS Riggs, LA Hook, and WR Nettles. 2015. SPRUCE S1-Bog and Experimental Plot Phenology Movies, Marcell Experimental Forest, Minnesota, 2010-2025. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.3334/CDIAC/spruce.011",
+   "Hanson, P.J., J.S. Riggs, W.R. Nettles, J.R. Phillips, M.B. Krassovski, L.A. Hook, L. Gu, A.D. Richardson, D.M. Aubrecht, D.M. Ricciuto, J.M. Warren, and C. Barbier. 2017. Attaining whole-ecosystem warming using air and deep-soil heating methods with an elevated CO2 atmosphere. Biogeosciences 14:861–883. https://doi.org/10.5194/bg-2016-449.",
+   "Richardson, A.D., K. Hufkens, T. Milliman, D.M. Aubrecht, M. Chen, J.M. Gray, M.R. Johnston, T.F. Keenan, S.T. Klosterman, M. Kosmala, E.K. Melaas, M.A. Friedl, and S. Frolking. 2018a. Tracking vegetation phenology across diverse North American biomes using PhenoCam imagery. Scientific Data 5:180028. https://doi.org/10.1038/sdata.2018.28",
+   "Richardson, A.D., K. Hufkens, T. Milliman, D.M. Aubrecht, M.E. Furze, B. Seyednasrollah, M.B. Krassovski, J.M. Latimer, W.R. Nettles, R.R. Heiderman, J.M. Warren, and P.J. Hanson. 2018b. Ecosystem warming extends active season but heightens cold temperature vulnerability. Nature, vol 560, pp 368–371. https://doi.org/10.1038/s41586-018-0399-1.",
+   "Richardson, A.D., B.H. Braswell, D.Y. Hollinger, J.P. Jenkins, and S.V. Ollinger. 2009. Near- surface remote sensing of spatial and temporal variation in canopy phenology. Ecological Applications 19:1417–1428. https://doi.org/10.1038/s41586-018-0399-1.",
+   "Richardson, A.D., J.P. Jenkins, B.H. Braswell, D.Y. Hollinger, S.V. Ollinger, and M.L. Smith. 2007. Use of digital webcam images to track spring green-up in a deciduous broadleaf forest. Oecologia 152:323–334. http://www.jstor.org/stable/40210900.",
+   "Sonnentag, O., K. Hufkens, C. Teshera-Sterne, A.M. Young, M. Friedl, B.H. Braswell, T. Milliman, J. O’Keefe, and A.D. Richardson. 2012. Digital repeat photography for phenological research in forest ecosystems. Agricultural and Forest Meteorology 152:159–177. https://doi.org/10.1016/j.agrformet.2011.09.009."
+  ],
+  "provider": {
+   "@type": "Organization",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ess-dive",
+    "value": "1e6d50d3-9532-43fb-a63f-bdcb4350bf0c"
+   },
+   "name": "ORNL Terrestrial Ecosystem Science SFA",
+   "member": {
+    "@type": "Person",
+    "givenName": "Melanie",
+    "familyName": "Mayes",
+    "jobTitle": "Principal Investigator",
+    "affiliation": "Oak Ridge National Laboratory",
+    "email": "mayesma@ornl.gov"
+   }
+  },
+  "measurementTechnique": [
+   "Study Site\nObservations occurred at The Oak Ridge National Laboratory’s SPRUCE (Spruce and Peatland Responses Under Changing Environments) project (Hanson et al., 2017) at S1 bog at the U.S. Forest Service’s Marcell Experimental Forest, in Minnesota, USA (47°30.476’ N; 93°27.162’ W). SPRUCE is an ecosystem-scale study that warms the vegetation and peatland soil profile to a depth of 2 m within 12.8-m diameter open-top enclosures. The peat was heated first at – 2 m for a period of 1 year starting in summer 2014 (deep peat heating phase), then heating of the overlying air began in August 2015 starting the whole ecosystem warming phase of the experiment. The historic climate at the site is subhumid continental: mean annual temperature is 4°C, mean annual precipitation is 750 mm, and extreme temperatures range from –38 °C to +30 °C.\nCanopy vegetation at SPRUCE is dominated by the tree species Picea mariana (Mill.) B.S.P. (Britton, Sterns & Poggenb) (black spruce), with additional contributions from Larix laricina (Du Roi) K. Koch (eastern tamarack or larch). The SPRUCE understory is dominated by the evergreen shrubs Rhododendron groenlandicum (Oeder) Kron & Judd (Labrador tea) and Chamaedaphne calyculata (L.) Moench. (leatherleaf),and is underlain by a bryophyte layer dominated by Sphagnum spp. moss. Other common plant species include the evergreen shrub Kalmia polifolia Wangenh. (bog laurel), the deciduous shrub Vaccinium angustifolium Aiton 1789 not Benth. 1840 (lowbush blueberry), the sedge Eriophorum spp. (cottongrass), and the perennial herb Maianthemum trifolium (L.) Sloboda (false Solomon’s seal).",
+   "Methods\nDigital cameras (NetCam model SD130BN, StarDot Technologies, Buena Park, CA) were configured and installed following standard protocols of the PhenoCam network (Richardson et al. 2018a). At SPRUCE, all cameras were mounted, at a height of 6 m, in the middle of the third horizontal structural member on the south wall of each enclosure.\nCameras record sequential visible-light (red, green, blue; RGB) and visible+infrared images every 30 minutes from 4 am to 10 pm, every day of the year. The filename of every image identifies the enclosure in which the picture was recorded, as well as a date and time stamp in local standard time. Images are processed nightly, using standard PhenoCam routines (Sonnentag et al. 2012; Richardson et al. 2018a).\nWe defined three separate regions of interest (ROIs) for each camera field of view, corresponding to different vegetation types and demarcating (1) Picea trees (vegetation type EN, for evergreen needleleaf); (2) Larix trees (vegetation type DN, for deciduous needleleaf); and (3) the mixed shrub layer (vegetation type SH).\nFor each of these, we calculated the green chromatic coordinate, GCC, which is a simple color- based vegetation index which has been shown in numerous studies to be a reliable metric for characterizing the seasonal trajectory of vegetation color and activity (Richardson et al. 2007, 2009, Sonnentag et al. 2012):\nGCC = GDN / (RDN+GDN+BDN); where GDN is the green digital number (camera color channel), RDN is the red digital number, and BDN is the blue digital number.\nBecause snow might obscure the vegetation of interest, for each day from late August 2015 through the end of March 2021, the mid-day image from each camera has been inspected for the presence of snow. Images were flagged in which there was (1) snow on the ground; or (2) snow on trees (see snow flag files for details). All days on which the camera’s view of the vegetation of interest was potentially snow-contaminated were excluded from further processing. For the shrub layer, this meant eliminating images from days with snow on the ground; for Picea and Larix, this meant eliminating images from days with snow on trees.\nFinally, we used a loess (Local Polynomial Regression) fit to determine the summertime maxima and dormant-season minima and thus to define the seasonal GCC amplitude. From this we were then able to identify dates at which 10%, 25% and 50% of the seasonal amplitude were reached in autumn (senescent or “green-down” phase) and spring (onset or “green-up” phase). Uncertainties on these dates were then derived based on the uncertainty around the smoothing spline. Full processing details are provided in the Data Descriptor for the PhenoCam Dataset V1.0 (Richardson et al. 2018a).\nFor calculating transition dates for 2015-2020, we used the R package ‘phenocamr’, Version 1.1.4 (provided in a zip-file). We used the function process_phenocam() to calculate phenophases (transition dates). The following settings were used:\nprocess_phenocam(file, truncate = 2021, expand = TRUE, out_dir = \"data/output\", phenophase = TRUE, penalty = 0.1, mat = 15, span = x)\nFor the 2015-2020 dataset, we set the span based on re-scaling the typical span that was deemed optimal for a given plant functional type, scaled according to the length of the time series. In this way, the degree of smoothing is consistent across different enclosures and time series of varying lengths.\nSpan calculation for ROIs and different vegetation types at the SPRUCE site is calculated as x=91/#rows for the plant functional type EN, x=55/#rows for the plant functional types DN, and SH; #rows being the number of rows in the 3-day summary product timeseries for each ROI. The longer a timeseries the more rows available and the smaller span.\nThe R code for snow flagging and calculation of transition dates is provided as companion files.\nNotes to 2015-2020 transition dates:\nTransition dates in 2016 and 2017 for EN and the +9 plots (plot 10 and plot 17) show a delayed green-up date compared to 2015, 2018, and 2019, this is an artifact of the frost damage from 2016, for details see Richardson et al. 2018b. Rising transition dates in 2016 and 2017 for EN and the +9 plots were removed in the Phenology_TransitionDates_3day_2015_2020.csv file. False falling transition date in the 2016 for EN in T9P17 was removed in the Phenology_TransitionDates_3day_2015_2020.csv file.",
+   "Dataset Version History\nRelease Date | Release Notes | Data Range\n2026-11-10 | Fourth Public Release. Updated the user guide to reference the most recent version of the SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery dataset, updated the abstract, added a data dictionary, added a file-level metadata file, and made minor edits to the user guide. The two time-lapse phenology movies were removed from this dataset. They are available in Krassovski et al. (2015). No data files have been altered. | 2015-08-24 to 2021-03-31\n2023-08-30 | Third Public Release. Updated the user guide to reference the most recent version of the SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery dataset. No data files have been altered. | 2015-08-24 to 2021-03-31\n2022-07-26 | Second Public Release. Updated the user guide to reference the most recent version of the SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery dataset. No data files have been altered. | 2015-08-24 to 2021-03-31\n2021-12-21 | Initial Public Release. Initial release of data files. | 2015-08-24 to 2021-03-31"
+  ],
+  "distribution": [
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-280c74e979e5be1-20261125T162723618",
+    "encodingFormat": "text/html",
+    "identifier": "ess-dive-280c74e979e5be1-20261125T162723618",
+    "name": "20210916_smoothing_lines_transition_dates_SH.html",
+    "contentSize": 6017.1396484375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e0c40a1801419ca-20261125T162723613",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-e0c40a1801419ca-20261125T162723613",
+    "name": "2015_20210331_Spruce_Snow_On_Trees_Flags.csv",
+    "contentSize": 71.73046875
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-434842887097792-20261125T162723615",
+    "encodingFormat": "text/html",
+    "identifier": "ess-dive-434842887097792-20261125T162723615",
+    "name": "20210916_smoothing_lines_transition_dates_DN.html",
+    "contentSize": 5984.552734375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-341fb8ca41bccf1-20261207T173031449",
+    "encodingFormat": "application/pdf",
+    "identifier": "ess-dive-341fb8ca41bccf1-20261207T173031449",
+    "name": "SPRUCE_Vegetation_Phenology_in_Experimental_Plots_from_Phenocam_Imagery_2015_2020_20261110.pdf",
+    "contentSize": 1199.896484375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e525a6bee518a62-20261207T173031451",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-e525a6bee518a62-20261207T173031451",
+    "name": "SPRUCE_Phenology_2020_dd.csv",
+    "contentSize": 8.78125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5e07c38ef83e450-20261211T215213776",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-5e07c38ef83e450-20261211T215213776",
+    "name": "SPRUCE_Vegetation_Phenology_in_Experimental_Plots_from_Phenocam_Imagery_2015_2020_20261110_flmd.csv",
+    "contentSize": 9.8017578125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f8d4ed0a480af44-20261125T162723606",
+    "encodingFormat": "application/zip",
+    "identifier": "ess-dive-f8d4ed0a480af44-20261125T162723606",
+    "name": "3_Day_Summary_Product_files_2015_2020.zip",
+    "contentSize": 3936.9267578125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b1102b35e5ca713-20261125T162723616",
+    "encodingFormat": "text/html",
+    "identifier": "ess-dive-b1102b35e5ca713-20261125T162723616",
+    "name": "20210916_smoothing_lines_transition_dates_EN.html",
+    "contentSize": 6055.0302734375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a2c4ed4bf5fe228-20261125T162723620",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-a2c4ed4bf5fe228-20261125T162723620",
+    "name": "Phenology_TransitionDates_3day_2015_2020.csv",
+    "contentSize": 16.0400390625
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b52f18090fbd0cd-20261125T162723622",
+    "encodingFormat": "application/zip",
+    "identifier": "ess-dive-b52f18090fbd0cd-20261125T162723622",
+    "name": "R_files.zip",
+    "contentSize": 170.5205078125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d787c8414881173-20261125T162723611",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-d787c8414881173-20261125T162723611",
+    "name": "2015_20210331_Spruce_Snow_On_Ground_Flags.csv",
+    "contentSize": 71.73046875
+   }
+  ]
+ }
+}

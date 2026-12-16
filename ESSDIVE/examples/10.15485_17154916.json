@@ -1,0 +1,242 @@
+{
+ "id": "ess-dive-0e1fd212fee225f-20261014T194645495",
+ "viewUrl": "https://data.ess-dive.lbl.gov/view/doi:10.15485/17154916",
+ "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-0e1fd212fee225f-20261014T194645495",
+ "next": null,
+ "previous": "https://api.ess-dive.lbl.gov/packages/ess-dive-0e1fd212fee225f-20261014T194225769",
+ "dateUploaded": "2026-10-14T19:46:46.643Z",
+ "dateModified": "2026-10-17T07:00:17.448Z",
+ "isPublic": true,
+ "citation": "Mukherjee N; Gao B; Coon E T; Shuai P; Hill D S; Neilson B T; Cory R M; Kling G W; Chen J; Cardenas M B (2026): Model Inputs, Outputs, and Scripts for Advanced Terrestrial Simulator (ATS) Simulations of Summer Rainfall Variability Effects on Supra-Permafrost Thermal Hydrology, Imnavait Creek Hillslope, North Slope, Alaska (Forcing Derived from 1981–2020).. Dynamics of Interconnected Surface- Subsurface Flow and Reactive Transport Processes Across the Hillslope-Riparian Zone-River Corridor Continuum of Cold, High-Latitude Watersheds. Dataset. doi:10.15485/17154916",
+ "dataset": {
+  "@context": "http://schema.org/",
+  "@type": "Dataset",
+  "@id": "doi:10.15485/17154916",
+  "name": "Model Inputs, Outputs, and Scripts for Advanced Terrestrial Simulator (ATS) Simulations of Summer Rainfall Variability Effects on Supra-Permafrost Thermal Hydrology, Imnavait Creek Hillslope, North Slope, Alaska (Forcing Derived from 1981–2020).",
+  "description": [
+   "This data package contains the reproducible model input files, some model output files, and scripts for the simulations in Mukherjee et al. (submitted to Water Resources Research), \"The Effects of Precipitation Variability on Supra-Permafrost Thermal Hydrology: Flashy Hillslopes with More Outflow.\" The simulations represent a 109 m long, 40 m deep two-dimensional hillslope-to-riparian transect at Imnavait Creek, North Slope, Alaska, USA (approximately 68.62° N, 149.30° W). They were simulated with the Advanced Terrestrial Simulator (ATS), a process-based model that couples surface and subsurface water flow, heat transport, freezing and thawing, and snow processes. The meteorological forcing is the day-of-year mean of daily outputs from the 1981–2020 SnowModel dataset of NASA's Arctic-Boreal Vulnerability Experiment (ABoVE), distributed by the Oak Ridge National Laboratory Distributed Active Archive Center (ORNL DAAC). Daily summer rainfall was replaced with synthetic series drawn from lognormal distributions. These cover nine levels of rainfall variability (lognormal shape parameter σ = 0.58 to 2.38, labelled σ1–σ9), all with the same seasonal rain total. Each variability level has 12 one-year thaw-season realizations, for 27 transect simulations in total. The package also includes the one-dimensional column simulations used to set up the initial conditions.",
+   "The package contains the following file types:",
+   "(1) ATS input files in Extensible Markup Language (.xml) format, one per simulation.",
+   "(2) Computational meshes in Exodus II (.exo) format.",
+   "(3) Meteorological forcing, initial-condition, checkpoint (restart), and trimmed visualization files in Hierarchical Data Format version 5 (.h5).",
+   "(4) Daily domain-averaged or domain-integrated model observations in comma-separated text files (.dat).",
+   "(5) The Imnavait Creek weir discharge record (1985–2017) used to define the summer season (.csv).",
+   "(6) Python scripts (.py) that generate the meshes, forcing, and initial conditions, and that trim the visualization output.",
+   "(7) A Jupyter notebook (.ipynb) that regenerates the data panels of the manuscript figures.",
+   "(8) A README file (.md), a file-level metadata file (flmd.csv), and a data dictionary (dd.csv).",
+   "The .dat, .csv, .md, and .xml files can be read with any text editor. The .h5 files can be read with any HDF5 reader, for example the Python package h5py or HDFView. The .exo meshes can be read with ParaView or the Sandia Engineering Analysis Code Access System (SEACAS) exodus library. To reproduce the simulations you need ATS version 1.6-dev (commit 414f81aa, https://github.com/amanzi/ats). The scripts and notebook require Python 3.10 or later with numpy, pandas, scipy, matplotlib, seaborn, and h5py, plus the ats_xdmf and meshing_ats modules distributed with the ATS source code."
+  ],
+  "creator": [
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-0517-6879",
+    "givenName": "Neelarun",
+    "familyName": "Mukherjee",
+    "affiliation": "University of Texas at Austin",
+    "email": "neelarun@utexas.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-5405-423X",
+    "givenName": "Bo",
+    "familyName": "Gao",
+    "affiliation": "Oak Ridge National Laboratory",
+    "email": "gaob@ornl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-8124-9622",
+    "givenName": "Ethan T.",
+    "familyName": "Coon",
+    "affiliation": "Oak Ridge National Laboratory",
+    "email": "coonet@ornl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-2511-9828",
+    "givenName": "Pin",
+    "familyName": "Shuai",
+    "affiliation": "Utah State University",
+    "email": "pin.shuai@usu.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0007-5155-4299",
+    "givenName": "Devon S.",
+    "familyName": "Hill",
+    "affiliation": "Utah State University",
+    "email": "devon.hill@usu.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-8829-5082",
+    "givenName": "Bethany T.",
+    "familyName": "Neilson",
+    "affiliation": "Utah State University",
+    "email": "bethany.neilson@usu.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-9867-7084",
+    "givenName": "Rose M.",
+    "familyName": "Cory",
+    "affiliation": "University of Michigan",
+    "email": "rmcory@umich.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-6349-8227",
+    "givenName": "George W.",
+    "familyName": "Kling",
+    "affiliation": "University of Michigan",
+    "email": "gwk@umich.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-8493-6938",
+    "givenName": "Jingyi",
+    "familyName": "Chen",
+    "affiliation": "University of Texas at Austin",
+    "email": "jingyi.ann.chen@utexas.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-6270-3105",
+    "givenName": "M. Bayani",
+    "familyName": "Cardenas",
+    "affiliation": "University of Texas at Austin",
+    "email": "cardenas@jsg.utexas.edu"
+   }
+  ],
+  "datePublished": "2026",
+  "keywords": [
+   "EARTH SCIENCE > LAND SURFACE > FROZEN GROUND",
+   "EARTH SCIENCE > CLIMATE INDICATORS > CLIMATE FEEDBACKS",
+   "EARTH SCIENCE > CRYOSPHERE > FROZEN GROUND",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SNOW/ICE",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER",
+   "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION",
+   "EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS",
+   "Advanced Terrestrial Simulator (ATS)",
+   "precipitation variability",
+   "Imnavait Creek"
+  ],
+  "variableMeasured": [
+   "EARTH SCIENCE > AGRICULTURE > SOILS > PERMAFROST",
+   "EARTH SCIENCE > LAND SURFACE > SOILS > SOIL MOISTURE/WATER CONTENT",
+   "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > TOTAL SURFACE PRECIPITATION RATE",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER PROCESSES/MEASUREMENTS > TOTAL SURFACE WATER",
+   "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > SNOW WATER EQUIVALENT",
+   "EARTH SCIENCE > CLIMATE INDICATORS > CRYOSPHERIC INDICATORS > SNOW DEPTH",
+   "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > SNOW DEPTH",
+   "EARTH SCIENCE > CRYOSPHERE > SNOW/ICE > SNOW DENSITY",
+   "EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR PROCESSES > EVAPOTRANSPIRATION",
+   "EARTH SCIENCE > CLIMATE INDICATORS > TERRESTRIAL HYDROSPHERE INDICATORS > FRESHWATER RUNOFF",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER > SURFACE WATER PROCESSES/MEASUREMENTS > RUNOFF > TOTAL RUNOFF",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER PROCESSES/MEASUREMENTS > INFILTRATION > INFILTRATION AMOUNT",
+   "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > LIQUID PRECIPITATION > RAIN",
+   "EARTH SCIENCE > LAND SURFACE > SURFACE THERMAL PROPERTIES > LAND SURFACE TEMPERATURE",
+   "EARTH SCIENCE > CRYOSPHERE > FROZEN GROUND > ACTIVE LAYER",
+   "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > GROUND WATER > GROUND WATER FEATURES > WATER TABLE > WATER TABLE DEPTH"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "spatialCoverage": [
+   {
+    "@type": "Place",
+    "description": "The study transect lies on a hillslope of the Imnavait Creek watershed, in the northern foothills of the Brooks Range on Alaska's North Slope, about 10 km east of Toolik Field Station and next to the Dalton Highway. Imnavait Creek is a small, north-flowing headwater stream of the Kuparuk River. It drains a gently sloping, glacially shaped valley underlain by continuous permafrost. The landscape is covered by moist acidic tussock tundra, and shallow water tracks run down its hillslopes.",
+    "geo": [
+     {
+      "@type": "GeoCoordinates",
+      "name": "Northwest",
+      "latitude": 68.611,
+      "longitude": -149.316
+     },
+     {
+      "@type": "GeoCoordinates",
+      "name": "Southeast",
+      "latitude": 68.61,
+      "longitude": -149.314
+     }
+    ]
+   }
+  ],
+  "award": [
+   "DE-FOA-0002849"
+  ],
+  "funder": [
+   {
+    "@type": "Organization",
+    "@id": "http://dx.doi.org/10.13039/100006206",
+    "name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+   },
+   {
+    "@type": "Organization",
+    "@id": "http://dx.doi.org/10.13039/100000104",
+    "name": "National Aeronautics and Space Administration (NASA)"
+   },
+   {
+    "@type": "Organization",
+    "@id": "http://dx.doi.org/10.13039/100000001",
+    "name": "National Science Foundation (NSF)"
+   }
+  ],
+  "temporalCoverage": {
+   "startDate": "1981-01-01",
+   "endDate": "2024-12-31",
+   "@type": "DateTime"
+  },
+  "editor": {
+   "@type": "Person",
+   "@id": "https://orcid.org/0000-0002-0517-6879",
+   "givenName": "Neelarun",
+   "familyName": "Mukherjee",
+   "affiliation": "University of Texas at Austin, Jackson School of Geosciences",
+   "email": "neelarun@utexas.edu"
+  },
+  "citation": [
+   "Neelarun Mukherjee, Bo Gao, Ethan Coon, et al. The Effects of Precipitation Variability on Supra-Permafrost Thermal Hydrology: Flashy Hillslopes with More Outflow. (Under Review). Preprint: https://doi.org/10.22541/essoar.15005310/v1",
+   "Liston, G. E., Reinking, A. K., & Boleman, N. T. (2023). Daily SnowModel Outputs Covering the ABoVE Core Domain, 3-km Resolution, 1980–2020. ORNL DAAC, Oak Ridge, Tennessee, USA. https://doi.org/10.3334/ORNLDAAC/2105",
+   "Kane, D. L., Hinzman, L. D., Stuefer, S. L., et al. (2017). Hydrographic Data, Imnavait Creek Watershed, Alaska, 1985–2017. Arctic Data Center. https://doi.org/10.18739/A2N00ZS8T",
+   "Coon, E. T., Svyatsky, D., Jan, A., Kikinzon, E., Berndt, M., Atchley, A., Harp, D., Manzini, G., Shelef, E., Lipnikov, K., Garimella, R., Xu, C., Moulton, D., Karra, S., Painter, S., Jafarov, E., & Molins, S. (2019). Advanced Terrestrial Simulator [Computer software]. U.S. Department of Energy. https://doi.org/10.11578/dc.20190911.1"
+  ],
+  "provider": {
+   "@type": "Organization",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ess-dive",
+    "value": "585713b9-0199-4094-8337-9d39f9f54128"
+   },
+   "name": "Dynamics of Interconnected Surface- Subsurface Flow and Reactive Transport Processes Across the Hillslope-Riparian Zone-River Corridor Continuum of Cold, High-Latitude Watersheds",
+   "member": {
+    "@type": "Person",
+    "givenName": "Meinhard",
+    "familyName": "Cardenas",
+    "jobTitle": "principalInvestigator",
+    "affiliation": "University of Texas",
+    "email": "Cardenas@jsg.utexas.edu"
+   }
+  },
+  "measurementTechnique": [
+   "All simulations used the Advanced Terrestrial Simulator (ATS) version 1.6-dev (commit 414f81aa; https://github.com/amanzi/ats). ATS solves coupled surface and subsurface water flow and energy transport, including freezing and thawing of soil water and a surface energy balance with snow. Each ATS input file (.xml) in the inputs/ folder specifies the physics, parameters, mesh, forcing, initial conditions, and output for one simulation. All file paths in the input files are relative to that simulation's directory under runs/. A simulation is started from its run directory with: ats ../../inputs/<file>.xml.",
+   "The script scripts/gen_column_imnavait.py creates the one-dimensional column mesh (data/mesh_column_imnavait.exo). The script scripts/gen_imnavait_transect.py creates the two-dimensional hillslope-riparian transect mesh (data/mesh_transect_imnavait.exo). The transect mesh is built from a surveyed elevation profile at Imnavait Creek and divided into acrotelm (upper peat), catotelm (lower peat), and mineral soil layers.",
+   "data/forcing_daac_ABoVE_snowmodel_1981_2020.h5 contains daily meteorological variables at Imnavait Creek for 1981–2020. They were extracted from the NASA Arctic-Boreal Vulnerability Experiment (ABoVE) SnowModel dataset (Liston et al., 2023; Oak Ridge National Laboratory Distributed Active Archive Center, ORNL DAAC) and converted to ATS format. The variables are air temperature, incoming shortwave radiation, vapor pressure, wind speed, rain, and snow. The day-of-year (DOY) mean over 1981–2020 was used as a single repeating year of forcing. For the column spinup, the script scripts/smooth_met.py stacks the years, averages them by DOY, and applies a Savitzky-Golay filter (61-day window, 2nd-order polynomial). The result is data/forcing_smoothed4spinUp.h5.",
+   "The script scripts/gen_ensemble_rain_forcings.py reproduces data/synthetic_rainfall_ensemble_6yr.h5, data/synthetic_rainfall_ensemble_9yr.h5, and data/synthetic_rainfall_ensemble_4yr_new.h5 bit-for-bit. The summer season was defined from the Imnavait Creek weir discharge record (data/ImnavaitCr_Historical_Discharge_1985_2017_2018Aug6.csv; Kane et al.). It runs from the mean DOY of spring freshet (peak May discharge) to the mean DOY at which streamflow ends. A lognormal distribution was fitted to daily summer rain from the forcing file (fitted parameters μ = 0.40, σ = 1.48). This fit is the control level, σ5. Eight more levels were created by offsetting σ by ±0.4, ±0.7, ±0.8, and ±0.9 (σ1–σ9 = 0.58, 0.68, 0.78, 1.08, 1.48, 1.88, 2.18, 2.28, 2.38). For each level, daily summer rain was drawn from the lognormal distribution with a fixed random seed. Each series was then rescaled so that its mean equals the observed mean summer rain. Outside the summer season, and for every other variable, the DOY-mean forcing was kept. In the input files, run names, and forcing columns, the variability levels are indexed 0–8 (sigma0–sigma8, \"rain precipitation 0\" to \"rain precipitation 8\"). These correspond to σ1–σ9 in the manuscript.",
+   "(1) Column freeze-up (runs/run01_column_freezeup; inputs/column_freezeup_imnavait.xml). (2) Column spinup with the smoothed forcing (runs/run02_column_spinup_smoothedmet; inputs/column_spinup_imnavait_smoothedMet.xml), started from data/column_data_freezeup.h5. After each column run, scripts/column_data.py extracts a pressure and temperature profile versus depth. These profiles are data/column_data_freezeup.h5 and data/column_data_spinup_smoothedMet.h5. The latter is the initial condition for every transect run.",
+   "For each of the nine variability levels:\n- Base runs (6-year runs from the spun-up initial condition; runs/run03_transect_base_sigma{0–8}_6yr; inputs/transect_base_sigma{0–8}_6yr.xml) simulate 6 years with synthetic_rainfall_ensemble_6yr.h5. Year 1 is warm-up, and years 2–6 give realizations a–e.\n- Extra runs (3-year continuations; runs/run04_transect_extra_sigma{0–8}_3yr) restart from the base run's checkpoint_final.h5. They simulate 3 more years with years 7–9 of synthetic_rainfall_ensemble_9yr.h5, giving realizations f–h. Realizations a–h use the same random seeds at every variability level.\n- Seeds runs (4-year runs with new random seeds; runs/run05_transect_seeds_sigma{0–8}_4yr) restart from the base run's checkpoint_final.h5. They simulate 4 years with synthetic_rainfall_ensemble_4yr_new.h5, whose random seeds are unique to each variability level, giving realizations i–l.",
+   "Each run directory contains checkpoint_final.h5, an ATS restart file holding the full model state at the end of the run. Each transect run also contains observation_2D.dat, and the column spinup contains observation_columnSpinup.dat. These are daily, comma-separated time series of domain-integrated or domain-averaged quantities, such as water content, runoff, infiltration, evaporation, snow, thaw depth, and water table depth. Each column is defined in dd.csv. The base runs for σ1, σ5, and σ9 (run03_transect_base_sigma0_6yr, sigma4_6yr, sigma8_6yr) also include trimmed visualization output: ats_vis_data.h5, ats_vis_mesh.h5, ats_vis_surface_data.h5, and ats_vis_surface_mesh.h5. These hold subsurface saturation, temperature, pressure, and Darcy flux, and surface elevation, ponded depth, and rain, at simulation days 1294–1296 (output frames 1293–1295; 18–20 July of year 4). They were extracted with scripts/trim_vis_output.py. Water quantities reported in mol can be converted to m³ using 55,500 mol m⁻³.",
+   "Files not included -- The full visualization output of each transect run is not archived, because it is about 10 GB per run (2190 daily frames). Neither are intermediate checkpoints or ATS log files. All archived outputs can be regenerated by re-running the input files with the archived meshes, forcing, and initial conditions.",
+   "Figures: scripts/ICVar_Figures.ipynb reads only files in this package and regenerates the data panels of manuscript Figures 1–8 into scripts/figures/. Figure 9 is a conceptual diagram.",
+   "Acronyms.: ABoVE = Arctic-Boreal Vulnerability Experiment; ATS = Advanced Terrestrial Simulator; DOY = day of year; ESS-DIVE = Environmental System Science Data Infrastructure for a Virtual Ecosystem; HDF5 = Hierarchical Data Format version 5; NASA = National Aeronautics and Space Administration; ORNL DAAC = Oak Ridge National Laboratory Distributed Active Archive Center; SEACAS = Sandia Engineering Analysis Code Access System; SWE = snow water equivalent; XML = Extensible Markup Language."
+  ],
+  "distribution": [
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b1bacdbeae5e8c1-20261012T201905090",
+    "encodingFormat": "application/x-gzip",
+    "identifier": "ess-dive-b1bacdbeae5e8c1-20261012T201905090",
+    "name": "Imnavait_RainVariability_ICVar_v1_2_tar.gz",
+    "contentSize": 282966.923828125
+   }
+  ]
+ }
+}

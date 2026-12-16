@@ -1,0 +1,44 @@
+column_or_row_name,unit,definition,data_type,missing_value_code
+Location_Name,Free text,Name of water observation location.,text,N/A
+Date_of_Observation,YYYY-MM-DD,Date of water observation.,date,-9999
+Water_Type,N/A,"Type of water observation. Controlled list of: stream, pond, spring, and other.",text,N/A
+Latitude,decimal degrees,Latitude in decimal degrees.,numeric,-9999
+Longitude,decimal degrees,Longitude in decimal degrees.,numeric,-9999
+Horizontal_Accuracy,meters,Horizontal accuracy of latitude and longitude measurements.,numeric,-9999
+Streamflow_Presence_Absence,N/A,"Indicate whether streamflow is present or absent. Controlled list of: flow, no flow, standing water. These fields are from the StreamTracker project.",text,N/A
+Flow_Estimate,N/A,"Estimate of flow. Controlled list of: no flow, stagnant, slow to moderate, fast flow",text,N/A
+Stream_or_Ponded_Area_Width_Measurement,Numeric value,"Measurement of stream or ponded area width. Either estimated by eye or measured using iOS ""Measure"" app.",numeric,-9999
+Stream_or_Ponded_Area_Width_Measurement_Unit,Text value,Unit for measurement of stream or ponded area width.,text,N/A
+Stream_or_Ponded_Area_Depth_Measurement,Numeric value,Measurement of stream or ponded area depth. Meausured or estimated with ruler in field.,numeric,-9999
+Stream_or_Ponded_Area_Depth_Measurement_Unit,Text value,Unit for measurement of stream or ponded area depth.,text,N/A
+Canopy_Coverage_or_Other_Coverage,N/A,"Indicate whether the observed water feature has canopy coverage or other cover. Controlled list of: yes, no.",text,N/A
+Observation_of_iron_seeps,N/A,"Indicate whether iron seeps are observed. Controlled list of: yes, no.",text,N/A
+Observation_of_manganese_films,N/A,"Indicate whether manganese films are observed. Controlled list of: yes, no.",text,N/A
+Observation_of_natural_beaver_structures,N/A,"Indicate whether natural beaver structures (dams or lodges) are observed. Controlled list of: Yes, actively maintaned; Yes, abandoned; No.",text,N/A
+Stream_Present_on_Map,N/A,"Indicate whether the observed water feature is on the USGS NHD or LBNL Modeling stream maps. Controlled list of: yes, no.",text,N/A
+Other_Observations,N/A,"Provide any additional observations applicable to the water observation location, not captured in the previous fields.",text,N/A
+Notes,N/A,Provide any notes regarding the water observation location.,text,N/A
+Contact_Name,N/A,Primary contact person for the location. This could be a PI or technician responsible for answering questions regarding the location and associated instrumentation,text,N/A
+Contact_Email,N/A,Best email address for the contact (can be an individual or group email address),text,N/A
+Contact_Affiliation,N/A,Primary instittuion the contact is affiliated with,text,N/A
+Metadata_Provider_Name,N/A,Person/People who provided the location metadata. Separate names using semicolons.,text,N/A
+Location_ID,N/A,"Persistent site identifier that is unique across the East-Taylor Watershed Community Observatory. For the format AA-XXXY, where A is the drainage basin (except for Snodgrass), X is a letter and Y is a number. This site ID should be used while referring to the locations in datasets or publications about the site.",text,N/A
+Location_Name,N/A,"A location name that is more commonly used. Location names are not necessarily unique, can change over time, and should not be solely used to identify sites.",text,N/A
+Location_Alias,N/A,"An optional field to indicate other names or identifiers that have been used for the site, either before the formal site ID system was established or names used by other organizations.",text,N/A
+Location_Activity,N/A,Keyword that indicates the primary purpose of the location being established as a measurement point (e.g. Water Quality Monitoring Station). Locations are typically grouped by the Location Activity for display in maps or on the SFA portal. This field was referred to as Location Type in version 1.,text,N/A
+Location_Category,N/A,"Choices are SFA Intensive, SFA Satellite, SFA One-off Sampling, SFA Collaborator, External Datasource. SFA Intensive then refers to the locations where several measurements are made and produce data for multiple years - e.g. the sites in Pumphouse, Snodgrass regions. SFA Satellite locations are other locations where there is some regular sampling (e.g. Brush Creek Confluence), but it isn't part of a cohort of measurements. For locations that are sampled intermittently or only once, use SFA One-off sampling",text,N/A
+Measurement_Categories,N/A,"One or a combination of the following categories - Hydrogeology, Biogeochemistry, Climate, Vegetation. Multiple categories should be separated by semicolons.",text,N/A
+Years_Data_Collected,N/A,Indicate dates of research activity at the location. If the site is no longer active include an end date. Otherwise specify as Start date - Present (as of date metadata was entered)  ,text,N/A
+Research_Theme,N/A,A 5-10 word highlight for the type of scientific research conducted at the location,text,N/A
+Description,N/A,A brief description of location and the purpose of data collection there,text,N/A
+Geographic_Region,N/A,"This can be a region or subregion (or subcatchment) that the location belongs to. See Geographic Region tab and fill in appropriate code. If region is not listed, contact wfsfa-data@googlegroups.com",text,N/A
+Parent_Location_ID,N/A,"This is used to construct the location hierarchy, and should be either another location ID or a region/sub-region/plot/transect that the location is a part of. See the Geographic Region or Plots tab to fill in the appropriate parent location. If a region or plot is not listed, contact wfsfa-data@googlegroups.com",text,N/A
+Latitude,Decimal Degrees,"Coordinates for a point measurement. If the location is a plot, use the Plot tab to enter the bounding box coordinates",numeric,-9999
+Longitude,Decimal Degrees,"Coordinates for a point measurement. If the location is a plot, use the Plot tab to enter the bounding box coordinates",numeric,-9999
+Lat_Long_Measurement_Method,N/A,How the latitude/longitude coordinates were obtained indicative of measurement precision,text,N/A
+Topographical_Elevation,meters,The ground surface elevation of the location ,numeric,-9999
+Topo_Elev_Measurement_Method,N/A,"Choices are LIDAR, USGS DEM. When locations are within the LIDAR boundary they are assigned an elevation off the LIDAR measurements. Otherwise elevations are assigned based on the USGS Digital Elevation Model. ",text,N/A
+Depth_Profile_Elevations,N/A,"For multilevel locations (e.g. instrumented wells, snow pits) indicate depths at which measurements have been made in units of ""m below ground surface"". Multiple depths should be separated by semicolons.",text,N/A
+Instrumentation,N/A,"Description of instrumentation at the location. If the location was a sample, and no instrumentation is present mark as N/A",text,N/A
+Variables_Measured,N/A,"If known, specify variables measured at the location.",text,N/A
+Related_Reference,N/A,Published references with the location metadata. This could be a journal publication or a dataset publication,text,N/A

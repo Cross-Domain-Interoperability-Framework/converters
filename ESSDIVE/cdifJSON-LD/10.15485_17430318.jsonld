@@ -1,0 +1,1240 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/17430318",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/17430318",
+    "schema:url": "https://doi.org/10.15485/17430318"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/17430318",
+  "schema:name": "Micro Rain Radar 2 data collected by the Argonne Deployable Mast during the CROCUS Urban Canyons campaign",
+  "schema:description": "The Micro Rain Radar 2 (MRR2) is a vertically pointing Ka-band radar that measures the full Doppler spectra of precipitation. This data package contains MRR2 observations in NetCDF files conforming to the CF/Radial 1.4 format. The files include raw Doppler spectra and derived precipitation moments, including reflectivity, mean Doppler velocity, spectral width, and rainfall rate. They also provide vertical profiles of reflectivity, estimated rainfall rate, drop fall speed, and liquid water content at 150 m resolution, extending to 4 km above ground level. The files can be read with NetCDF-compatible software, such as Python’s xarray or netCDF4 libraries or MATLAB.\n\nThese data were generated to characterize the vertical structure and microphysical properties of precipitation during the 2025 campaign. They are intended to address the question: How did precipitation profiles and drop-fall characteristics vary over time and across the campaign’s deployment locations? The MRR2 was deployed at the Argonne Testbed for Multiscale Observational Science (ATMOS; 41.701175, −87.994835) in April and May 2025, and at Northeastern Illinois University’s Carruthers Center for Inner City Studies (41.823312, −87.609421) in June 2025.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Jackson, Robert",
+        "schema:givenName": "Robert",
+        "schema:familyName": "Jackson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-2518-1234",
+          "schema:url": "https://orcid.org/0000-0003-2518-1234"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "rjackson@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "O'Brien, Joseph",
+        "schema:givenName": "Joseph",
+        "schema:familyName": "O'Brien",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-4655-6912",
+          "schema:url": "https://orcid.org/0000-0003-4655-6912"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "obrienj@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Muradyan, Paystar",
+        "schema:givenName": "Paystar",
+        "schema:familyName": "Muradyan",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-6903-9435",
+          "schema:url": "https://orcid.org/0000-0002-6903-9435"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "pmuradyan@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Tuftedal, Matthew",
+        "schema:givenName": "Matthew",
+        "schema:familyName": "Tuftedal",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-1589-6474",
+          "schema:url": "https://orcid.org/0000-0002-1589-6474"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "mtuftedal@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Grover, Maxwell",
+        "schema:givenName": "Maxwell",
+        "schema:familyName": "Grover",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0370-8974",
+          "schema:url": "https://orcid.org/0000-0002-0370-8974"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "mgrover@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Wawrzyniak, Elizabeth",
+        "schema:givenName": "Elizabeth",
+        "schema:familyName": "Wawrzyniak",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0004-0778-1118",
+          "schema:url": "https://orcid.org/0009-0004-0778-1118"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "ewawrzyniak@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Collis, Scott",
+        "schema:givenName": "Scott",
+        "schema:familyName": "Collis",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-2303-687X",
+          "schema:url": "https://orcid.org/0000-0002-2303-687X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "scollis@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Sankaran, Rajesh",
+        "schema:givenName": "Rajesh",
+        "schema:familyName": "Sankaran",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-8911-2783",
+          "schema:url": "https://orcid.org/0000-0002-8911-2783"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "rajesh@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Beckman, Peter",
+        "schema:givenName": "Peter",
+        "schema:familyName": "Beckman",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-9428-7801",
+          "schema:url": "https://orcid.org/0000-0002-9428-7801"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "beckman@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Ferrier, Nicola",
+        "schema:givenName": "Nicola",
+        "schema:familyName": "Ferrier",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1444-0624",
+          "schema:url": "https://orcid.org/0000-0003-1444-0624"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "nferrier@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Shahkarami, Sean",
+        "schema:givenName": "Sean",
+        "schema:familyName": "Shahkarami",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Northwestern University"
+        },
+        "schema:email": "sean.shahkarami@northwestern.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kim, Yongho",
+        "schema:givenName": "Yongho",
+        "schema:familyName": "Kim",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1257-9921",
+          "schema:url": "https://orcid.org/0000-0003-1257-9921"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "yongho.kim@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Park, Seongha",
+        "schema:givenName": "Seongha",
+        "schema:familyName": "Park",
+        "schema:email": "seongha.park@anl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Conrad, Neal",
+        "schema:givenName": "Neal",
+        "schema:familyName": "Conrad",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0006-7562-3108",
+          "schema:url": "https://orcid.org/0009-0006-7562-3108"
+        },
+        "schema:email": "nconrad@anl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Jackson, Robert",
+        "schema:givenName": "Robert",
+        "schema:familyName": "Jackson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-2518-1234",
+          "schema:url": "https://orcid.org/0000-0003-2518-1234"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "rjackson@anl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Community Research on Climate and Urban Science Urban Integrated Field Laboratory (CROCUS UIFL)",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "e48add86-2fa5-4a04-a530-86906241ebbc"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Negri, Cristina",
+        "schema:givenName": "Cristina",
+        "schema:familyName": "Negri",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Argonne National Laboratory"
+        },
+        "schema:email": "negri@anl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2026",
+  "schema:dateModified": "2026-11-23",
+  "schema:keywords": [
+    "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > SPECTRAL/ENGINEERING > RADAR > RADAR REFLECTIVITY"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > PRECIPITATION RATE"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 41.701175,
+        "schema:longitude": -87.994835
+      },
+      "schema:description": "During April and May 2025, the MRR2 was located at the Argonne Testbed for Multiscale Observational Science (ATMOS) located at (41.701175, -87.994835)"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 41.823312,
+        "schema:longitude": -87.609421
+      },
+      "schema:description": "During June, the MRR2 was deployed at the NEIU Carruthers Center for Inner City Studies (41.823312, -87.609421)"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2025-04-01/2025-06-05"
+  ],
+  "schema:measurementTechnique": [
+    "The MRR2 was installed on the Argonne Deployable Mast at about 2 m height. It was deployed both at ATMOS and at the NEIU Carruthers Center for Inner City Studies. The gate size was set to 150 m.",
+    "The data were processed using Metek's MRR processing software then converted to netCDF. The details behind the processing are available at https://metek.de/wp-content/uploads/2016/12/2018-0206-MRR_tutorial.pdf. There is no formal citation available for the MRR processing software, but details about the MRR2 can be found in Klugmann et al. (1996). Klugmann, D., Heinsohn, K., and Kirtzel, H. J.: A low cost 24 GHz FM-CW Doppler radar rain profiler, 3. international symposium on tropospheric profiling: needs and technologies, Hamburg, Germany, 30 August–2 September 1994, in: Contributions to atmospheric physics, vol. 69, Report Number: CONF-9408118, 1996."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DEAC0206CH11357"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "dcterms:bibliographicCitation": "Jackson R; O'Brien J; Muradyan P; Tuftedal M; Grover M; Wawrzyniak E; Collis S; Sankaran R; Beckman P; Ferrier N; Shahkarami S; Kim Y; Park S; Conrad N (2026): Micro Rain Radar 2 data collected by the Argonne Deployable Mast during the CROCUS Urban Canyons campaign. Community Research on Climate and Urban Science Urban Integrated Field Laboratory (CROCUS UIFL). Dataset. doi:10.15485/17430318",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250606.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-424fe85dd2eac2b-20260505T155646512212"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250604.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-44ff106b3237765-20260505T155620444450"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250605.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-ccede369d4d1737-20260505T155621283234"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250603.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-8907655060948b4-20260505T155620212241"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250527.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-710cfea38c174ee-20260505T155553338571"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250528.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-f1319bc0f93a0af-20260505T155554195828"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250529.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-98621db535408cb-20260505T155555080147"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250524.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-11b18b606a5d224-20260505T155525201762"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250525.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-bc682466e9d31d9-20260505T155526065077"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250526.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-904f64d10ee81ef-20260505T155526908696"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250523.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-2be7a02310f0777-20260505T155458072713"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250521.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-86c08c5708e9e80-20260505T155456346023"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250522.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-6d5d75e883bc8fc-20260505T155457184136"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250520.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-8f790ee02ddffd4-20260505T155430500032"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250518.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-5672809f0f4b2ab-20260505T155428710805"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250519.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-4fd4622852791ef-20260505T155429601914"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250517.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-9d0f094f0b68b92-20260505T155402724001"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250515.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-98d942871132e05-20260505T155400829125"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250516.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-cd84ff299030424-20260505T155401780191"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250514.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-011d0fb82ba4e43-20260505T155335406090"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250513.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-8411dc417af4a0b-20260505T155334533398"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250512.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-4445e999717a3a3-20260505T155333685989"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250511.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-4d166997e64e0c8-20260505T155308379523"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250510.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-581b340ba7467ba-20260505T155307463691"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250509.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-032a3e27d4e87d6-20260505T155306600610"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250506.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-bea81b818db418a-20260505T155239421289"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250508.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-4b6f0adcf2c6e1c-20260505T155241197054"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250507.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-16687e9c34fa6fc-20260505T155240317042"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250505.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-f90f107c3013f1d-20260505T155213242371"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250504.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-35a53a95ec1cedd-20260505T155212413156"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250503.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-82e9876be799216-20260505T155211546955"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250501.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-223364d850a793b-20260505T155145845193"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250430.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-a701324b0f7e09b-20260505T155144964811"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250502.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-94de425e107e095-20260505T155146713358"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250427.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-9c62b0820db9c6a-20260505T155118508583"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250428.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-d16e88090c7256d-20260505T155119373611"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250429.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-5ac72f71f59cdff-20260505T155120232130"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250425.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-1e3b6f6ed0e45c0-20260505T155050584245"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250424.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-37d97f699f81738-20260505T155049727232"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250426.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-843f53923dbac81-20260505T155051490523"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250423.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-1b2cc4dc6771636-20260505T155023415098"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250421.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-bc6ff5d9ea1229c-20260505T155021698909"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250422.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-582f847112039a5-20260505T155022549163"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250420.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-88f1ed3f92b5f99-20260505T154955440171"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250419.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-ce6218605c40147-20260505T154954504987"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250418.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-2e78596d292bd29-20260505T154953624857"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250417.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-3b3ac69fe0464ec-20260505T154927219169"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250415.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-0c46a1c7f581d94-20260505T154925492536"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250416.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-e6f94b7ad7625e5-20260505T154926363930"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250414.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-71f3c4c8a0bcdeb-20260505T154858324764"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250412.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-a5751fae5e754fb-20260505T154856429383"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250413.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-7e2ee865d63eb9d-20260505T154857439785"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250411.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-11332c10c9a4c2a-20260505T154829321864"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250409.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-8f0413d1cbce7ef-20260505T154827566275"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250410.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-3fd59946a61bedb-20260505T154828460759"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250408.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-6daac747a62e9ef-20260505T154801737664"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250407.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-2b76e0e08886f49-20260505T154801468806"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250404.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-ac69c6127b0f067-20260505T154801390975"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250403.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-d85d380ff5c5937-20260505T154751836366"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250401.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-7aad14ab29780a1-20260505T154751573622"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250329.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-2ddbeb7a8b70045-20260505T154751482414"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250327.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-75803b6043970f4-20260505T154718801265"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250326.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-3904adb3c3b3d90-20260505T154718347183"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "crocus.adm.mrr2.20250328.000000.a1.nc",
+      "schema:contentUrl": "http://www.opengis.net/def/nil/OGC/0/missing",
+      "schema:encodingFormat": [
+        "application/x-netcdf"
+      ],
+      "schema:identifier": "ess-dive-6f6e273fbb54cc5-20260505T154719696949"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-08469b728c756ea-20261123T205057007",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Micro Rain Radar 2 data collected by the Argonne Deployable Mast during the CROCUS Urban Canyons campaign",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/17430318"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-08469b728c756ea-20261123T205057007",
+    "schema:dateModified": "2026-11-26"
+  }
+}
