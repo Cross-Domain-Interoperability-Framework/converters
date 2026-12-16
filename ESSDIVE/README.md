@@ -30,6 +30,7 @@ Together they are enough for a CDIF **data description** record, with one gap th
 - **Funding.** `funder` and `award` → `schema:funding` MonetaryGrants. An award names its funder only when the package has exactly one.
 - **Coverage.** A place given as Northwest and Southeast corner points → a `schema:GeoShape` box, or a point when the corners coincide. `temporalCoverage` `{startDate, endDate}` → an ISO 8601 interval.
 - **Files.** `distribution` → `schema:DataDownload`s. `contentSize` is in kibibytes in ESS-DIVE and bytes here.
+- **Data held elsewhere.** `archivedAt` → `schema:relatedLink`, one `schema:LinkRole` per page with the relationship `schema:archivedAt`. ESS-DIVE uses it for its Tier 2 storage of large data (a Globus address and an HTTP address) and for copies in other repositories. It is not written as a distribution: the address is a page or a folder listing, not a file. 8 of the 63 examples carry it, and 5 of those list no files, so the link is the only address of their data in the record.
 - **File-level metadata** is written on the file its row names (`*` in a file name matches any run of characters). A row that matches no file of the package describes a file inside an archive: it becomes a `schema:MediaObject` under `schema:hasPart` of the archive that a folder in its path names, or of the package's only archive, and the record then also claims the manifest profile.
 - **Variables.** Each data dictionary entry → a `schema:PropertyValue` / `cdi:InstanceVariable` in `schema:variableMeasured`, with its definition, unit and intended data type. With no data dictionary, the package's own `variableMeasured` names become plain PropertyValues; with one, those names go to `schema:keywords` instead, because they are topics and the dictionary names the columns.
 - **Tables.** A CSV or TSV file becomes a `cdi:TabularTextDataSet` with one `cdif:TextMapping` per column when its header was read, it is not marked `vertical`, and a data dictionary names at least one of its columns. The mapping holds the column's position, physical data type, date format and missing value code. A header column no dictionary names still gets a variable (`#undocumented/<name>`, name only) and a note.
@@ -55,6 +56,7 @@ Together they are enough for a CDIF **data description** record, with one gap th
 | `license`, `datePublished`, `citation` | `schema:license`, `schema:datePublished`, `schema:citation` |
 | `spatialCoverage`, `temporalCoverage` | `schema:spatialCoverage`, `schema:temporalCoverage` |
 | `distribution` | `schema:distribution` |
+| `archivedAt` | `schema:relatedLink` |
 | envelope `viewUrl`, `dateUploaded`, `citation` | `schema:url`, `schema:dateModified`, `dcterms:bibliographicCitation` |
 | envelope `id`, `url`, `dateModified` | the catalog record's `schema:identifier`, `@id`, `schema:dateModified` |
 | FLMD `file_description`, `file_version`, `header_rows` | the file's `schema:description`, `schema:version`, `cdif:headerRowCount` |
@@ -73,7 +75,6 @@ Three things have no CDIF property and are kept as `schema:additionalProperty` v
 - **Files inside an archive** are listed when the FLMD names them, and their columns are not mapped: the converter does not open archives.
 - **The domain reporting formats** (hydrologic monitoring, water and sediment chemistry, soil respiration, gas exchange, amplicon tables, sample and location metadata) are converted only as far as their FLMD and data dictionary go. Their own vocabularies and required columns are not read.
 - **NetCDF, rasters and other non-tabular files** are plain downloads.
-- **`archivedAt`**, where a package's large data is held outside it (ESS-DIVE Tier 2, by Globus and HTTP), has no row. 8 of the 63 examples carry it, and 5 of those list no files, so their records name no way to the data but the landing page.
 - **`previous`**, the API address of the package's previous version, has no row.
 
 ## Examples

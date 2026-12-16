@@ -55,9 +55,6 @@ TARGETS = {
 NOT_MAPPED = {
     ("dataset", "@context"): "JSON-LD framing; the converter writes its own context",
     ("dataset", "@type"): "always Dataset; is_package() reads it, the record's type is fixed",
-    ("dataset", "archivedAt"): "NOT CONVERTED: where large data is held outside the package "
-                               "(ESS-DIVE Tier 2, by Globus and HTTP). 8 of 63 examples carry it, "
-                               "5 of which list no files, so those records name no way to the data",
     ("package", "isPublic"): "true in every example; only public packages are fetched",
     ("package", "next"): "the next version of the package; null in every example",
     ("package", "previous"): "NOT CONVERTED: the API address of the previous version",

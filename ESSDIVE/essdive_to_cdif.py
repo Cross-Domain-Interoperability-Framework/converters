@@ -72,7 +72,7 @@ ARRAY_TARGETS = {
     "schema:alternateName", "schema:contributor", "schema:funding", "schema:keywords",
     "schema:license", "schema:spatialCoverage", "schema:temporalCoverage",
     "schema:measurementTechnique", "schema:citation", "schema:distribution",
-    "schema:variableMeasured", "schema:additionalProperty",
+    "schema:variableMeasured", "schema:additionalProperty", "schema:relatedLink",
 }
 
 # subject_class values, and the object_json_path prefix each kind of target node answers to
@@ -374,6 +374,23 @@ def tf_interval(values, ctx):
                 out.append("%s/%s" % (start or "..", end or ".."))
         elif text(t):
             out.append(text(t))
+    return out
+
+
+def tf_links(values, ctx):
+    """Web pages -> LinkRoles whose relationship is the source property."""
+    relation = ctx["rule"]["subject_id"]
+    out = []
+    for v in _flat(values):
+        page = v if isinstance(v, dict) else {"url": v}
+        target = {"@type": ["schema:EntryPoint"]}
+        if text(page.get("name")):
+            target["schema:name"] = text(page["name"])
+        if _http(text(page.get("url"))):
+            target["schema:url"] = text(page["url"])
+        if len(target) > 1:
+            out.append({"@type": ["schema:LinkRole"], "schema:linkRelationship": relation,
+                        "schema:target": target})
     return out
 
 
