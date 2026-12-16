@@ -73,11 +73,14 @@ Three things have no CDIF property and are kept as `schema:additionalProperty` v
 - **Files inside an archive** are listed when the FLMD names them, and their columns are not mapped: the converter does not open archives.
 - **The domain reporting formats** (hydrologic monitoring, water and sediment chemistry, soil respiration, gas exchange, amplicon tables, sample and location metadata) are converted only as far as their FLMD and data dictionary go. Their own vocabularies and required columns are not read.
 - **NetCDF, rasters and other non-tabular files** are plain downloads.
+- **`archivedAt`**, where a package's large data is held outside it (ESS-DIVE Tier 2, by Globus and HTTP), has no row. 8 of the 63 examples carry it, and 5 of those list no files, so their records name no way to the data but the landing page.
+- **`previous`**, the API address of the package's previous version, has no row.
 
 ## Examples
 
 - [`examples/`](examples/) holds 63 public packages fetched by [`../harvesters/harvest_essdive_examples.py`](../harvesters/harvest_essdive_examples.py), which runs 26 searches chosen to reach different kinds of package: one per reporting format, the newest and the oldest (three were published in 1995–2009), netCDF, GeoTIFF, lidar, metagenomes, flux towers, software, and named projects, with at most five from any one project. [`examples/INDEX.json`](examples/INDEX.json) records which search picked each. Beside each `<doi>.json` is a folder with the package's FLMD and data dictionaries, and the first 12 lines of each CSV or TSV file (the header, not the data).
 - `python ESSDIVE/build_cdif_examples.py` converts them to [`cdifJSON-LD/`](cdifJSON-LD/) and validates each record against the JSON Schema and SHACL of every profile it claims, read from `../metadataBuildingBlocks`. [`cdifJSON-LD/INDEX.json`](cdifJSON-LD/INDEX.json) records the claims, the results, and the converter's notes for each record.
+- `python ESSDIVE/check_essdive_mappings.py` checks the table against the converter and the examples, and runs in CI. It fails on a row the converter would skip (an unknown transform or class, a target it cannot write), on a name in an example package that no row reads, and on a row that yields nothing from any example. The names and rows excused from the last two are listed in the script with the reason for each.
 
 What the sample shows about the packages themselves, measured 2026-12-15:
 

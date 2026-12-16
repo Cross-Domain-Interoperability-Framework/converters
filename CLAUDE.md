@@ -91,7 +91,10 @@ There is no unit-test suite. What exists:
   `python croissant/check_croissant_mappings.py` and
   `python OHDSI/check_ohdsi_mappings.py` — table/converter drift
   checks; `python NIAID/check_niaid_mappings.py` — the NIAID table's
-  transforms, prefixes and coverage of `NIAID/niaidExamples/` (all four are the
+  transforms, prefixes and coverage of `NIAID/niaidExamples/`;
+  `python ESSDIVE/check_essdive_mappings.py` — the same for the ESS-DIVE
+  table and `ESSDIVE/examples/`, plus rows the converter cannot write and
+  rows no example exercises (all five are the
   CI job in `.github/workflows/check-mappings.yml`); stdlib only.
 - Regression corpora: `python DCAT/build_corpus.py` (see below),
   `python DDI/build_ddi_corpus.py` and `python NIAID/build_cdif_examples.py`.
