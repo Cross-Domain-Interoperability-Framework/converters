@@ -26,6 +26,7 @@ expose their conversion as an importable function.
 | [`STAC/stac_to_cdif.py`](STAC/stac_to_cdif.py) | STAC 1.x Collection (file or URL) → one CDIF core/discovery record per Collection; its Items are not converted (table-driven) | STAC JSON |
 | [`Socrata/socrata_to_cdif.py`](Socrata/socrata_to_cdif.py) | Socrata view, the native metadata at `/api/views/{id}.json` (file or URL) → one CDIF core/discovery/data description record per view, with its columns as variables and its CSV export described column by column (table-driven) | Socrata JSON |
 | [`CKAN/ckan_to_cdif.py`](CKAN/ckan_to_cdif.py) | CKAN package, the Action API `package_show` object (file or URL) → one CDIF core/discovery record per package; base fields, a scheming portal's promoted DCAT fields, and extras (incl. the ckanext-spatial `bbox-*` and GeoJSON `spatial`) (table-driven) | CKAN JSON |
+| [`ESSDIVE/essdive_to_cdif.py`](ESSDIVE/essdive_to_cdif.py) | ESS-DIVE data package, the Dataset API `/packages/<id>` response (file or URL) → one CDIF core/discovery record per package; with the package's file-level metadata (`*_flmd.csv`), data dictionaries (`*_dd.csv`) and CSV headers (`--fetch` or `--files`), also data_description (variables, and a physical mapping per column) and manifest (files inside archives) (table-driven) | ESS-DIVE JSON-LD + FLMD / data dictionary CSV |
 | [`FAIR2/fair2_to_cdif.py`](FAIR2/fair2_to_cdif.py) | FAIR² `fair2.json` (file **or URL**) → CDIF (reuses the Croissant converter for the Croissant core) | FAIR² |
 | [`DDI/ddi_to_cdif.py`](DDI/ddi_to_cdif.py) | DDI Codebook 2.5 (Harvard Dataverse) → CDIF | DDI Codebook XML |
 | [`DDI/ddi122_to_cdif.py`](DDI/ddi122_to_cdif.py) | DDI 1.2.2 (ICPSR, source-agnostic) → CDIF | DDI XML |
@@ -64,6 +65,7 @@ produce. For converting a SOSO file or URL you already have, use `soso2cdif.py`.
 | [`harvesters/harvest_stac_examples.py`](harvesters/harvest_stac_examples.py) | The public catalogs listed in STAC Index (stacindex.org), STAC APIs and static catalogs → example Collections | Writes `STAC/examples/` and its `INDEX.json` |
 | [`harvesters/harvest_socrata_examples.py`](harvesters/harvest_socrata_examples.py) | The most viewed datasets, files and external links of the Socrata portals it lists → example views | Writes `Socrata/examples/` and its `INDEX.json` |
 | [`harvesters/harvest_ckan_examples.py`](harvesters/harvest_ckan_examples.py) | A sample of packages from the CKAN portals it lists (CKAN demo, Open Government Canada, data.gov.ie, the Humanitarian Data Exchange) → example packages | Writes `CKAN/examples/` and its `INDEX.json` |
+| [`harvesters/harvest_essdive_examples.py`](harvesters/harvest_essdive_examples.py) | A sample of public ESS-DIVE packages, picked by 26 searches for variety (each reporting format, oldest and newest, non-tabular content, named projects) → example packages, each with its FLMD, data dictionaries and the first lines of its CSV files | Writes `ESSDIVE/examples/` and its `INDEX.json` |
 
 `geocodes_harvester.py` and `soso/ConvertFromSOSO.py` share one schema.org
 naming step, [`schemaorg_names.py`](schemaorg_names.py): an unprefixed name

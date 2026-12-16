@@ -46,7 +46,11 @@ different roles — check which before editing either side:
   (`CKAN/ckan_to_cdif.py`: `subject_json_path` from the package root; an extra
   is reached by `_extras.<key>`, and the `extras` row, which must stay last,
   writes every extra no row mapped; a package does not name its portal, so a
-  file needs `--host`),
+  file needs `--host`), ESS-DIVE (`ESSDIVE/essdive_to_cdif.py`: `subject_class`
+  picks the source a row reads, the package JSON-LD by path or a column of the
+  package's FLMD or data dictionary CSV; the `othercolumns` rows write every
+  column no row names; column order is not in a data dictionary, so physical
+  mappings need each CSV's header, read with `--fetch` or `--files`),
   DDI (worksheets compiled to
   `mappings/ddi_mappings.json`, applied by `DDI/ddi_sssom_to_cdif.py`). A
   mapping change for these is a table edit; code is only for structural
