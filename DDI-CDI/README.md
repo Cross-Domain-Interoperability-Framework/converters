@@ -162,7 +162,7 @@ Lights up `Process_Example_CDI.xml` (58 steps, 13 inputs, agent, environment) �
 | DDI-CDI | CDIF |
 |---------|------|
 | `PhysicalSegmentLayout` `isDelimited` / `isFixedWidth` | `cdif:isDelimited` / `cdif:isFixedWidth` on the distribution |
-| `InstanceVariable_has_ValueMapping` → `ValueMapping`, positioned by `ValueMappingPosition/value` | `cdif:hasPhysicalMapping` entry: `cdif:index` (column), `schema:name`, `cdif:physicalDataType`, `cdif:formatsInstanceVariable` → the variable |
+| `InstanceVariable_has_ValueMapping` → `ValueMapping`, positioned by `ValueMappingPosition/value` | `cdif:hasPhysicalMapping` entry, a `cdif:TextMapping` when the layout is delimited or fixed width and a `cdif:PhysicalMapping` otherwise: `cdif:index` (column), `schema:name`, `cdif:physicalDataType`, `cdif:formatsInstanceVariable` → the variable |
 
 **Phase 6 (done — discovery enrichment + sentinel value domains):**
 

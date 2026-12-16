@@ -516,6 +516,10 @@ def build_physical_mappings(objects, index):
     is_delim = text_at(psl, "isDelimited") if psl is not None else ""
     is_fixed = text_at(psl, "isFixedWidth") if psl is not None else ""
 
+    # A column of a delimited or fixed-width layout is a cdif:TextMapping; with
+    # neither flag true the file is not text and the mapping is the base class.
+    mapping_type = ("cdif:TextMapping" if "true" in (is_delim, is_fixed)
+                    else "cdif:PhysicalMapping")
     mappings = []
     for iv in objects:
         if local(iv) != "InstanceVariable":
@@ -523,7 +527,8 @@ def build_physical_mappings(objects, index):
         vm = ref_target(child(iv, "InstanceVariable_has_ValueMapping"))
         if not vm:
             continue
-        entry = {"schema:name": text_at(iv, "name", "name"),
+        entry = {"@type": [mapping_type],
+                 "schema:name": text_at(iv, "name", "name"),
                  "cdif:physicalDataType": map_intended_type(
                      text_at(iv, "hasIntendedDataType", "name")),
                  "cdif:formatsInstanceVariable": {"@id": as_id(object_id(iv))}}

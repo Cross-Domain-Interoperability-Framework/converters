@@ -127,7 +127,8 @@ def enrich(doc, fetch_file_meta_flag=False, fetch_headers_flag=False):
                 mappings = []
                 for idx, col in enumerate(columns):
                     vid, dtype = variables.get(col, (None, "xsd:string"))
-                    m = {"cdif:index": idx, "schema:name": col,
+                    m = {"@type": ["cdif:PhysicalMapping"],
+                         "cdif:index": idx, "schema:name": col,
                          "cdif:physicalDataType": dtype}
                     if vid:
                         m["cdif:formatsInstanceVariable"] = {"@id": vid}
