@@ -205,14 +205,17 @@ item, or the `DataDownload` directly for a non-archive single file):
 
 ```json
 {
+  "@type": ["cdif:TextMapping"],
   "cdif:index": <ordinal, 1..N in field order>,
   "cdif:physicalDataType": "<xsd:type>",
   "cdif:formatsInstanceVariable": {"@id": "#<sluggified field name>"}
 }
 ```
 
-There is no per-mapping `cdif:locator` in the current schema; the column identity
-is the variable name and the `cdif:index` ordinal.
+The entry is a `cdif:TextMapping` when the file is a `cdi:TabularTextDataSet`
+(delimited text) and a `cdif:PhysicalMapping` otherwise, such as a Parquet file
+set. There is no per-mapping `cdif:locator`; the column identity is the variable
+name and the `cdif:index` ordinal.
 
 ### Primary key
 

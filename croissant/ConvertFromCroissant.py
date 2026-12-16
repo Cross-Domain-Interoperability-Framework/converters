@@ -1201,6 +1201,11 @@ def _convert_fields_to_cdif(record_sets_by_file, node_for_file_id, verbose=False
             continue
 
         mappings = []
+        # A column of a delimited text file is a cdif:TextMapping; a field read
+        # from any other file (Parquet, a fileSet) is a plain cdif:PhysicalMapping.
+        file_types = node_for_file_id[fid].get("@type") or []
+        mapping_type = ("cdif:TextMapping" if "cdi:TabularTextDataSet" in file_types
+                        else "cdif:PhysicalMapping")
         # Concatenate all field groups (one per RecordSet for this file)
         all_fields = [f for _rs, flds in rs_groups for f in flds]
 
@@ -1247,10 +1252,11 @@ def _convert_fields_to_cdif(record_sets_by_file, node_for_file_id, verbose=False
 
             variables.append(var_node)
 
-            # Current physical-mapping shape: cdif:index (column ordinal),
+            # Physical-mapping shape: @type, cdif:index (column ordinal),
             # cdif:physicalDataType (storage token), cdif:formatsInstanceVariable
-            # (link to the variable). No cdif:locator / cdi:ValueMapping type.
+            # (link to the variable). No cdif:locator.
             mapping = {
+                "@type": [mapping_type],
                 "cdif:index": ordinal,
                 "cdif:formatsInstanceVariable": {"@id": var_id},
             }
