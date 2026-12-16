@@ -1,0 +1,2795 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdif": "https://w3id.org/cdif/"
+  },
+  "@id": "https://doi.org/10.15485/3027839",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/3027839",
+    "schema:url": "https://doi.org/10.15485/3027839"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/3027839",
+  "schema:name": "Denudation, solute export, landscape evolution modeling, and geographic information system data for the East River watershed, Colorado, USA (2020-2024)",
+  "schema:description": "This data package contains geographic information system (GIS) layers and tabular datasets associated with the study of lithologic controls on denudation, solute export, carbon-scaling relationships, and transient landscape evolution in the East River watershed near Crested Butte, Colorado, USA.\n\nThe package includes GIS layers used to produce the Figure 2 map, including drainage, hillshade, lithology, sample locations, and basin polygons, together with comma-separated value (CSV) tables and matching CSV data dictionaries. One group of tables reports sample-level and catchment-level information for river-sediment samples analyzed for in situ-produced cosmogenic beryllium-10 (10Be), including sample names, outlet elevations, geographic coordinates, upstream drainage area, rock-type classes, production-rate scaling scheme, analyzed nuclide, catchment-averaged denudation rates, and associated lower and upper analytical uncertainties. Sample and catchment attributes provide the basis for comparing denudation rates across intrusive, shale, sedimentary, and mixed-lithology settings.\n\nA second group of tables reports supporting information for landscape-evolution modeling and the mapped geologic framework of the study area. Included files list parameter values and definitions for the two-phase landscape-evolution simulations, summarize full-domain model erosion fluxes and topographic metrics for different simulation configurations, provide a fixed-area carbon-model scaling table, and summarize mapped geologic units within the East River study domain, including geologic code, formation name, lithologic description, mapped area, and lithologic class grouping. Model outputs and geologic summaries support interpretation of transient landscape behavior and its relation to the mapped distribution of shale, intrusive, sedimentary, and surficial units.\n\nA third group of tables reports hydrologic and hydrochemical information used to quantify dissolved export from the watershed. Included files provide site-level values for drainage area, mean annual solute export, standard error of annual export, area-normalized solute yield, and equivalent weathering rate for five East River monitoring sites, along with metadata describing the number, sampling cadence, and date range of discharge records and partial and full total dissolved solids observations used in the solute-yield analyses. The package also contains a supplementary daily ion-load time series with daily mean discharge, discharge observation counts, dissolved concentrations, and daily loads for calcium, magnesium, sodium, potassium, chloride, sulfate, nitrate, fluoride, dissolved silica, charge-balance bicarbonate, and total dissolved solids.\n\nThe package contains GIS files, comma-separated value files (.csv), CSV data dictionaries, a file-level metadata table, a package-tree text file, and a readme text file.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Marder, Eyal",
+        "schema:givenName": "Eyal",
+        "schema:familyName": "Marder",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0000-9449-5881",
+          "schema:url": "https://orcid.org/0009-0000-9449-5881"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Massachusetts - Amherst"
+        },
+        "schema:email": "emarder@umass.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Slosson, John",
+        "schema:givenName": "John",
+        "schema:familyName": "Slosson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9643-4046",
+          "schema:url": "https://orcid.org/0000-0001-9643-4046"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "State University of New York Oswego"
+        },
+        "schema:email": "jr.slosson@oswego.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Larsen, Isaac",
+        "schema:givenName": "Isaac",
+        "schema:familyName": "Larsen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-3094-4830",
+          "schema:url": "https://orcid.org/0000-0003-3094-4830"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Massachusetts - Amherst"
+        },
+        "schema:email": "ilarsen@umass.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Huang, Xianmei",
+        "schema:givenName": "Xianmei",
+        "schema:familyName": "Huang",
+        "schema:email": "huan1238@purdue.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Granger, Darryl",
+        "schema:givenName": "Darryl",
+        "schema:familyName": "Granger",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Purdue University"
+        },
+        "schema:email": "dgranger@purdue.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Winnick, Matthew",
+        "schema:givenName": "Matthew",
+        "schema:familyName": "Winnick",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Massachusetts - Amherst"
+        },
+        "schema:email": "mwinnick@umass.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Williams, Kenneth",
+        "schema:givenName": "Kenneth",
+        "schema:familyName": "Williams",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-3568-1155",
+          "schema:url": "https://orcid.org/0000-0002-3568-1155"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Labratory"
+        },
+        "schema:email": "khwilliams@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Hidy, Alan",
+        "schema:givenName": "Alan",
+        "schema:familyName": "Hidy",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-2916-1425",
+          "schema:url": "https://orcid.org/0000-0003-2916-1425"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Livemore National Labratory"
+        },
+        "schema:email": "hidy3@llnl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Marder, Eyal",
+        "schema:givenName": "Eyal",
+        "schema:familyName": "Marder",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0000-9449-5881",
+          "schema:url": "https://orcid.org/0009-0000-9449-5881"
+        },
+        "schema:email": "emarder@umass.edu"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Abiotic and Biotic Controls on Chemical Weathering Rates and Solute Generation",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "a8e351bf-65eb-463c-986e-f019c93edbd2"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Larsen, Isaac",
+        "schema:givenName": "Isaac",
+        "schema:familyName": "Larsen",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Massachusetts Amherst, Amherst, MA"
+        },
+        "schema:email": "ilarsen@umass.edu"
+      }
+    }
+  ],
+  "schema:datePublished": "2026-06-01",
+  "schema:dateModified": "2026-04-11",
+  "schema:keywords": [
+    "Lithology",
+    "Denudation Rates",
+    "Weathering Rates",
+    "10Be In Situ",
+    "CO2 Flux",
+    "Landscape Evolution",
+    "Alpine Topography",
+    "Mountain Ranges",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "10Be"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "38.785 -107.136 39.0552 -106.856"
+      },
+      "schema:description": "East River watershed and nearby tributary catchments near Crested Butte, Colorado, USA. This dataset includes river-sediment sample locations, monitoring sites, and mapped lithologic units across the East River, Slate River, Coal Creek, Copper Creek, Rustlers Gulch, and nearby tributaries."
+    }
+  ],
+  "schema:temporalCoverage": [
+    "1995-03-25/2026-04-01"
+  ],
+  "schema:measurementTechnique": [
+    "Catchment-averaged denudation rates were determined from in situ-produced cosmogenic 10Be measured in detrital quartz from river sediment collected from active channels near the outlets of sub-catchments and major tributaries of the East River watershed, Colorado, USA. Sampling locations were selected to represent catchments dominated by shale, intrusive, or other sedimentary lithologies, and additional large mixed-lithology catchments were sampled at outlets that coincide with discharge and solute-monitoring stations. Sample locations, outlet elevation, coordinates, drainage area, and dominant rock type reported in Extended Data Table 1 were compiled for each sampled catchment. Quartz from intrusive, sedimentary, and mixed-lithology catchments was isolated using conventional quartz purification methods, whereas quartz from shale-dominated catchments was isolated using a fine-grained quartz separation workflow developed for quartz-poor shale sediments. After quartz purification, samples were spiked with approximately 250 micrograms of 9Be carrier, chemically processed for Be isolation, and measured for 10Be/9Be ratios by accelerator mass spectrometry at Lawrence Livermore National Laboratory. Measured 10Be concentrations were corrected for process blanks, and catchment-averaged denudation rates were calculated using the RIVERSAND Python package with time-dependent LSDn scaling, including both spallogenic and muogenic production. Catchment hypsometry used in the denudation-rate calculations was derived from a 1 m airborne LiDAR digital elevation model of the East River watershed, discretized into 100 m elevation bins. Reported uncertainties reflect analytical uncertainty propagated through the denudation-rate fitting procedure. These methods produced the denudation-rate values summarized in Extended Data Table 2.",
+    "The modeling and geologic-summary tables were compiled from the numerical experiments and geospatial datasets used to interpret lithologic controls on transient landscape evolution. Landscape evolution simulations were performed with the FastScape model to evaluate the response of contrasting bedrock erodibility under uniform uplift, climate, and hydrologic forcing. The main-text configuration used a detachment-limited stream-power incision model, and sensitivity experiments additionally included lithospheric flexure and hillslope diffusion. Simulations were run on a 300 by 300 km domain with 1 km grid spacing, two fixed-elevation boundaries, and two periodic boundaries. The model was first run for 50 Myr at uniform erodibility to produce a dynamic steady state, then run for a 1 Myr transient phase after imposing a factor-of-three contrast between low-erodibility intrusive-rock domains and higher-erodibility sedimentary domains. Parameter values, timestep settings, and sensitivity-experiment parameters reported in Extended Data Table 3 were compiled directly from these simulations. The geologic summary in Extended Data Table 6 was derived from the USGS digital geologic map of Colorado, verified against 1:24,000-scale geologic maps of the East River area, and grouped into four first-order lithologic classes: Mancos Shale, intrusive rocks, non-Mancos shale sedimentary rocks, and Quaternary surficial deposits. Formation names, lithologic descriptions, geologic codes, and mapped areas were tabulated from the grouped geology coverage used to construct the manuscript map products.",
+    "The hydrologic and hydrochemical tables were compiled from U.S. Department of Energy Watershed Function Science Focus Area records and U.S. Geological Survey monitoring data for East River watershed sites. Major dissolved species and discharge data were assembled by site and sampling date for Coal, Copper, Pumphouse, Rustlers, and Slate. When multiple chemistry analyses were available for the same site and date, concentrations were averaged to produce a single site-date value. Concentrations were converted to mg L-1 and to charge equivalents using ion molar masses and valences. Bicarbonate was estimated by charge balance as the difference between summed cation and anion charge equivalents and converted to mg L-1. Total dissolved solids (TDS) were calculated as the sum of measured cations and anions, charge-balance bicarbonate, and dissolved silica. Site-specific power-law regressions between discharge and TDS were then fit using paired observations, and the fitted relationships were used to predict TDS at each discharge time step. Instantaneous solute flux was calculated as discharge multiplied by TDS, annual solute export was obtained by summing flux through time, and annual export was normalized by upstream drainage area to calculate solute yield. Equivalent weathering rates were calculated by dividing solute yields by an assumed representative rock density of 2650 kg m-3. Extended Data Table 4 reports mean annual solute export, solute yield, and equivalent weathering rate, with SEM values calculated across annual estimates. Extended Data Table 5 reports the number, cadence, and date range of discharge records and partial and full TDS observations used in these calculations. The supplementary daily ion-load dataset reports daily mean discharge, discharge observation counts, dissolved-ion concentrations, ion loads, charge-balance bicarbonate, and TDS for all compiled site-date records."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-SC0020354"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Marder E ; Slosson J ; Larsen I ; Huang X ; Granger D ; Winnick M ; Williams K ; Hidy A Lithologic contrasts drive prolonged geomorphic transience in mountain landscapes. In Prep"
+  ],
+  "dcterms:bibliographicCitation": "Marder E; Slosson J; Larsen I; Huang X; Granger D; Winnick M; Williams K; Hidy A (2026): Denudation, solute export, landscape evolution modeling, and geographic information system data for the East River watershed, Colorado, USA (2020-2024). Abiotic and Biotic Controls on Chemical Weathering Rates and Solute Generation. Dataset. doi:10.15485/3027839",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload",
+        "schema:Collection"
+      ],
+      "schema:name": "csv.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3858bbc0b418dcb-20260408T065735233",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "594295 B",
+      "schema:identifier": "ess-dive-3858bbc0b418dcb-20260408T065735233",
+      "schema:hasPart": [
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Manuscript/Extended_Data_Table_1_Sample_Locations.csv",
+          "schema:description": "Sample locations, elevations, drainage areas, and rock-type classes for denudation-rate samples.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Machine-readable CSV version of the corresponding manuscript table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Manuscript/Extended_Data_Table_2_Denudation_Rates.csv",
+          "schema:description": "Cosmogenic-nuclide denudation rates and uncertainties for each sediment sample.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Machine-readable CSV version of the corresponding manuscript table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Manuscript/Extended_Data_Table_3_Model_Parameters.csv",
+          "schema:description": "Landscape evolution model parameters and plain-language definitions.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Machine-readable CSV version of the corresponding manuscript table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Manuscript/Extended_Data_Table_4_Solute_Yields.csv",
+          "schema:description": "Mean annual solute export, solute yield, and equivalent weathering rate for East River monitoring sites.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Machine-readable CSV version of the corresponding manuscript table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Manuscript/Extended_Data_Table_5_Discharge_TDS_Coverage.csv",
+          "schema:description": "Coverage of discharge and total dissolved solids observations used in the solute-yield analyses.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Machine-readable CSV version of the corresponding manuscript table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Manuscript/Extended_Data_Table_6_Lithology_Summary.csv",
+          "schema:description": "Summary of mapped geologic formations, lithologic descriptions, mapped area, and class grouping.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Machine-readable CSV version of the corresponding manuscript table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Carbon/Carbon_Model_Full_East_River_Fixed_Area_Scaling.csv",
+          "schema:description": "Scaling table used by the fixed-area CO2 flux calculations.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Model/LEM_Flux_Full_Domain_Simulation_Configs.csv",
+          "schema:description": "Supplementary model flux summary table for the full-domain simulation-configuration analysis.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Model/LEM_Flux_Full_Domain_Simulation_Default_3sims.csv",
+          "schema:description": "Supplementary model flux summary table for the default three-simulation full-domain analysis.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Model/LEM_Metrics_Full_Domain_Configs.csv",
+          "schema:description": "Supplementary model metrics table for the full-domain simulation-configuration analysis.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Model/LEM_Metrics_Full_Domain_Default_3sims.csv",
+          "schema:description": "Supplementary model metrics table for the default three-simulation full-domain analysis.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Solute/Coal_Annual_ChemWeathering.csv",
+          "schema:description": "Annual solute export and equivalent weathering summary table for Coal.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Solute/Copper_Annual_ChemWeathering.csv",
+          "schema:description": "Annual solute export and equivalent weathering summary table for Copper.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Solute/Pumphouse_Annual_ChemWeathering.csv",
+          "schema:description": "Annual solute export and equivalent weathering summary table for Pumphouse.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Solute/Rulsters_Annual_ChemWeathering.csv",
+          "schema:description": "Annual solute export and equivalent weathering summary table for Rulsters.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Solute/Slate_Annual_ChemWeathering.csv",
+          "schema:description": "Annual solute export and equivalent weathering summary table for Slate.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "csv/Supplementary/Solute/TDS_Data_Daily_Discharge_Ion_Loads.csv",
+          "schema:description": "Supplementary daily discharge, dissolved-ion concentration, and dissolved-ion load table for the multi-site solute analysis.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "readme.txt",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6951646f2096550-20260408T065735241",
+      "schema:encodingFormat": [
+        "text/plain"
+      ],
+      "schema:contentSize": "1312 B",
+      "schema:identifier": "ess-dive-6951646f2096550-20260408T065735241",
+      "schema:description": "Readme describing the ESS-DIVE package contents and organization.",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "schema:Collection"
+      ],
+      "schema:name": "dd.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-7f212182c79bbb6-20260408T065735237",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "10656 B",
+      "schema:identifier": "ess-dive-7f212182c79bbb6-20260408T065735237",
+      "schema:hasPart": [
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Carbon/Carbon_Model_Full_East_River_Fixed_Area_Scaling_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Carbon/Carbon_Model_Full_East_River_Fixed_Area_Scaling.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Model/LEM_Flux_Full_Domain_Simulation_Configs_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Model/LEM_Flux_Full_Domain_Simulation_Configs.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Model/LEM_Flux_Full_Domain_Simulation_Default_3sims_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Model/LEM_Flux_Full_Domain_Simulation_Default_3sims.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Model/LEM_Metrics_Full_Domain_Configs_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Model/LEM_Metrics_Full_Domain_Configs.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Model/LEM_Metrics_Full_Domain_Default_3sims_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Model/LEM_Metrics_Full_Domain_Default_3sims.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Solute/Coal_Annual_ChemWeathering_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Solute/Coal_Annual_ChemWeathering.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Solute/Copper_Annual_ChemWeathering_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Solute/Copper_Annual_ChemWeathering.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Solute/Pumphouse_Annual_ChemWeathering_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Solute/Pumphouse_Annual_ChemWeathering.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Solute/Rulsters_Annual_ChemWeathering_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Solute/Rulsters_Annual_ChemWeathering.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Solute/Slate_Annual_ChemWeathering_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Solute/Slate_Annual_ChemWeathering.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/Supplementary/Solute/TDS_Data_Daily_Discharge_Ion_Loads_dd.csv",
+          "schema:description": "Data dictionary for csv/Supplementary/Solute/TDS_Data_Daily_Discharge_Ion_Loads.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding CSV file."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/manuscript/Extended_Data_Table_1_Sample_Locations_dd.csv",
+          "schema:description": "Data dictionary for csv/Manuscript/Extended_Data_Table_1_Sample_Locations.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/manuscript/Extended_Data_Table_2_Denudation_Rates_dd.csv",
+          "schema:description": "Data dictionary for csv/Manuscript/Extended_Data_Table_2_Denudation_Rates.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/manuscript/Extended_Data_Table_3_Model_Parameters_dd.csv",
+          "schema:description": "Data dictionary for csv/Manuscript/Extended_Data_Table_3_Model_Parameters.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/manuscript/Extended_Data_Table_4_Solute_Yields_dd.csv",
+          "schema:description": "Data dictionary for csv/Manuscript/Extended_Data_Table_4_Solute_Yields.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/manuscript/Extended_Data_Table_5_Discharge_TDS_Coverage_dd.csv",
+          "schema:description": "Data dictionary for csv/Manuscript/Extended_Data_Table_5_Discharge_TDS_Coverage.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding table."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dd/manuscript/Extended_Data_Table_6_Lithology_Summary_dd.csv",
+          "schema:description": "Data dictionary for csv/Manuscript/Extended_Data_Table_6_Lithology_Summary.csv.",
+          "schema:version": "1",
+          "cdif:headerRowCount": 1,
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "ESS-DIVE CSV v1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "data_orientation",
+              "schema:value": "horizontal"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "column_or_row_name_position",
+              "schema:value": "1"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Defines column names, units, data types, and missing-value handling for the corresponding table."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "package_tree.txt",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-59b71b94eeebc21-20260408T065735240",
+      "schema:encodingFormat": [
+        "text/plain"
+      ],
+      "schema:contentSize": "4805 B",
+      "schema:identifier": "ess-dive-59b71b94eeebc21-20260408T065735240",
+      "schema:description": "Plain-text tree view of the packaged folder and file structure.",
+      "schema:version": "1",
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "notes",
+          "schema:value": "Generated from the current package contents to support upload review."
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-4a11c14645d07c1-20260411T002315868",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "20899 B",
+      "schema:identifier": "ess-dive-4a11c14645d07c1-20260411T002315868"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "schema:Collection"
+      ],
+      "schema:name": "GIS.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-765621c390072c2-20260408T065952721",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "53920293 B",
+      "schema:identifier": "ess-dive-765621c390072c2-20260408T065952721",
+      "schema:hasPart": [
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.CPG",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.dbf",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.prj",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.sbn",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.sbx",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.shp",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.shp.xml",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Drainage.shx",
+          "schema:description": "Component or companion file for the drainage network line layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tfw",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tif",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tif.aux.xml",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tif.ovr",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tif.vat.cpg",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tif.vat.dbf",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_HS.tif.xml",
+          "schema:description": "Component or companion file for the study-area hillshade raster shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.CPG",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.dbf",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.prj",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.sbn",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.sbx",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.shp",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.shp.xml",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Intrusive.shx",
+          "schema:description": "Component or companion file for the intrusive-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.CPG",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.dbf",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.prj",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.sbn",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.sbx",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.shp",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.shp.xml",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Large.shx",
+          "schema:description": "Component or companion file for the large-watershed polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.CPG",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.dbf",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.prj",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.sbn",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.sbx",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.shp",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.shp.xml",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Mixed.shx",
+          "schema:description": "Component or companion file for the mixed-lithology catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.CPG",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.dbf",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.prj",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.sbn",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.sbx",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.shp",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.shp.xml",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Sample_Locations_Denudation_Rates.shx",
+          "schema:description": "Component or companion file for the sample-location point layer with denudation-rate attributes shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.CPG",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.dbf",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.prj",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.sbn",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.sbx",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.shp",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.shp.xml",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/ER_Shale.shx",
+          "schema:description": "Component or companion file for the shale-dominated catchment polygon layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.cpg",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.dbf",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.lyrx",
+          "schema:description": "ArcGIS layer-style file for the lithology layer shown in Figure 2.",
+          "schema:version": "1"
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.prj",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.sbn",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.sbx",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.shp",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.shp.xml",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "GIS/Lithology.shx",
+          "schema:description": "Component or companion file for the lithology layer shown in Figure 2.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Use together with the matching files that share the same dataset prefix."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-b53206672aebc03-20260411T003626317",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Denudation, solute export, landscape evolution modeling, and geographic information system data for the East River water",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/3027839"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/manifest/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-b53206672aebc03-20260411T003626317",
+    "schema:dateModified": "2026-04-15"
+  }
+}

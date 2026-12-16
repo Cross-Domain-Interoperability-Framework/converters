@@ -1,0 +1,117 @@
+File_Name,File_Description,Standard,Header_Rows,Column_or_Row_Name_Position,File_Path
+readme_Zheng_2026_KGML.pdf,Data package level readme. Contains data package summary; acknowledgements; and contact information.,N/A,-9999,-9999,/
+Zheng_2026_KGML_flmd.csv,File-level metadata that lists and describes all of the files contained in the data package.,ESS-DIVE FLMD v1; ESS-DIVE CSV v1,1,1,/
+Zheng_2026_KGML_dd.csv,"Data dictionary that defines column and row headers across all tabular data files (files ending in "".csv"" or "".tsv"") in the data package.",ESS-DIVE FLMD v1; ESS-DIVE CSV v1,1,1,/
+01_process_data.Rmd,"Processes source S19S sediment data into analysis-ready tables. Reads metadata, FTICR peak presence/absence and molecular-formula data, respiration, NPOC, biomass, sediment/water mass, grain-size, and precomputed thermodynamic-model output. Produces matched sediment datasets and s19s_sed_analysis_table.csv.",N/A,-9999,-9999,/
+02_mechanistic_model.Rmd,Uses the processed sediment analysis table to generate mechanistic predictions and estimate fitted/effective Vh values. Produces mechanistic_predictions.csv.,N/A,-9999,-9999,/
+03_kgml_residual_learning.Rmd,Fits KGML residual-correction models using mechanistic predictions and optional FTICR feature summaries. Performs cross-validation and produces KGML result tables and figures.,N/A,-9999,-9999,/
+04_validation_sensitivity_clean.Rmd,"Compares mechanistic, linear, random forest, XGBoost, KGML ablation, and KGML interaction models using grouped five-fold and leave-one-site-out cross-validation.",N/A,-9999,-9999,/
+05_transferability_clean.Rmd,"Evaluates model interpretability and feature importance using permutation importance, SHAP-style local explanations, and partial-dependence plots. Examines accessibility terms and their interactions with mechanistic predictions.",N/A,-9999,-9999,/
+build_supplementary_feature_family_figure.R,Builds the supplementary figure comparing model predictor importance aggregated by feature family.,N/A,-9999,-9999,/R
+build_supplementary_model_tables.py,Builds supplementary tables summarizing model results.,N/A,-9999,-9999,/R
+cv_helpers.R,Shared helper functions for cross-validation.,N/A,-9999,-9999,/R
+helpers.R,Shared helper functions and the shared PuOr figure palette.,N/A,-9999,-9999,/R
+model_variants.R,Defines model variants used by the KGML analysis workflow.,N/A,-9999,-9999,/R
+S19S_sed_therm_meta.csv,Peak-level FTICR-MS molecular formulas and substrate-explicit thermodynamic properties matched to S19S sediment site positions.,ESS-DIVE CSV v1,1,1,/derived
+kgml_bulk_fticr_rf_gam_correction_function.csv,Smoothed random-forest and generalized-additive-model residual correction functions projected along log10-transformed NPOC.,ESS-DIVE CSV v1,1,1,/derived
+kgml_bulk_fticr_sensitivity_predictions.csv,Held-out predictions from grouped and leave-one-site-out validation of KGML and pure machine-learning models using combined Bulk and FTICR predictors.,ESS-DIVE CSV v1,1,1,/derived
+low_all.csv,"Downstream peak-level sediment data combining FTICR-MS thermodynamic properties with respiration, NPOC, biomass, mass, and grain-size data.",ESS-DIVE CSV v1,1,1,/derived
+mechanistic_predictions.csv,Complete-case site-position data with fitted effective accessibility diagnostics and predictions from the global-Vh mechanistic model.,ESS-DIVE CSV v1,1,1,/derived
+mid_all.csv,"Midstream peak-level sediment data combining FTICR-MS thermodynamic properties with respiration, NPOC, biomass, mass, and grain-size data.",ESS-DIVE CSV v1,1,1,/derived
+s19s_sed_analysis_table.csv,"Site-position analysis table containing observed sediment measurements, FTICR-MS thermodynamic summaries, and calculated sediment properties.",ESS-DIVE CSV v1,1,1,/derived
+section34_pure_ml_importance_family.csv,"Pure random-forest and XGBoost importance aggregated by predictor family for Bulk, FTICR, and combined predictor sets.",ESS-DIVE CSV v1,1,1,/derived
+section34_vh0_025_050_100_importance_family.csv,"KGML permutation importance aggregated by predictor family for Bulk, FTICR, and combined predictor sets at three fixed Vh0 values.",ESS-DIVE CSV v1,1,1,/derived
+up_all.csv,"Upstream peak-level sediment data combining FTICR-MS thermodynamic properties with respiration, NPOC, biomass, mass, and grain-size data.",ESS-DIVE CSV v1,1,1,/derived
+clean_validation_metric_lollipop.pdf,Lollipop plot comparing model validation performance metrics.,N/A,-9999,-9999,/figures
+clean_validation_vh0_kgml_vs_pure.pdf,Comparison of KGML and pure machine-learning performance across prescribed mechanistic accessibility baselines (Vh0).,N/A,-9999,-9999,/figures
+clean_validation_vh0_kgml_vs_pure_all_predictor_sets.pdf,Comparison of KGML and pure machine-learning performance across Vh0 values for all predictor sets.,N/A,-9999,-9999,/figures
+clean_validation_vh0_kgml_vs_pure_main_text.pdf,Main-text figure comparing KGML and pure machine-learning performance across Vh0 values.,N/A,-9999,-9999,/figures
+clean_validation_vh0_rmse_sensitivity.pdf,Sensitivity of validation root-mean-square error (RMSE) to the prescribed mechanistic accessibility baseline Vh0.,N/A,-9999,-9999,/figures
+environment_dissimilarity_scatter.pdf,Scatter plot examining model transferability in relation to environmental dissimilarity.,N/A,-9999,-9999,/figures
+geographic_distance_scatter.pdf,Scatter plot examining model transferability in relation to geographic distance.,N/A,-9999,-9999,/figures
+kgml_approach_performance_lollipop.pdf,Lollipop plot comparing predictive performance among KGML approaches.,N/A,-9999,-9999,/figures
+kgml_bulk_fticr_rf_gam_correction_function.pdf,"Random-forest and generalized-additive-model residual correction functions using combined Bulk and FTICR predictors, displayed along log10-transformed NPOC.",N/A,-9999,-9999,/figures
+kgml_bulk_fticr_sensitivity_lollipop.pdf,Lollipop plot summarizing model sensitivity results for combined Bulk and FTICR predictors.,N/A,-9999,-9999,/figures
+kgml_gam_npoc_residual_subplot.pdf,Residual diagnostics for the generalized additive KGML model using NPOC.,N/A,-9999,-9999,/figures
+kgml_model_comparison_lollipop.pdf,Lollipop plot comparing predictive performance across KGML model variants.,N/A,-9999,-9999,/figures
+kgml_npoc_term_sensitivity.pdf,Sensitivity of KGML model performance to the representation of the NPOC predictor term.,N/A,-9999,-9999,/figures
+kgml_npoc_transform_ablation.pdf,Ablation comparison of NPOC transformations used in KGML models.,N/A,-9999,-9999,/figures
+kgml_npoc_vh0_sensitivity.pdf,Sensitivity of NPOC-based KGML results to the prescribed mechanistic accessibility baseline Vh0.,N/A,-9999,-9999,/figures
+kgml_pure_data_prediction_1to1.pdf,Predicted-versus-observed comparison with a one-to-one reference for pure data-driven models.,N/A,-9999,-9999,/figures
+kgml_pure_data_prediction_figure.pdf,Figure summarizing predictions from pure data-driven models.,N/A,-9999,-9999,/figures
+kgml_pure_data_residual_structure.pdf,Residual diagnostics for pure data-driven models.,N/A,-9999,-9999,/figures
+kgml_pure_model_performance_lollipop.pdf,Lollipop plot comparing predictive performance of pure data-driven models.,N/A,-9999,-9999,/figures
+kgml_residual_correction_supplement.pdf,Supplementary figure showing KGML residual corrections.,N/A,-9999,-9999,/figures
+kgml_residual_structure_all_variants.pdf,Residual diagnostics comparing all KGML variants represented in the figure.,N/A,-9999,-9999,/figures
+kgml_residual_structure_bulk.pdf,Residual diagnostics for KGML models using Bulk predictors.,N/A,-9999,-9999,/figures
+kgml_residual_structure_fticr.pdf,Residual diagnostics for KGML models using FTICR predictors.,N/A,-9999,-9999,/figures
+kgml_residual_structure_main.pdf,Main figure showing KGML residual structure.,N/A,-9999,-9999,/figures
+kgml_residual_structure_npoc.pdf,Residual diagnostics for NPOC-based KGML models.,N/A,-9999,-9999,/figures
+kgml_rf_gam_npoc_correction_function.pdf,Random-forest and generalized-additive-model residual correction functions in relation to NPOC.,N/A,-9999,-9999,/figures
+kgml_rf_gam_npoc_supplement.pdf,Supplementary comparison of random-forest and generalized-additive-model KGML corrections using NPOC.,N/A,-9999,-9999,/figures
+kgml_tree_model_comparison_grouped5fold.pdf,Comparison of tree-based model performance under grouped five-fold cross-validation.,N/A,-9999,-9999,/figures
+kgml_tree_model_comparison_loso.pdf,Comparison of tree-based model performance under leave-one-site-out cross-validation.,N/A,-9999,-9999,/figures
+mechanistic_global_vh_residual.pdf,Residual diagnostics for the mechanistic model using a global effective accessibility scale Vh.,N/A,-9999,-9999,/figures
+mechanistic_revised_figure2_theory.pdf,Composite figure illustrating theoretical responses of the mechanistic respiration model.,N/A,-9999,-9999,/figures
+mechanistic_revised_figure3_scenarios.pdf,Composite figure comparing mechanistic model scenarios.,N/A,-9999,-9999,/figures
+mechanistic_revised_figure4_vh_diagnostics.pdf,Composite diagnostic figure for the fitted effective accessibility scale Vh.,N/A,-9999,-9999,/figures
+mechanistic_scenario1_thermo_npoc.pdf,Mechanistic scenario examining thermodynamic properties and NPOC.,N/A,-9999,-9999,/figures
+mechanistic_scenario2_biomass.pdf,Mechanistic scenario examining the biomass contribution to modeled respiration.,N/A,-9999,-9999,/figures
+mechanistic_scenario3_chemistry_accessibility.pdf,Mechanistic scenario examining chemical properties and effective accessibility.,N/A,-9999,-9999,/figures
+mechanistic_scenario4_accessibility_only.pdf,Mechanistic scenario examining effective accessibility alone.,N/A,-9999,-9999,/figures
+mechanistic_theory_cb.pdf,Theoretical mechanistic model response to the quantity labeled cb in the generating analysis.,N/A,-9999,-9999,/figures
+mechanistic_theory_npoc.pdf,Theoretical mechanistic model response to NPOC.,N/A,-9999,-9999,/figures
+mechanistic_theory_vh.pdf,Theoretical mechanistic model response to the effective accessibility scale Vh.,N/A,-9999,-9999,/figures
+mechanistic_theory_y.pdf,Theoretical mechanistic model response to the quantity labeled y in the generating analysis.,N/A,-9999,-9999,/figures
+mechanistic_vh_distribution.pdf,Distribution of fitted effective accessibility values Vh.,N/A,-9999,-9999,/figures
+mechanistic_vh_vs_biomass_npoc.pdf,Relationships of fitted effective accessibility Vh with biomass and NPOC.,N/A,-9999,-9999,/figures
+mechanistic_vh_vs_npoc_ssa.pdf,Relationships of fitted effective accessibility Vh with NPOC and the sediment surface-area proxy.,N/A,-9999,-9999,/figures
+process_example_grain_size_volume.pdf,Example sediment grain-size distribution expressed as volume fractions.,N/A,-9999,-9999,/figures
+process_example_grain_size_weight.pdf,Example sediment grain-size distribution expressed as weight fractions.,N/A,-9999,-9999,/figures
+process_site_data_completeness.pdf,Summary of data completeness across sampling sites.,N/A,-9999,-9999,/figures
+process_site_map_all.pdf,Map of sampling sites included in the data-processing workflow.,N/A,-9999,-9999,/figures
+review_broader_shapley_pure_rf_vs_fixed_kgml_top15.pdf,Comparison of the top 15 predictors identified by Shapley-based importance for pure random forest and KGML with a fixed accessibility baseline.,N/A,-9999,-9999,/figures
+review_fixed_vh0_025_partial_dependence.pdf,Partial-dependence diagnostics for KGML using a prescribed Vh0 of 0.25.,N/A,-9999,-9999,/figures
+review_fixed_vh0_025_pdp_mechanistic_by_accessibility.pdf,Partial-dependence diagnostics examining the mechanistic predictor across accessibility conditions for KGML using Vh0 = 0.25.,N/A,-9999,-9999,/figures
+review_fixed_vh0_interpretability_importance_top15.pdf,Top 15 predictor importance results for KGML with a fixed prescribed Vh0.,N/A,-9999,-9999,/figures
+review_fixed_vh0_loso_rmse_sensitivity.pdf,Sensitivity of leave-one-site-out RMSE to the prescribed mechanistic accessibility baseline Vh0.,N/A,-9999,-9999,/figures
+review_fixed_vh0_rmse_sensitivity.pdf,Sensitivity of model RMSE to the prescribed mechanistic accessibility baseline Vh0.,N/A,-9999,-9999,/figures
+review_grouped_cv_1to1_by_model.pdf,"Predicted-versus-observed plots by model under grouped cross-validation, with one-to-one reference lines.",N/A,-9999,-9999,/figures
+review_grouped_cv_1to1_selected_models.pdf,"Predicted-versus-observed plots for selected models under grouped cross-validation, with one-to-one reference lines.",N/A,-9999,-9999,/figures
+review_grouped_cv_rmse_comparison.pdf,Comparison of model RMSE under grouped cross-validation.,N/A,-9999,-9999,/figures
+review_kgml_advantage_metrics.pdf,Performance metrics used to assess the predictive advantage of KGML.,N/A,-9999,-9999,/figures
+review_kgml_advantage_residual_kgml_interaction.pdf,Residual diagnostics for the KGML interaction model used in the assessment of KGML predictive advantage.,N/A,-9999,-9999,/figures
+review_kgml_advantage_residual_xgboost.pdf,Residual diagnostics for XGBoost used in the assessment of KGML predictive advantage.,N/A,-9999,-9999,/figures
+review_kgml_advantage_summary.pdf,Summary figure assessing KGML predictive advantage through performance and residual diagnostics.,N/A,-9999,-9999,/figures
+review_residual_structure_linear_model.pdf,Residual diagnostics for the linear model.,N/A,-9999,-9999,/figures
+review_residual_structure_pure_data_models.pdf,Residual diagnostics comparing pure data-driven models.,N/A,-9999,-9999,/figures
+review_residual_structure_pure_rf.pdf,Residual diagnostics for the pure random-forest model.,N/A,-9999,-9999,/figures
+review_residual_structure_pure_xgboost.pdf,Residual diagnostics for the pure XGBoost model.,N/A,-9999,-9999,/figures
+review_revised_permutation_importance_top15.pdf,Top 15 predictors ranked by permutation importance in the revised model analysis.,N/A,-9999,-9999,/figures
+review_selected_model_statistics_lollipop.pdf,Lollipop plot of performance statistics for selected models.,N/A,-9999,-9999,/figures
+review_spatial_extrapolation_rmse.pdf,Model RMSE under spatial extrapolation validation.,N/A,-9999,-9999,/figures
+review_spatial_holdout_blocks.pdf,Spatial block design used to define held-out validation data.,N/A,-9999,-9999,/figures
+section34_heldout_permutation_importance_top15.pdf,Top 15 predictors ranked by permutation importance evaluated on held-out data.,N/A,-9999,-9999,/figures
+section34_pure_ml_importance_family_diagnostic.pdf,Diagnostic comparison of pure machine-learning predictor importance aggregated by feature family.,N/A,-9999,-9999,/figures
+section34_residual_correction_pdp_surface.pdf,Partial-dependence surface illustrating the modeled residual correction.,N/A,-9999,-9999,/figures
+section34_residual_structure_vh0_010.pdf,Residual diagnostics for KGML using a prescribed Vh0 of 0.10.,N/A,-9999,-9999,/figures
+section34_supp_delta_rmse_all_predictor_sets.pdf,Supplementary comparison of differences in RMSE across all predictor sets.,N/A,-9999,-9999,/figures
+section34_supp_importance_family_all_predictor_sets.pdf,Supplementary comparison of predictor importance aggregated by feature family across all predictor sets.,N/A,-9999,-9999,/figures
+section34_vh0_competition_vs_pure_ml.pdf,Comparison of KGML and pure machine-learning performance across prescribed Vh0 values.,N/A,-9999,-9999,/figures
+section34_vh0_importance_comparison.pdf,Comparison of predictor importance across prescribed Vh0 values.,N/A,-9999,-9999,/figures
+section34_vh0_importance_family_shift.pdf,Changes in predictor importance aggregated by feature family across prescribed Vh0 values.,N/A,-9999,-9999,/figures
+section34_vh0_sensitivity_3panel.pdf,Three-panel summary of model sensitivity to the prescribed mechanistic accessibility baseline Vh0.,N/A,-9999,-9999,/figures
+section34_vh0_sensitivity_lollipop_diagnostic.pdf,Lollipop diagnostic plot of model sensitivity to prescribed Vh0 values.,N/A,-9999,-9999,/figures
+section34_vh0_sensitivity_with_pure_ml_refs.pdf,KGML sensitivity to prescribed Vh0 values with pure machine-learning reference results.,N/A,-9999,-9999,/figures
+section35_spatial_block_bias_rmse.pdf,Model bias and RMSE evaluated using spatial holdout blocks.,N/A,-9999,-9999,/figures
+section35_spatial_holdout_design.pdf,Design of the spatial holdout validation used to assess model transferability.,N/A,-9999,-9999,/figures
+section35_spatial_transfer_diagnostics.pdf,Diagnostic plots assessing model transfer across spatial holdout groups.,N/A,-9999,-9999,/figures
+section35_spatial_vh0_competition_vs_pure_ml.pdf,Comparison of KGML and pure machine-learning spatial transfer performance across prescribed Vh0 values.,N/A,-9999,-9999,/figures
+section35_transferability_summary.pdf,Summary figure of model transferability results.,N/A,-9999,-9999,/figures
+supplement_feature_family_importance_comparison.pdf,Supplementary comparison of model predictor importance aggregated by feature family.,N/A,-9999,-9999,/figures
+supplement_feature_family_importance_comparison.png,Supplementary comparison of model predictor importance aggregated by feature family.,N/A,-9999,-9999,/figures
+supplement_fticr_inferred_om_site_variation.pdf,Supplementary figure showing variation among sites in organic-matter properties inferred from FTICR-MS.,N/A,-9999,-9999,/figures
+transferability_distance_rho_summary.pdf,Summary of correlation coefficients relating model transferability diagnostics to distance or dissimilarity.,N/A,-9999,-9999,/figures
+transferability_loso_performance_lollipop.pdf,Lollipop plot comparing model performance under leave-one-site-out validation.,N/A,-9999,-9999,/figures
+tree_based_performance_lollipop.pdf,Lollipop plot comparing predictive performance of tree-based models.,N/A,-9999,-9999,/figures
+vh0_importance_family_shift.pdf,Changes in predictor importance aggregated by feature family across prescribed Vh0 values.,N/A,-9999,-9999,/figures

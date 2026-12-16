@@ -1,0 +1,9 @@
+﻿column_or_row_name,unit,definition,column_or_row_long_name,data_type,missing_value_code
+DATE,yyyy-mm-dd,Date of collecting biomass measurements,N/A,date,NAN
+SITE,N/A,Descriptive identifier indicating site as Creek Bank (CB) or Marsh Interior (MI),N/A,text,NAN
+PLOT,N/A,Descriptive identifier of plot number and site,N/A,text,NAN
+PLANT_TAG,N/A,Tag number on plant,N/A,numeric,NAN
+STEM_DENSITY,stems/m2,"Predicted amount of stems in a square meter, calculated by dividing the individual stem count by the area of the plot. ",N/A,numeric,NAN
+MAX_HEIGHT,cm,"The largest recorded height of the sample, taken from either height_leaf_br, height_leaf_gr, height_flower_br, or height_flower_gr",MAXIMUM_HEIGHT,numeric,NAN
+MASS_P_STEM,g,"The predicted individual plant biomass, calculated using a linear regression model derived from dry weight and height data. A best fit linear equation was generated from non flowering samples from which both dry weight and stem height were calculated, and then this equation was applied to estimate dry weight of non flowering plants for which only height data was available.  ",MASS_PER_STEM,numeric,NAN
+MASS_P_PLOT,g/m2,"The predicted dry biomass in a plot, calculated by multiplying predicted individual plant biomass by the stem density in the stem's respective plot. ",MASS_PER_PLOT,numeric,NAN

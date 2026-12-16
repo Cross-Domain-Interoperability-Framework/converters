@@ -1,0 +1,1025 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdif": "https://w3id.org/cdif/"
+  },
+  "@id": "https://doi.org/10.15485/17427401",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/17427401",
+    "schema:url": "https://doi.org/10.15485/17427401"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/17427401",
+  "schema:name": "Replication code for: 'Topography structures tree-growth sensitivity to climate, but not its temporal stability in subalpine conifer forests'",
+  "schema:description": "This repository contains the R code used for data processing, analysis, and figure/table generation in H. M. Worsham et al. (2026), 'Topography structures tree-growth sensitivity to climate, but not its temporal stability in subalpine conifer forests', in Global Change Biology. The study evaluates how local physiography structures the radial-growth sensitivity of subalpine fir (Abies lasiocarpa) and Engelmann spruce (Picea engelmannii) to regional climate variability, climate extremes, and temporal changes in growth-climate coupling in the Upper Gunnison River Basin, Colorado, USA. The analyses use a tree-ring network developed from 598 trees at 15 sites. Annual growth was compared with monthly precipitation, monthly temperature, and monthly moisture availability, quantified with the standardized precipitation evapotranspiration index (SPEI), and with site-level gradients in elevation, heat load, and topographic wetness.\n\nThe code repository is compressed into a single .zip archive (dendro_code_public.zip), which must be unzipped to access constituent files. The file 'dendro_code_user_guide.md' provides an overview of the repository structure, the function of scripts, and steps for reproducing the workflow. All repository files can be opened in the open-source R statistical computing environment. This code archive is a companion to the manuscript's public data package: (doi:10.15485/17427402). Reproducing the analytical workflow requires downloading both this code repository and the data archive, and then unzipping the data package into the code repository's ./data directory.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Worsham, H. Marshall",
+        "schema:givenName": "H. Marshall",
+        "schema:familyName": "Worsham",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-7924-040X",
+          "schema:url": "https://orcid.org/0000-0001-7924-040X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "hmworsham@lbl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Brice, Becky",
+        "schema:givenName": "Becky",
+        "schema:familyName": "Brice",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0023-5988",
+          "schema:url": "https://orcid.org/0000-0003-0023-5988"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "U.S. Geological Survey"
+        },
+        "schema:email": "rbrice@usgs.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Henry, Hilary",
+        "schema:givenName": "Hilary",
+        "schema:familyName": "Henry",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of California Berkeley"
+        },
+        "schema:email": "hil.henry@gmail.com"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kueppers, Lara M.",
+        "schema:givenName": "Lara M.",
+        "schema:familyName": "Kueppers",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-8134-3579",
+          "schema:url": "https://orcid.org/0000-0002-8134-3579"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of California Berkeley"
+        },
+        "schema:email": "lmkueppers@lbl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Worsham, H. Marshall",
+        "schema:givenName": "H. Marshall",
+        "schema:familyName": "Worsham",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-7924-040X",
+          "schema:url": "https://orcid.org/0000-0001-7924-040X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Lawrence Berkeley National Laboratory"
+        },
+        "schema:email": "hmworsham@lbl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Bagshaw, Sophia",
+      "schema:givenName": "Sophia",
+      "schema:familyName": "Bagshaw",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "University of California Berkeley"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Katz, Jessica",
+      "schema:givenName": "Jessica",
+      "schema:familyName": "Katz",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "University of California Berkeley"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Albert, Quinn",
+      "schema:givenName": "Quinn",
+      "schema:familyName": "Albert",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "University of California Berkeley"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Ta, Katelyn",
+      "schema:givenName": "Katelyn",
+      "schema:familyName": "Ta",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "University of California Berkeley"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Henderson, Amanda",
+      "schema:givenName": "Amanda",
+      "schema:familyName": "Henderson",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Rocky Mountain Biological Laboratory"
+      }
+    },
+    {
+      "@type": [
+        "schema:Person"
+      ],
+      "schema:name": "Powell, Thomas",
+      "schema:givenName": "Thomas",
+      "schema:familyName": "Powell",
+      "schema:affiliation": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "The University of the South"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Integrating tree hydraulic trait, forest stand structure, and topographic controls on ecohydrologic function in a Rocky Mountain subalpine watershed",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "a69ad334-b336-4aae-99fa-b7105872d994"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kueppers, Lara",
+        "schema:givenName": "Lara",
+        "schema:familyName": "Kueppers",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of California, Berkeley"
+        },
+        "schema:email": "lmkueppers@berkeley.edu"
+      }
+    }
+  ],
+  "schema:datePublished": "2026",
+  "schema:dateModified": "2026-11-30",
+  "schema:keywords": [
+    "dendrochronology",
+    "topoclimate",
+    "stationarity",
+    "growth-climate sensitivity",
+    "climate extremes",
+    "refugia",
+    "subalpine forests",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "EARTH SCIENCE > CLIMATE INDICATORS > BIOSPHERIC INDICATORS"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > VEGETATION > TREE RINGS"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > PRECIPITATION AMOUNT"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > ECOSYSTEMS > TERRESTRIAL ECOSYSTEMS > FORESTS > TEMPERATE CONIFEROUS FOREST"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "standardized precipitation evapotranspiration index"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "38.80584 -107.08261 38.98397 -106.85773"
+      },
+      "schema:description": "The study sites are located in the Upper Gunnison River Basin of the central Colorado Rocky Mountains, USA, within 15 subalpine forest plots spanning the East River and Ohio Creek watersheds."
+    }
+  ],
+  "schema:temporalCoverage": [
+    "1910-10-01/2018-09-30"
+  ],
+  "schema:measurementTechnique": [
+    "Tree-ring records were developed from 598 subalpine fir and Engelmann spruce cores sampled at 15 sites in the Upper Gunnison River Basin (Colorado, USA). Sampling plots were stratified across gradients in elevation, potential heat load, and topographic convergence. Increment cores were prepared, crossdated visually and statistically, measured for ring width, detrended into ring-width-index series, and averaged with biweight robust means to produce standard and residual chronologies at both watershed and local site scales.",
+    "Monthly climate predictors, 1911–2018, were assembled from station and gridded products, including breakpoint-corrected air temperature and precipitation from a National Oceanic and Atmospheric Administration (NOAA) weather station and Berkeley Earth and the University of East Anglia Climatic Research Unit (CRU) potential evapotranspiration. These products were merged into analysis-ready monthly temperature, precipitation, climatic water balance, and standardized precipitation evapotranspiration (SPEI) time series, then aligned with annual growth years to evaluate lagged growing-season and prior-season climate controls on radial growth.",
+    "Growth-climate sensitivity was quantified with Spearman correlations between residual chronologies and monthly climate variables, then related to elevation, heat load, topographic wetness, stand basal area, and chronology attributes using multivariate linear models. Temporal stability was tested with 30–54 year moving-window Spearman correlation surfaces and stationary-bootstrap trajectory tests. Growth responses to discrete dry, wet, hot, and cool events were summarized with resistance and resilience indices and compared across compound climate-extreme classes and topographic gradients.",
+    "Please see detailed methods in the associated publication, Worsham et al. (2026a)."
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DE-AC02-05CH11231"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Worsham, H. M.; Brice, B.; Henry, H.; and Kueppers, L. M. 2026a. 'Topography structures tree-growth sensitivity to climate, but not its temporal stability in subalpine conifer forests.' Accepted for publication in Global Change Biology 11-05-2026.",
+    "Worsham, H. M.; Brice, B.; Henry, H.; Kueppers, L. M. 2026. Data from: 'Topography structures tree-growth sensitivity to climate, but not its temporal stability in subalpine conifer forests'. Integrating tree hydraulic trait, forest stand structure, and topographic controls on ecohydrologic function in a Rocky Mountain subalpine watershed, ESS-DIVE repository. Dataset. doi:10.15485/17427402."
+  ],
+  "dcterms:bibliographicCitation": "Worsham H M; Brice B; Henry H; Kueppers L M (2026): Replication code for: 'Topography structures tree-growth sensitivity to climate, but not its temporal stability in subalpine conifer forests'. Integrating tree hydraulic trait, forest stand structure, and topographic controls on ecohydrologic function in a Rocky Mountain subalpine watershed. Dataset. doi:10.15485/17427401",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload",
+        "schema:Collection"
+      ],
+      "schema:name": "er_dendrochronology_code_public.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-4378c88c583c517-20261130T172847813",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "26688263 B",
+      "schema:identifier": "ess-dive-4378c88c583c517-20261130T172847813",
+      "schema:hasPart": [
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "README.md",
+          "schema:description": "Top-level Markdown readme describing the companion R replication-code archive, software requirements, repository layout, data-ingest instructions, workflow order, and file-level documentation.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/README.md",
+          "schema:description": "Repository Markdown readme describing the R research compendium, external data requirements, workflow order, and files used to reproduce the associated manuscript.",
+          "schema:version": "1"
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/DESCRIPTION",
+          "schema:description": "R package DESCRIPTION file defining the research compendium metadata, package version, authors, license, imports, and dependencies.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R DESCRIPTION"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/NAMESPACE",
+          "schema:description": "Generated R package NAMESPACE file listing helper functions exported from source files in R/.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R NAMESPACE"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/er-dendrochronology.Rproj",
+          "schema:description": "RStudio project file for opening and configuring the R research compendium.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "RStudio Project"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/config/config.yml",
+          "schema:description": "YAML configuration file storing R package names and local paths used by the analysis scripts for data ingest and output.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "YAML"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/config/r_session_info.txt",
+          "schema:description": "Plain-text R session information for the development environment used to build the code archive.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "Plain text"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/R/corr_analysis.R",
+          "schema:description": "R source file defining helper functions for full-record tree growth-climate correlation analyses.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/R/dendro.helpers.R",
+          "schema:description": "R source file defining general helper functions used across tree-ring data-processing and analysis scripts.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/R/extreme_analyses.R",
+          "schema:description": "R source file defining helper functions for climate-extreme resistance and recovery analyses.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/R/stationarity_analyses.R",
+          "schema:description": "R source file defining helper functions for moving-window trajectory tests and stationary bootstraps.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/R/tdpcca.R",
+          "schema:description": "R source file defining helper functions for moving-window correlation-surface analyses.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/ms/ms_figs/figure_*.pdf",
+          "schema:description": "Generated PDF files for main-text and supplementary manuscript figures.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "PDF"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Wildcard covers figure_1.pdf through figure_8.pdf and figure_S1.pdf through figure_S14.pdf."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/ms/ms_tables/table_*.tex",
+          "schema:description": "Generated LaTeX files for main-text and supplementary manuscript tables.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "LaTeX"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Wildcard covers table_1.tex, table_2.tex, table_s1.tex, table_s2.tex, and table_s3.tex."
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.00_check_detrending_sensitivity.R",
+          "schema:description": "R analysis script evaluating whether full-record growth-climate correlations are robust to the detrending strategy used in the main analyses.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.01_rwl_series_reports.Rmd",
+          "schema:description": "R Markdown analysis notebook generating quality-control summaries for raw tree-ring series.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.02_create_chronologies.R",
+          "schema:description": "R analysis script creating standard, residual, and ARSTAN chronologies from detrended ring-width-index data.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.03_calculate_stand_density.R",
+          "schema:description": "R analysis script calculating site stand density and basal area from forest demography data for use by downstream models.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.04_prep_noaa_climate_data.R",
+          "schema:description": "R analysis script subsetting, cleaning, and homogenizing NOAA GHCN precipitation records.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.05_prep_berkeleyearth_temp_data.R",
+          "schema:description": "R analysis script subsetting, cleaning, and applying quality-assurance filters to Berkeley Earth breakpoint-corrected temperature data.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/00.06_collate_climate_data.Rmd",
+          "schema:description": "R Markdown analysis notebook processing and collating temperature, precipitation, potential evapotranspiration, climatic water balance, and SPEI data into analysis-ready climate products.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/01.00_dendro_sumstats.Rmd",
+          "schema:description": "R Markdown analysis notebook generating dendrochronological summary tables by site and species.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/01.01_first-order_analyses.Rmd",
+          "schema:description": "R Markdown analysis notebook running descriptive analyses of tree-ring data.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/01.02_first-order-meta-analyses.Rmd",
+          "schema:description": "R Markdown analysis notebook evaluating relationships among chronology summaries and site physiographic characteristics.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/02.00_correlation_functions.Rmd",
+          "schema:description": "R Markdown analysis notebook fitting full-record correlation functions between tree growth and monthly climate variables.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/02.01_lm.Rmd",
+          "schema:description": "R Markdown analysis notebook modeling site-level growth-moisture sensitivity as a function of topography and stand structure.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/02.02_resistance_resilience.R",
+          "schema:description": "R analysis script quantifying radial-growth resistance and recovery after dry, wet, hot, and cool climate extremes.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/02.03_tdcca.Rmd",
+          "schema:description": "R Markdown analysis notebook generating multi-scale moving-window Spearman correlation surfaces between tree growth and climate.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/02.04_process_model.Rmd",
+          "schema:description": "R Markdown analysis notebook running process-model simulations used to evaluate seasonal climate controls on observed growth-climate relationships.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/inst/notebooks/02.05_stationarity_tests.Rmd",
+          "schema:description": "R Markdown analysis notebook testing for directional temporal change in growth-climate correlations using stationary bootstraps.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R Markdown"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "schema:MediaObject"
+          ],
+          "schema:name": "dendro_code_public/man/*.Rd",
+          "schema:description": "Generated R documentation files for functions exported from source files in R/.",
+          "schema:version": "1",
+          "schema:additionalProperty": [
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "standard",
+              "schema:value": "R documentation"
+            },
+            {
+              "@type": [
+                "schema:PropertyValue"
+              ],
+              "schema:name": "notes",
+              "schema:value": "Wildcard covers every .Rd man page for exported helper functions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "dendro_code_user_guide.md",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b495b034ed89fac-20261106T172355596",
+      "schema:encodingFormat": [
+        "text/markdown"
+      ],
+      "schema:contentSize": "16129 B",
+      "schema:identifier": "ess-dive-b495b034ed89fac-20261106T172355596"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5aa308e1cdcebbf-20261106T172452284",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "6601 B",
+      "schema:identifier": "ess-dive-5aa308e1cdcebbf-20261106T172452284",
+      "schema:description": "ESS-DIVE file-level metadata for the companion R replication-code archive.",
+      "schema:version": "1",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "notes",
+          "schema:value": "No CSV data payload files are present in this code archive; hidden .git and .DS_Store files were excluded."
+        }
+      ]
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-dd0328ac3aa322e-20261130T172854270",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Replication code for: 'Topography structures tree-growth sensitivity to climate, but not its temporal stability in subal",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/17427401"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/manifest/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-dd0328ac3aa322e-20261130T172854270",
+    "schema:dateModified": "2026-11-30"
+  }
+}

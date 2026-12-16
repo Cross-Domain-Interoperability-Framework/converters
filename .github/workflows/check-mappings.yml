@@ -1,5 +1,6 @@
 # Do the SOSO, Croissant and OHDSI mapping tables still describe what the converters do,
-# and does the NIAID table, which drives its converter, cover the committed examples?
+# and do the NIAID and ESS-DIVE tables, which drive their converters, cover the
+# committed examples?
 #
 # These converters carry SSSOM tables that document, rather than drive, the
 # conversion (SOSO and OHDSI do not read their tables at all; Croissant reads
@@ -8,7 +9,11 @@
 # term the converter carries that no row mentions, a subject_class filed on the
 # wrong class. All of it looks exactly like the mapping simply not being there.
 #
-# The two checkers make that drift loud and exit non-zero on it. Both need no
+# A table that drives its converter cannot drift that way. What can go wrong there
+# is a row the converter skips without saying so, or a name in a record that no
+# row reads; the NIAID and ESS-DIVE checkers report those.
+#
+# The checkers make that drift loud and exit non-zero on it. They need no
 # third-party packages -- the converters guard their detect_conformance import
 # and the checks run with detection off -- so this job cannot go red for a
 # reason unrelated to what it checks (and needs no submodule checkout).
@@ -35,6 +40,10 @@ on:
       - "NIAID/check_niaid_mappings.py"
       - "NIAID/niaidExamples/**"
       - "mappings/niaid-to-cdif.sssom.yml"
+      - "ESSDIVE/essdive_to_cdif.py"
+      - "ESSDIVE/check_essdive_mappings.py"
+      - "ESSDIVE/examples/**"
+      - "mappings/essdive-to-cdif.sssom.yml"
       - "sssom_engine.py"
       - "mappings/*.sssom.tsv"
       - ".github/workflows/check-mappings.yml"
@@ -56,6 +65,10 @@ on:
       - "NIAID/check_niaid_mappings.py"
       - "NIAID/niaidExamples/**"
       - "mappings/niaid-to-cdif.sssom.yml"
+      - "ESSDIVE/essdive_to_cdif.py"
+      - "ESSDIVE/check_essdive_mappings.py"
+      - "ESSDIVE/examples/**"
+      - "mappings/essdive-to-cdif.sssom.yml"
       - "sssom_engine.py"
       - "mappings/*.sssom.tsv"
       - ".github/workflows/check-mappings.yml"
@@ -81,3 +94,6 @@ jobs:
 
       - name: Check the NIAID mapping table against the converter and examples
         run: python NIAID/check_niaid_mappings.py
+
+      - name: Check the ESS-DIVE mapping table against the converter and examples
+        run: python ESSDIVE/check_essdive_mappings.py

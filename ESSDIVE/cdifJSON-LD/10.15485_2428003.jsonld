@@ -1,0 +1,1578 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://doi.org/10.15485/2428003",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.15485/2428003",
+    "schema:url": "https://doi.org/10.15485/2428003"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/2428003",
+  "schema:name": "Laboratory time series moisture manipulative experiment from sediment across the contiguous US: time series aerobic respiration and geochemistry (v2)",
+  "schema:description": "This dataset supports a broader study examining the effects of wetting and drying on hyporheic zone respiration across the contiguous United States (CONUS). The dataset provides data generated from a laboratory moisture manipulation experiment. The contents include time series aerobic respiration and moisture; dissolved oxygen; sediment geochemistry data; and field metadata (including qualitative information on instream and river corridor characteristics).\n\nSamples were collected as part of the WHONDRS CONUS-Scale Model-Sample Study (CM). This study was designed following ICON (integrated, coordinated, open, and networked) principles to facilitate a model-experiment (ModEx) iteration approach, leveraging crowdsourced sampling across the CONUS. The data package associated with the CM study is available at https://data.ess-dive.lbl.gov/view/doi:10.15485/1923689. CM sampling began in April 2022 and ended in October 2023. This study uses subsamples from a subset of CM samples collected between June 2022 and June 2023. The original field samples were labeled as CM_###. Subsequent subsamples for this study were labeled as EC_###. The labels from the field samples and the EC subsamples can be mapped directly based on the digits following the prefix and underscore (i.e., EC_001 is a subsample from CM_001). See the critical details section below for more details on sample naming.\n\nThis data package was originally published in August 2024. It was updated in February 2026 (v2; new and modified files). See the change history section in the readme for more details.\n\nFor details on how to navigate this data package, see this infographic from the River Corridor SFA https://data.ess-dive.lbl.gov/portals/PNNLRiverCorridorSFA/About.\n\nThis dataset is comprised of one folder of raw Fourier transform ion cyclotron resonance mass spectrometry (FTICR-MS) data and one main data folder containing (1) file-level metadata; (2) data dictionary; (3) field metadata; (4) readme; (5) field protocol; and a (6) a subfolder with sediment sample data from the incubation experiment. The sample data subfolder contains (1) dissolved organic carbon (DOC, measured as non-purgeable organic carbon, NPOC); (2) total nitrogen (TN); (3) adenosine triphosphate (ATP); (4) percent carbon and nitrogen; (5) effect size; (6) iron (II); (7) gravimetric moisture; (8) respiration rates and raw dissolved oxygen values; (9) specific conductance; (10) pH; (11) temperature; (12) a summary containing median values of each data type for each treatment (wet and dry); (13) methods codes; (14) FTICR-MS methods; and (15) a subfolder of 9.4 Tesla FTICR-MS data. This folder contains three subfolders, one containing the sediment .xml data files, one containing the sediment CoreMS output files, the other containing instructions and scripts for processing the files in CoreMS (https://github.com/EMSL-Computing/CoreMS). All files are .csv, .pdf, .R, .ref, or .xml.",
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Laan, Maggi",
+        "schema:givenName": "Maggi",
+        "schema:familyName": "Laan",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0256-3822",
+          "schema:url": "https://orcid.org/0000-0002-0256-3822"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "maggi.laan@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Danczak, Robert E.",
+        "schema:givenName": "Robert E.",
+        "schema:familyName": "Danczak",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1396-192X",
+          "schema:url": "https://orcid.org/0000-0003-1396-192X"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "robert.danczak@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Delgado, Dillman",
+        "schema:givenName": "Dillman",
+        "schema:familyName": "Delgado",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6652-6775",
+          "schema:url": "https://orcid.org/0000-0001-6652-6775"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "dillman.delgadoparedes@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Forbes, Brieanne",
+        "schema:givenName": "Brieanne",
+        "schema:familyName": "Forbes",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9240-9687",
+          "schema:url": "https://orcid.org/0000-0001-9240-9687"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "brieanne.forbes@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Garayburu-Caruso, Vanessa A.",
+        "schema:givenName": "Vanessa A.",
+        "schema:familyName": "Garayburu-Caruso",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-3383-6237",
+          "schema:url": "https://orcid.org/0000-0003-3383-6237"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "vanessa.garayburu-caruso@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Goldman, Amy E.",
+        "schema:givenName": "Amy E.",
+        "schema:familyName": "Goldman",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-0490-6451",
+          "schema:url": "https://orcid.org/0000-0003-0490-6451"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "amy.goldman@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Gonzalez, Brianna I.",
+        "schema:givenName": "Brianna I.",
+        "schema:familyName": "Gonzalez",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "brianna.gonzalez@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Kaufman, Matthew H.",
+        "schema:givenName": "Matthew H.",
+        "schema:familyName": "Kaufman",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1498-8219",
+          "schema:url": "https://orcid.org/0000-0003-1498-8219"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "matthew.kaufman@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "McKever, Sophia A.",
+        "schema:givenName": "Sophia A.",
+        "schema:familyName": "McKever",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "sophia.mckever@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Norris, Cooper",
+        "schema:givenName": "Cooper",
+        "schema:familyName": "Norris",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0002-7572-4655",
+          "schema:url": "https://orcid.org/0009-0002-7572-4655"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "cooper.norris@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Ocejo, Juan Alberto",
+        "schema:givenName": "Juan Alberto",
+        "schema:familyName": "Ocejo",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0007-6027-0933",
+          "schema:url": "https://orcid.org/0009-0007-6027-0933"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Arizona"
+        },
+        "schema:email": "albocejo@arizona.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Powers-McCormack, Beck",
+        "schema:givenName": "Beck",
+        "schema:familyName": "Powers-McCormack",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0005-2125-1268",
+          "schema:url": "https://orcid.org/0009-0005-2125-1268"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "bibi.powers-mccormack@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Renteria, Lupita",
+        "schema:givenName": "Lupita",
+        "schema:familyName": "Renteria",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-5035-5924",
+          "schema:url": "https://orcid.org/0000-0001-5035-5924"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "lupita.renteria@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Rod, Kenton A.",
+        "schema:givenName": "Kenton A.",
+        "schema:familyName": "Rod",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-1818-9094",
+          "schema:url": "https://orcid.org/0000-0003-1818-9094"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "kenton.rod@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Scheibe, Timothy D.",
+        "schema:givenName": "Timothy D.",
+        "schema:familyName": "Scheibe",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-8864-5772",
+          "schema:url": "https://orcid.org/0000-0002-8864-5772"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "tim.scheibe@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Tfaily, Malak M.",
+        "schema:givenName": "Malak M.",
+        "schema:familyName": "Tfaily",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-3036-2833",
+          "schema:url": "https://orcid.org/0000-0002-3036-2833"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "University of Arizona/Pacific Northwest National Laboratory"
+        },
+        "schema:email": "tfaily@email.arizona.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Stegen, James C.",
+        "schema:givenName": "James C.",
+        "schema:familyName": "Stegen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9135-7424",
+          "schema:url": "https://orcid.org/0000-0001-9135-7424"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "James.Stegen@pnnl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "WHONDRS Consortium, The",
+        "schema:givenName": "The",
+        "schema:familyName": "WHONDRS Consortium",
+        "schema:email": "WHONDRS@pnnl.gov"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Stegen, James C.",
+        "schema:givenName": "James C.",
+        "schema:familyName": "Stegen",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-9135-7424",
+          "schema:url": "https://orcid.org/0000-0001-9135-7424"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "james.stegen@pnnl.gov"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "Early Career Research Program: Watershed Perturbation-Response Traits Derived Through Ecological Theory - Worldwide Hydrobiogeochemistry Observation Network for Dynamic River Systems (WHONDRS)",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "1fc0556d-c136-4e76-8f1d-f97534066fd5"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "principalInvestigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Stegen, James",
+        "schema:givenName": "James",
+        "schema:familyName": "Stegen",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Pacific Northwest National Laboratory"
+        },
+        "schema:email": "james.stegen@pnnl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2024-08-01",
+  "schema:dateModified": "2026-02-19",
+  "schema:keywords": [
+    "River corridor",
+    "Sediment",
+    "Freshwater",
+    "Hydrology",
+    "Hydraulic exchange",
+    "River",
+    "Stream",
+    "Watershed",
+    "Catchment",
+    "Biogeochemistry",
+    "Hydrobiogeochemical function",
+    "Hyporheic zone",
+    "ICON",
+    "Intermittent",
+    "Non-perennial",
+    "Wetting and drying",
+    "Manipulative laboratory experiment",
+    "Moisture",
+    "Intermittent Rivers and Ephemeral Streams",
+    "IRES",
+    "Variably inundated Ecosystem",
+    "VIE",
+    "ESS-DIVE Sample ID and Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE Water-Soil-Sediment Chemistry Reporting Format",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > SURFACE WATER",
+    "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE"
+  ],
+  "schema:variableMeasured": [
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Aerobic respiration rate"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Gravimetric moisture"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Effect size"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Iron (II)"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Specific conductance"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Temperature"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Dissolved organic carbon"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "DOC"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Non-purgeable organic carbon"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "NPOC"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Total nitrogen"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "TN"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Percent total carbon"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Percent total nitrogen"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Fourier transform ion cyclotron resonance mass spectrometry"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "FTICR-MS"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Vegetation"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Canopy cover"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "Macrophyte cover"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "DO"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > GASES > DISSOLVED OXYGEN"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > WATER CHARACTERISTICS > WATER TEMPERATURE"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > WATER CHARACTERISTICS > CONDUCTIVITY"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > WATER CHARACTERISTICS > pH"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > WATER CHARACTERISTICS > ORGANIC MATTER"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > NUTRIENTS > NITROGEN COMPOUNDS"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > NUTRIENTS > NITROGEN"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > TERRESTRIAL HYDROSPHERE > WATER QUALITY/WATER CHEMISTRY > WATER CHARACTERISTICS > NITROGEN COMPOUNDS"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > VEGETATION > VEGETATION COVER"
+    },
+    {
+      "@type": [
+        "schema:PropertyValue"
+      ],
+      "schema:name": "EARTH SCIENCE > BIOSPHERE > VEGETATION > MACROPHYTES"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 48.8186,
+        "schema:longitude": -122.5806
+      },
+      "schema:description": "EC_005, MP-102695, Nooksack River, Washington"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 37.7323,
+        "schema:longitude": -121.1082
+      },
+      "schema:description": "EC_009, MP-102600, Stanislaus River, California"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 42.5055,
+        "schema:longitude": -73.5062
+      },
+      "schema:description": "EC_011, MP-100201, Kinderhook Creek, New York"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 42.7638,
+        "schema:longitude": -73.3372
+      },
+      "schema:description": "EC_012, MP-100167, Little Hoosic River, New York"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 41.3093,
+        "schema:longitude": -83.1578
+      },
+      "schema:description": "EC_013, SP-1, Sandusky River, Ohio"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 35.3668,
+        "schema:longitude": -77.4403
+      },
+      "schema:description": "EC_014, MP-100656, Contentnea Creek, North Carolina"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 45.5974,
+        "schema:longitude": -110.566
+      },
+      "schema:description": "EC_017,, MP-101915, Yellowstone River, Montana"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 41.3166,
+        "schema:longitude": -102.126
+      },
+      "schema:description": "EC_018, SP-2, North Platte River, Nebraska"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.3505,
+        "schema:longitude": -111.0953
+      },
+      "schema:description": "EC_021, SP-10, Santa Cruz River, Arizona"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 44.5505,
+        "schema:longitude": -123.2497
+      },
+      "schema:description": "EC_022, SP-8, Willamette River, Oregon"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 44.556,
+        "schema:longitude": -123.2769
+      },
+      "schema:description": "EC_023, SP-9, Marys River, Oregon"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 33.684,
+        "schema:longitude": -84.4153
+      },
+      "schema:description": "EC_024, SP-5, South River, Georgia"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 29.3338,
+        "schema:longitude": -95.2832
+      },
+      "schema:description": "EC_027, MP-102322, Chocolate Bayou, Texas"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 46.804,
+        "schema:longitude": -96.798
+      },
+      "schema:description": "EC_032, MP-101583, Red River of the North, North Dakota"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.4713,
+        "schema:longitude": -111.3042
+      },
+      "schema:description": "EC_033, SP-13, Santa Cruz River, Arizona"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 46.4979,
+        "schema:longitude": -84.3742
+      },
+      "schema:description": "EC_034, SP-14, St. Marys River, Michigan"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 45.0844,
+        "schema:longitude": -92.7856
+      },
+      "schema:description": "EC_035, SP-6, St. Croix, Minnesota"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 41.3825,
+        "schema:longitude": -72.8972
+      },
+      "schema:description": "EC_037, MP-103089, Mill River, Connecticut"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 41.5236,
+        "schema:longitude": -72.2067
+      },
+      "schema:description": "EC_038, MP-100057, Yantic River, Connecticut"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 30.2457,
+        "schema:longitude": -97.6915
+      },
+      "schema:description": "EC_039, MP-102338, Lower Colorado River, Texas"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 30.4384,
+        "schema:longitude": -91.1912
+      },
+      "schema:description": "EC_040, SP-15, Mississippi RIver, Louisiana"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 37.3724,
+        "schema:longitude": -80.8599
+      },
+      "schema:description": "EC_041, MP-101143, New River, Virginia"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 37.0422,
+        "schema:longitude": -80.5627
+      },
+      "schema:description": "EC_042, MP-101142, Little River, Virginia"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 42.4716,
+        "schema:longitude": -72.3303
+      },
+      "schema:description": "EC_044, HOPB, Hop Brook, Massachusetts"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 45.7924,
+        "schema:longitude": -121.9289
+      },
+      "schema:description": "EC_051, MART, Martha Creek, Washington"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 45.7925,
+        "schema:longitude": -121.929
+      },
+      "schema:description": "EC_052, MART, Martha Creek, Washington"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 45.7922,
+        "schema:longitude": -121.9284
+      },
+      "schema:description": "EC_053, MART, Martha Creek, Washington"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.9633,
+        "schema:longitude": -87.4092
+      },
+      "schema:description": "EC_056, MAYF, Mayfield Creek, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.9618,
+        "schema:longitude": -87.4082
+      },
+      "schema:description": "EC_057, MAYF, Mayfield Creek, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 43.0795,
+        "schema:longitude": -71.0359
+      },
+      "schema:description": "EC_063, MP-100021, North River, New Hampshire"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 33.6053,
+        "schema:longitude": -86.7497
+      },
+      "schema:description": "EC_064, MP-101022, Five Mile Creek, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 32.8457,
+        "schema:longitude": -87.6614
+      },
+      "schema:description": "EC_065, SP-22, Fivemile Creek Tributary, Alabama"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 44.6407,
+        "schema:longitude": -68.4455
+      },
+      "schema:description": "EC_066, SP-16, Crawford Brook, Maine"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 30.1983,
+        "schema:longitude": -92.4631
+      },
+      "schema:description": "EC_068, MP-102277, Bayou Plaqemarine, Louisiana"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 40.6652,
+        "schema:longitude": -111.846
+      },
+      "schema:description": "EC_069, MP-103975, Big Cottonwood Creek, Utah"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 43.7156,
+        "schema:longitude": -72.4188
+      },
+      "schema:description": "EC_070, MP-100068, White River, Vermont"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 40.9899,
+        "schema:longitude": -96.209
+      },
+      "schema:description": "EC_071, SP-17, Decker Creek, Nebraska"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 31.1356,
+        "schema:longitude": -96.8252
+      },
+      "schema:description": "EC_072, MP-102327, Brazos River, Texas"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 44.3677,
+        "schema:longitude": -72.9689
+      },
+      "schema:description": "EC_073, SP-18, Huntington River, Vermont"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 43.6043,
+        "schema:longitude": -116.1947
+      },
+      "schema:description": "EC_074, SP-19, Boise River, Idaho"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 29.9531,
+        "schema:longitude": -82.9278
+      },
+      "schema:description": "EC_075, MP-100819, Suwannee River, Florida"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 39.7678,
+        "schema:longitude": -94.8625
+      },
+      "schema:description": "EC_076, MP-102055, Missouri River, Missouri"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 39.9677,
+        "schema:longitude": -75.185
+      },
+      "schema:description": "EC_078, MP-100379, Schuylkill River, Pennsylvania"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 30.1896,
+        "schema:longitude": -92.5902
+      },
+      "schema:description": "EC_080, MP-102281, Mermentau River, Louisiana"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 31.6692,
+        "schema:longitude": -81.8303
+      },
+      "schema:description": "EC_081, MP-100747, Altamaha, Georgia"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 31.4267,
+        "schema:longitude": -81.6067
+      },
+      "schema:description": "EC_082, MP-100749, Altamaha, Georgia"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 39.8443,
+        "schema:longitude": -105.751
+      },
+      "schema:description": "EC_084, MP-102398, Fraser River, Colorado"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 35.8365,
+        "schema:longitude": -78.7821
+      },
+      "schema:description": "EC_085, MP-103149, Crabtree Creek, North Carolina"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 45.5371,
+        "schema:longitude": -122.3793
+      },
+      "schema:description": "EC_088, MP-104218, Beaver Creek, Oregon"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 34.1687,
+        "schema:longitude": -116.8318
+      },
+      "schema:description": "EC_089, MP-103380, South Fork Santa Ana River, California"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 38.149,
+        "schema:longitude": -121.2993
+      },
+      "schema:description": "EC_090, MP-102602, Mokelumne River, California"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 30.4237,
+        "schema:longitude": -85.0324
+      },
+      "schema:description": "EC_091, MP-100981, Apalachicola River, Florida"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 29.9455,
+        "schema:longitude": -85.0136
+      },
+      "schema:description": "EC_092, MP-100984, Apalachicola River, Florida"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 46.3766,
+        "schema:longitude": -90.6412
+      },
+      "schema:description": "EC_093, MP-101336, Bad River, Wisconsin"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 43.1798,
+        "schema:longitude": -70.8911
+      },
+      "schema:description": "EC_094, MP-100019, Bellamy River, New Hampshire"
+    },
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoCoordinates"
+        ],
+        "schema:latitude": 36.0825,
+        "schema:longitude": -84.5753
+      },
+      "schema:description": "EC_095, MP-101276, Crooked Fork, Tennessee"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2022-06-13/2023-06-12"
+  ],
+  "schema:measurementTechnique": [
+    "Sampling kits were distributed to the collaborators listed below, which comprise the WHONDRS Consortium in the author list: Firnaaz Ahamed (University of Nebraska-Lincoln (UNL)); Marcelo Ardon (NC State University); Shahram Asgari (University of Georgia); Christian Ayala (University of Arizona); Abi Bartlett (University of Minnesota); Kadir Bice (University of Georgia); Nick Bither (University of Denver); Robert L Bordelon (University of Louisiana at Lafayette); Nick Bouskill (Lawrence Berkeley National Laboratory); Aidan Brezonick; J. Renee Brooks (Oregon State University); Scott Brooks (Oak Ridge National Laboratory); Joshua Buonpane (University of New Hampshire); Ann Burgess (Earth Science Information Partners); Erick Burres (SWRCB-Clean Water Team); Bayani Cardenas (University of Texas at Austin); Bayani Cardenas (Univ. of Texas at Austin); Mayumi S. Cardenas (University of Texas at Austin); Shuo Chen (Idaho State University; University of Georgia); Danielle Christlieb (Utah Valley University); Nicole Conner (National Ecological Observatory Network); Kyle Patrick Craig (University of Georgia); Kyle Craig (University of Georgia); Byron Crump (Oregon State University); Iris Diaz; Jacob Fenner (Lake Superior State University); Viviana Freire (University of Arizona); Dr. Ayush Joshi Gyawali (Texas A&M University); Douglas Hardy (UMass Geosciences); Jon Hawkings (UPenn Dept of Earth & Env Sci); Moshema Hull (Yale University); Emily Jackson (North Dakota State University); Amanda Jackson Mojica (National Ecological Observatory Network); Laura Johnson (Heidelberg University); Ken Johnston (NYenvironcom & University of Vermont); Karin Kirk (Earth Science Information Partners); Peijia Ku (Oak Ridge National Laboratory); Peter Lazaro (North Carolina State University); Peter Levi (Burke Center, Northland College); Dr. Heng-An Lin (Texas A&M University); Andreana Madera-Martorell; Wei Mao (Florida State University); Mahpara Mashiyat (University of Louisiana at Lafayette); David McCabe (University of Pennsylvania); Ben McClellan; William McDowell (University of New Hampshire); Christof Meile (University of Georgia); Ashley Moerke (Lake Superior State University); Jack Geary Murphy (University of Pennsylvania); Dylan O'Ryan (Storm Drain Detectives); Lexie Olson (Utah Valley University); Megan Palko (National Ecological Observatory Network); Brendan Petts (Lake Superior State University); Adam Price (University of Washington: Northwest Climate Adaptation Science Center); Jodie Resiner (Texas A&M University); Breanna Rivera Waterman (University of Kansas); Kevin Ryan (United States Geological Survey); Bernhardt Saini-Eidukat (North Dakota State University); Cara Santelli (University of Minnesota); Michelle D. Shattuck (University of New Hampshire); Benjamin Shetterly (National Ecological Observatory Network); Ben Shetterly (National Ecological Observatory Network); A. Peyton Smith (Texas A&M University); India Southern; Ryan Stewart (Virginia Tech); Amelia Swanson (North Dakota State University); Malak Tfaily (University of Arizona); Claudia Torres (City of Lodi); Derrick Vaughn (Yale University); Julietta Vinas Villa (Texas A&M University); Ryan Williams (National Ecological Observatory Network); Caroline Wolcott (Virginia Tech); Wilfred Wollheim (University of New Hampshire); Scott Wood (North Dakota State University); Melissa Wuellner (University of Nebraska at Kearney); Ming Ye (Florida State University); Alessandro Zanazzi (Utah Valley University); Logan Zebro (University of Nebraska at Kearney); Nikki Zhang (Yale University).",
+    "Samples were collected across the contiguous United States via WHONDRS (https://whondrs.pnnl.gov) crowdsourced sampling. Site metadata, including general environmental information, were manually recorded in the field. See CM_Sampling_Protocol.pdf for details on sample collection and site metadata collection. Unfiltered surface water and filtered surface water were collected at 50 percent water column depth. Sediment samples were collected underwater at 1 to 3 centimeters depth below the streambed and sieved to less than 2 millimeters. The samples were refrigerated after sampling and shipped or transported on blue ice to Pacific Northwest National Laboratory. Sediments are either kept constantly inundated or allowed to air-dry over 21 days while being shaken to maintain aerobic conditions. After 21 days, sediment aerobic respiration rate was calculated from time series dissolved oxygen data measured from laboratory sediment/water incubations using a non-invasive, multireactor method using customized oxygen optodes (Kaufman et al.; 2023). For details regarding laboratory and instrument methods, see the alphanumeric methods codes located in the header rows of the chemistry data csv file and their associated definitions in EC_Methods_Codes.csv. Data formats follow ESS-DIVE Reporting Formats. NOTE: The FTICR-MS data was generated using a 9.4 Tesla (9.4T) Bruker SolariX FTICR-MS, NOT a 9T as indicated within this documentation.",
+    "This section provides a list of all parent site locations, from which the physical samples were collected. More information is provided in the location landing pages (links below). Sample Name IGSN PID IGSN URL HOPB IGSN:10.58052/IEWDR01U6 https://doi.org/10.58052/IEWDR01U6 MART IGSN:10.58052/IEWDR01U7 https://doi.org/10.58052/IEWDR01U7 MAYF IGSN:10.58052/IEWDR01U8 https://doi.org/10.58052/IEWDR01U8 MP-100019 IGSN:10.58052/IEWDR01XN https://doi.org/10.58052/IEWDR01XN MP-100021 IGSN:10.58052/IEWDR01KI https://doi.org/10.58052/IEWDR01KI MP-100057 IGSN:10.58052/IEWDR01KJ https://doi.org/10.58052/IEWDR01KJ MP-100068 IGSN:10.58052/IEWDR01UD https://doi.org/10.58052/IEWDR01UD MP-100167 IGSN:10.58052/IEWDR01KL https://doi.org/10.58052/IEWDR01KL MP-100201 IGSN:10.58052/IEWDR01KM https://doi.org/10.58052/IEWDR01KM MP-100379 IGSN:10.58052/IEWDR01UL https://doi.org/10.58052/IEWDR01UL MP-100656 IGSN:10.58052/IEWDR01KO https://doi.org/10.58052/IEWDR01KO MP-100747 IGSN:10.58052/IEWDR01UO https://doi.org/10.58052/IEWDR01UO MP-100749 IGSN:10.58052/IEWDR01UP https://doi.org/10.58052/IEWDR01UP MP-100819 IGSN:10.58052/IEWDR01UI https://doi.org/10.58052/IEWDR01UI MP-100981 IGSN:10.58052/IEWDR01XK https://doi.org/10.58052/IEWDR01XK MP-100984 IGSN:10.58052/IEWDR01XL https://doi.org/10.58052/IEWDR01XL MP-101022 IGSN:10.58052/IEWDR01U9 https://doi.org/10.58052/IEWDR01U9 MP-101142 IGSN:10.58052/IEWDR01L5 https://doi.org/10.58052/IEWDR01L5 MP-101143 IGSN:10.58052/IEWDR01KP https://doi.org/10.58052/IEWDR01KP MP-101276 IGSN:10.58052/IEWDR01XO https://doi.org/10.58052/IEWDR01XO MP-101336 IGSN:10.58052/IEWDR01XM https://doi.org/10.58052/IEWDR01XM MP-101583 IGSN:10.58052/IEWDR01KS https://doi.org/10.58052/IEWDR01KS MP-101915 IGSN:10.58052/IEWDR01KT https://doi.org/10.58052/IEWDR01KT MP-102055 IGSN:10.58052/IEWDR01UJ https://doi.org/10.58052/IEWDR01UJ MP-102277 IGSN:10.58052/IEWDR01UB https://doi.org/10.58052/IEWDR01UB MP-102281 IGSN:10.58052/IEWDR01UN https://doi.org/10.58052/IEWDR01UN MP-102322 IGSN:10.58052/IEWDR01KU https://doi.org/10.58052/IEWDR01KU MP-102327 IGSN:10.58052/IEWDR01UF https://doi.org/10.58052/IEWDR01UF MP-102338 IGSN:10.58052/IEWDR01KV https://doi.org/10.58052/IEWDR01KV MP-102398 IGSN:10.58052/IEWDR01UQ https://doi.org/10.58052/IEWDR01UQ MP-102600 IGSN:10.58052/IEWDR01U4 https://doi.org/10.58052/IEWDR01U4 MP-102602 IGSN:10.58052/IEWDR01XJ https://doi.org/10.58052/IEWDR01XJ MP-102695 IGSN:10.58052/IEWDR01KY https://doi.org/10.58052/IEWDR01KY MP-103089 IGSN:10.58052/IEWDR01L0 https://doi.org/10.58052/IEWDR01L0 MP-103149 IGSN:10.58052/IEWDR01UR https://doi.org/10.58052/IEWDR01UR MP-103380 IGSN:10.58052/IEWDR01XI https://doi.org/10.58052/IEWDR01XI MP-103975 IGSN:10.58052/IEWDR01UC https://doi.org/10.58052/IEWDR01UC MP-104218 IGSN:10.58052/IEWDR01US https://doi.org/10.58052/IEWDR01US SP-1 IGSN:10.58052/IEWDR01L6 https://doi.org/10.58052/IEWDR01L6 SP-10 IGSN:10.58052/IEWDR01L7 https://doi.org/10.58052/IEWDR01L7 SP-13 IGSN:10.58052/IEWDR01L8 https://doi.org/10.58052/IEWDR01L8 SP-14 IGSN:10.58052/IEWDR01L9 https://doi.org/10.58052/IEWDR01L9 SP-15 IGSN:10.58052/IEWDR01LA https://doi.org/10.58052/IEWDR01LA SP-16 IGSN:10.58052/IEWDR01UA https://doi.org/10.58052/IEWDR01UA SP-17 IGSN:10.58052/IEWDR01UE https://doi.org/10.58052/IEWDR01UE SP-18 IGSN:10.58052/IEWDR01UG https://doi.org/10.58052/IEWDR01UG SP-19 IGSN:10.58052/IEWDR01UH https://doi.org/10.58052/IEWDR01UH SP-2 IGSN:10.58052/IEWDR01LB https://doi.org/10.58052/IEWDR01LB SP-22 IGSN:10.58052/IEWDR01XE https://doi.org/10.58052/IEWDR01XE SP-5 IGSN:10.58052/IEWDR01LD https://doi.org/10.58052/IEWDR01LD SP-6 IGSN:10.58052/IEWDR01LE https://doi.org/10.58052/IEWDR01LE SP-8 IGSN:10.58052/IEWDR01LF https://doi.org/10.58052/IEWDR01LF SP-9 IGSN:10.58052/IEWDR01LG https://doi.org/10.58052/IEWDR01LG",
+    "This section provides a list of source material physical samples used in this dataset. More information describing the samples is provided in the sample landing pages (links below). Sample Name IGSN PID IGSN URL CM_005_Sediment IGSN:10.58052/IEWDR01Q9 https://doi.org/10.58052/IEWDR01Q9 CM_009_Sediment IGSN:10.58052/IEWDR01UU https://doi.org/10.58052/IEWDR01UU CM_011_Sediment IGSN:10.58052/IEWDR01QE https://doi.org/10.58052/IEWDR01QE CM_012_Sediment IGSN:10.58052/IEWDR01QF https://doi.org/10.58052/IEWDR01QF CM_013_Sediment IGSN:10.58052/IEWDR01QG https://doi.org/10.58052/IEWDR01QG CM_014_Sediment IGSN:10.58052/IEWDR01QH https://doi.org/10.58052/IEWDR01QH CM_017_Sediment IGSN:10.58052/IEWDR01QK https://doi.org/10.58052/IEWDR01QK CM_018_Sediment IGSN:10.58052/IEWDR01QL https://doi.org/10.58052/IEWDR01QL CM_021_Sediment IGSN:10.58052/IEWDR01QN https://doi.org/10.58052/IEWDR01QN CM_022_Sediment IGSN:10.58052/IEWDR01QO https://doi.org/10.58052/IEWDR01QO CM_023_Sediment IGSN:10.58052/IEWDR01QP https://doi.org/10.58052/IEWDR01QP CM_024_Sediment IGSN:10.58052/IEWDR01QQ https://doi.org/10.58052/IEWDR01QQ CM_027_Sediment IGSN:10.58052/IEWDR01QR https://doi.org/10.58052/IEWDR01QR CM_032_Sediment IGSN:10.58052/IEWDR01QT https://doi.org/10.58052/IEWDR01QT CM_033_Sediment IGSN:10.58052/IEWDR01QU https://doi.org/10.58052/IEWDR01QU CM_034_Sediment IGSN:10.58052/IEWDR01QV https://doi.org/10.58052/IEWDR01QV CM_035_Sediment IGSN:10.58052/IEWDR01QW https://doi.org/10.58052/IEWDR01QW CM_037_Sediment IGSN:10.58052/IEWDR01QX https://doi.org/10.58052/IEWDR01QX CM_038_Sediment IGSN:10.58052/IEWDR01QY https://doi.org/10.58052/IEWDR01QY CM_039_Sediment IGSN:10.58052/IEWDR01QZ https://doi.org/10.58052/IEWDR01QZ CM_040_Sediment IGSN:10.58052/IEWDR01R0 https://doi.org/10.58052/IEWDR01R0 CM_041_Sediment IGSN:10.58052/IEWDR01R1 https://doi.org/10.58052/IEWDR01R1 CM_042_Sediment IGSN:10.58052/IEWDR01R2 https://doi.org/10.58052/IEWDR01R2 CM_044_Sediment IGSN:10.58052/IEWDR01V0 https://doi.org/10.58052/IEWDR01V0 CM_051_Sediment IGSN:10.58052/IEWDR01VC https://doi.org/10.58052/IEWDR01VC CM_052_Sediment IGSN:10.58052/IEWDR01VF https://doi.org/10.58052/IEWDR01VF CM_053_Sediment IGSN:10.58052/IEWDR01ZK https://doi.org/10.58052/IEWDR01ZK CM_056_Sediment IGSN:10.58052/IEWDR01VI https://doi.org/10.58052/IEWDR01VI CM_057_Sediment IGSN:10.58052/IEWDR01VL https://doi.org/10.58052/IEWDR01VL CM_063_Sediment IGSN:10.58052/IEWDR01R4 https://doi.org/10.58052/IEWDR01R4 CM_064_Sediment IGSN:10.58052/IEWDR01VR https://doi.org/10.58052/IEWDR01VR CM_065_Sediment IGSN:10.58052/IEWDR01ZQ https://doi.org/10.58052/IEWDR01ZQ CM_066_Sediment IGSN:10.58052/IEWDR01VU https://doi.org/10.58052/IEWDR01VU CM_068_Sediment IGSN:10.58052/IEWDR01VX https://doi.org/10.58052/IEWDR01VX CM_069_Sediment IGSN:10.58052/IEWDR01W0 https://doi.org/10.58052/IEWDR01W0 CM_070_Sediment IGSN:10.58052/IEWDR01W3 https://doi.org/10.58052/IEWDR01W3 CM_071_Sediment IGSN:10.58052/IEWDR01W6 https://doi.org/10.58052/IEWDR01W6 CM_072_Sediment IGSN:10.58052/IEWDR01W9 https://doi.org/10.58052/IEWDR01W9 CM_073_Sediment IGSN:10.58052/IEWDR01WC https://doi.org/10.58052/IEWDR01WC CM_074_Sediment IGSN:10.58052/IEWDR01WF https://doi.org/10.58052/IEWDR01WF CM_075_Sediment IGSN:10.58052/IEWDR01WI https://doi.org/10.58052/IEWDR01WI CM_076_Sediment IGSN:10.58052/IEWDR01WL https://doi.org/10.58052/IEWDR01WL CM_078_Sediment IGSN:10.58052/IEWDR01WR https://doi.org/10.58052/IEWDR01WR CM_080_Sediment IGSN:10.58052/IEWDR01WX https://doi.org/10.58052/IEWDR01WX CM_081_Sediment IGSN:10.58052/IEWDR01X0 https://doi.org/10.58052/IEWDR01X0 CM_082_Sediment IGSN:10.58052/IEWDR01X3 https://doi.org/10.58052/IEWDR01X3 CM_084_Sediment IGSN:10.58052/IEWDR01X6 https://doi.org/10.58052/IEWDR01X6 CM_085_Sediment IGSN:10.58052/IEWDR01X9 https://doi.org/10.58052/IEWDR01X9 CM_088_Sediment IGSN:10.58052/IEWDR01XC https://doi.org/10.58052/IEWDR01XC CM_089_Sediment IGSN:10.58052/IEWDR01ZU https://doi.org/10.58052/IEWDR01ZU CM_090_Sediment IGSN:10.58052/IEWDR01ZV https://doi.org/10.58052/IEWDR01ZV CM_091_Sediment IGSN:10.58052/IEWDR01ZW https://doi.org/10.58052/IEWDR01ZW CM_092_Sediment IGSN:10.58052/IEWDR01ZX https://doi.org/10.58052/IEWDR01ZX CM_093_Sediment IGSN:10.58052/IEWDR01ZY https://doi.org/10.58052/IEWDR01ZY CM_094_Sediment IGSN:10.58052/IEWDR01ZZ https://doi.org/10.58052/IEWDR01ZZ CM_095_Sediment IGSN:10.58052/IEWDR0200 https://doi.org/10.58052/IEWDR0200"
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DOE Award #74193"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Boye, K., Crystal-Ornelas, R., O'Ryan, D., Goldman, A. E., Damerow, J., Varadharajan, C., & Agarwal, D. (2022). ESS-DIVE Reporting Format for Sample-based Water and Soil Chemistry Measurements. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE repository. https://doi.org/10.15485/1865731",
+    "Crystal-Ornelas R; O'Ryan D; Christianson D; Hendrix V C; Agarwal D; Varadharajan C (2022): ESS-DIVE Reporting Format for Location Metadata. ESS-DIVE repository. Dataset. doi: 10.15485/1865730",
+    "Damerow J ; Varadharajan C ; Boye K ; Brodie E ; Burrus M ; Chadwick D ; Cholia S ; Crystal-Ornelas R ; Elbashandy H ; Eloy Alves R ; Ely K ; Goldman A ; Hendrix V ; Jones C ; Jones M ; Kakalia Z ; Kemner K ; Kersting A ; Maher K ; Merino N ; O'Brien F ; Perzan Z ; Robles E ; Snavely C ; Sorensen P ; Stegen J ; Weisenhorn P ; Whitenack K ; Zavarin M ; Agarwal D (2020): Sample Identifiers and Metadata Reporting Format for Environmental Systems Science. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem (ESS-DIVE), ESS-DIVE repository. Dataset. doi:10.15485/1660470",
+    "Forbes B ; Barnes M ; Boehnke B T ; Chen X ; Cornwell K ; Delgado D ; Fulton S G ; Garayburu-Caruso V A ; Gary S ; Goldman A E ; Gonzalez B I ; Grieger S ; Hammond G E ; Jiang P ; Kaufman M H ; Laan M ; Li B ; Li Z ; McKever S A ; Mudunuru M K ; Muller K A ; Myers-Pigg A ; Otenburg O ; Pelly A ; Peta K ; Powers-McCormack B ; Regier P ; Renteria L ; Roebuck A ; Scheibe T D ; Son K ; Torgeson J M ; Stegen J C ; WHONDRS Consortium T (2023): WHONDRS River Corridor Dissolved Oxygen, Temperature, Sediment Aerobic Respiration, Grain Size, and Water Chemistry from Machine-Learning-Informed Sites across the Contiguous United States (v4). River Corridor and Watershed Biogeochemistry SFA, ESS-DIVE repository. Dataset. doi:10.15485/1923689 accessed via https://data.ess-dive.lbl.gov/datasets/doi:10.15485/1923689 on 2024-08-01",
+    "Velliquette T ; Welch J ; Crow M ; Devarakonda R ; Heinz S ; Crystal-Ornelas R (2021): ESS-DIVE Reporting Format for Comma-separated Values (CSV) File Structure. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem, ESS-DIVE repository. Dataset. doi:10.15485/1734841",
+    "Velliquette T ; Welch J ; Crow M ; Devarakonda R ; Heinz S ; Crystal-Ornelas R (2021): ESS-DIVE Reporting Format for File-level Metadata. Environmental Systems Science Data Infrastructure for a Virtual Ecosystem, ESS-DIVE repository. Dataset. doi:10.15485/1734840",
+    "Huang, W., & Hall, S. J. (2017). Optimized high-throughput methods for quantifying iron biogeochemical dynamics in soil. Geoderma, 306, 67-72.",
+    "Kaufman MH, Torgeson J, Stegen JC (2023) Metabolic multireactor: Practical considerations for using simple oxygen sensing optodes for high-throughput batch reactor metabolism experiments. PLoS ONE 18(7): e0284256. https://doi.org/10.1371/journal.pone.0284256",
+    "Larsen M, Borisov SM, Grunwald B, Klimant I, Glud RN. A simple and inexpensive high resolution color ratiometric planar optode imaging approach: application to oxygen and pH sensing. Limnology and Oceanography-Methods. https://doi.org/10.4319/lom.2011.9.348"
+  ],
+  "dcterms:bibliographicCitation": "Laan M; Danczak R E; Delgado D; Forbes B; Garayburu-Caruso V A; Goldman A E; Gonzalez B I; Kaufman M H; McKever S A; Norris C; Ocejo J A; Powers-McCormack B; Renteria L; Rod K A; Scheibe T D; Tfaily M M; Stegen J C; Consortium T W (2024): Laboratory time series moisture manipulative experiment from sediment across the contiguous US: time series aerobic respiration and geochemistry (v2). Early Career Research Program: Watershed Perturbation-Response Traits Derived Through Ecological Theory - Worldwide Hydrobiogeochemistry Observation Network for Dynamic River Systems (WHONDRS). Dataset. doi:10.15485/2428003",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "EC_FTICR_Raw_Data.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-0791044da02f31e-20260202T161806752",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "19675284406 B",
+      "schema:identifier": "ess-dive-0791044da02f31e-20260202T161806752"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "v2_EC_Data_Package.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8ef543abeca701e-20260219T225412637",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "289733567 B",
+      "schema:identifier": "ess-dive-8ef543abeca701e-20260219T225412637"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "ESS_DIVE_Infrastructure_ONLY.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-65378a9482a38b8-20250224T215308126",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "7175 B",
+      "schema:identifier": "ess-dive-65378a9482a38b8-20250224T215308126"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-0c4579ec3e4bbad-20260219T231016999",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: Laboratory time series moisture manipulative experiment from sediment across the contiguous US: time series aerobic resp",
+    "schema:about": {
+      "@id": "https://doi.org/10.15485/2428003"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-0c4579ec3e4bbad-20260219T231016999",
+    "schema:dateModified": "2026-04-28"
+  }
+}

@@ -1,0 +1,1789 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "cdi": "http://ddialliance.org/Specification/DDI-CDI/1.1/RDF/",
+    "cdif": "https://w3id.org/cdif/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://doi.org/10.25581/spruce.117/2377706",
+  "@type": [
+    "schema:Dataset"
+  ],
+  "schema:identifier": {
+    "@type": [
+      "schema:PropertyValue"
+    ],
+    "schema:propertyID": {
+      "@id": "https://registry.identifiers.org/registry/doi"
+    },
+    "schema:value": "10.25581/spruce.117/2377706",
+    "schema:url": "https://doi.org/10.25581/spruce.117/2377706"
+  },
+  "schema:url": "https://data.ess-dive.lbl.gov/view/doi:10.25581/spruce.117/2377706",
+  "schema:name": "SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2023",
+  "schema:description": "USER NOTE: This dataset has been SUPERSEDED by a later version. For most recent version, please see Richardson et al (2025 - https://doi.org/10.25581/spruce.125/2569521). The estimated transition dates between released datasets may differ slightly (in most cases, by ±3 days or less), because following standard PhenoCam processing protocols (Richardson et al. 2018), smoothing and interpolation, outlier removal, and transition date estimation are always conducted using the full data record.\n\nThis dataset consists of PhenoCam data from the SPRUCE experiment from the beginning of whole ecosystem warming (Hanson et al. 2017) in August 2015 through March 31 of 2024, with start- and end-of-season phenological transition dates derived through the end of autumn 2023.\n\nDigital cameras, or phenocams, installed in each SPRUCE enclosure track seasonal variation in vegetation “greenness”, a proxy for vegetation phenology and associated physiological activity. Three separate regions of interest (ROIs) were defined for each camera field of view, corresponding to different vegetation types and demarcating (1) Picea trees (vegetation type EN, for evergreen needleleaf); (2) Larix trees (vegetation type DN, for deciduous needleleaf); and (3) the mixed shrub layer (vegetation type SH).\n\nThis dataset consists of three sets of data files:\n\n(1) 3-day summary product files: One file for each camera and each ROI (i.e. vegetation type), characterizing vegetation color at a 3-day time step. Contains 36 files in comma-separate values (*.csv) format inside a compressed (*.zip) file.\n\n(2) Transition date file: Estimates “greenness rising” (spring) and “greenness falling” (autumn) transition dates derived from the smoothed daily green chromatic coordinate (GCC) values, for each camera and each ROI (i.e., vegetation type). Contains one file in *.csv format.\n\n(3) Snow flag files: Indicate days with snow on trees or snow on ground for each experimental enclosure. Contains two files in *.csv format, one for snow on trees and one for snow on ground.\n\nThis dataset consists of two sets of companion files:\n\n(1) Accompanying HTML files show the 90th quantiles of the mean GCC plotted together with transition dates for each vegetation type and plot. Contains three files in HTML format, one for each vegetation type and one additional file in HTML format with the transition dates plotted for each vegetation type, by year.\n\n(2) R files for processing PhenoCam files and flags. Contains five files in R file(*.R) format and the components of the phenocamr package (Version 1.1.4) used for calculating transition dates for 2015-2024. These are contained in a compressed (*.zip) file.\n\nAdditional metadata are provided: a data dictionary and a file-level metadata file in comma-separate values (.csv) format and a user guide in PDF (*.pdf) format.",
+  "schema:alternateName": [
+    "10.25581/spruce.117/2377706",
+    "spruce.117"
+  ],
+  "schema:creator": {
+    "@list": [
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Richardson, Andrew D.",
+        "schema:givenName": "Andrew D.",
+        "schema:familyName": "Richardson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0148-6714",
+          "schema:url": "https://orcid.org/0000-0002-0148-6714"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Northern Arizona Univ., Flagstaff, AZ (United States)"
+        },
+        "schema:email": "Andrew.Richardson@nau.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Schädel, Christina",
+        "schema:givenName": "Christina",
+        "schema:familyName": "Schädel",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-2145-6210",
+          "schema:url": "https://orcid.org/0000-0003-2145-6210"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Northern Arizona Univ., Flagstaff, AZ (United States)"
+        },
+        "schema:email": "christina.schaedel@nau.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Zimmerman, Oscar R.",
+        "schema:givenName": "Oscar R.",
+        "schema:familyName": "Zimmerman",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0003-4113-2133",
+          "schema:url": "https://orcid.org/0000-0003-4113-2133"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Northern Arizona Univ., Flagstaff, AZ (United States)"
+        },
+        "schema:email": "orz6@nau.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Milliman, Thomas",
+        "schema:givenName": "Thomas",
+        "schema:familyName": "Milliman",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6234-8967",
+          "schema:url": "https://orcid.org/0000-0001-6234-8967"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Univ. of New Hampshire, Durham, NH (United States)"
+        },
+        "schema:email": "thomas.milliman@unh.edu"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Pearson, Kyle J.",
+        "schema:givenName": "Kyle J.",
+        "schema:familyName": "Pearson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-5981-6835",
+          "schema:url": "https://orcid.org/0000-0002-5981-6835"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)"
+        },
+        "schema:email": "pearsonkj@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Guilliams, Mark P.",
+        "schema:givenName": "Mark P.",
+        "schema:familyName": "Guilliams",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0009-0007-0233-2622",
+          "schema:url": "https://orcid.org/0009-0007-0233-2622"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)"
+        },
+        "schema:email": "guilliamsmp@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Krassovski, Misha B.",
+        "schema:givenName": "Misha B.",
+        "schema:familyName": "Krassovski",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-6166-0289",
+          "schema:url": "https://orcid.org/0000-0001-6166-0289"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)"
+        },
+        "schema:email": "krassovskimb@ornl.gov"
+      },
+      {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Hanson, Paul J.",
+        "schema:givenName": "Paul J.",
+        "schema:familyName": "Hanson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0001-7293-3561",
+          "schema:url": "https://orcid.org/0000-0001-7293-3561"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (United States)"
+        },
+        "schema:email": "hansonpj01@gmail.com"
+      }
+    ]
+  },
+  "schema:contributor": [
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "contact",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Richardson, Andrew D.",
+        "schema:givenName": "Andrew D.",
+        "schema:familyName": "Richardson",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": {
+            "@id": "https://registry.identifiers.org/registry/orcid"
+          },
+          "schema:value": "0000-0002-0148-6714",
+          "schema:url": "https://orcid.org/0000-0002-0148-6714"
+        },
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Northern Arizona Univ., Flagstaff, AZ (United States)"
+        },
+        "schema:email": "Andrew.Richardson@nau.edu"
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "project",
+      "schema:contributor": {
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "ORNL Terrestrial Ecosystem Science SFA",
+        "schema:identifier": {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:propertyID": "ess-dive",
+          "schema:value": "1e6d50d3-9532-43fb-a63f-bdcb4350bf0c"
+        }
+      }
+    },
+    {
+      "@type": [
+        "schema:Role"
+      ],
+      "schema:roleName": "Principal Investigator",
+      "schema:contributor": {
+        "@type": [
+          "schema:Person"
+        ],
+        "schema:name": "Mayes, Melanie",
+        "schema:givenName": "Melanie",
+        "schema:familyName": "Mayes",
+        "schema:affiliation": {
+          "@type": [
+            "schema:Organization"
+          ],
+          "schema:name": "Oak Ridge National Laboratory"
+        },
+        "schema:email": "mayesma@ornl.gov"
+      }
+    }
+  ],
+  "schema:datePublished": "2024-06-30",
+  "schema:dateModified": "2026-12-11",
+  "schema:keywords": [
+    "SPRUCE Experiment",
+    "Picea",
+    "phenological transition dates",
+    "Spruce and Peatland Responses Under Changing Environments",
+    "Peatland",
+    "Larix",
+    "Marcell Experimental Forest",
+    "phenology",
+    "ESS-DIVE File Level Metadata Reporting Format",
+    "ESS-DIVE CSV File Formatting Guidelines Reporting Format",
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "phenological transition date",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    },
+    {
+      "@type": [
+        "schema:DefinedTerm"
+      ],
+      "schema:name": "green chromatic coordinate",
+      "schema:inDefinedTermSet": "ESS-DIVE data variables"
+    }
+  ],
+  "schema:license": [
+    {
+      "@id": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "schema:spatialCoverage": [
+    {
+      "@type": [
+        "schema:Place"
+      ],
+      "schema:geo": {
+        "@type": [
+          "schema:GeoShape"
+        ],
+        "schema:box": "47.5047 -93.45399 47.50656 -93.45256"
+      },
+      "schema:description": "SPRUCE Experiment Site"
+    }
+  ],
+  "schema:temporalCoverage": [
+    "2015-08-24/2024-03-31"
+  ],
+  "schema:measurementTechnique": [
+    "Study Site Observations occurred at The Oak Ridge National Laboratory’s SPRUCE (Spruce and Peatland Responses Under Changing Environments) project (Hanson et al., 2017) at S1 bog at the U.S. Forest Service’s Marcell Experimental Forest, in Minnesota, USA (47°30.476’ N; 93°27.162’ W). SPRUCE is an ecosystem-scale study that warms the vegetation and peatland soil profile to a depth of 2 m within 12.8-m diameter open-top enclosures. The peat was heated first at – 2 m for a period of 1 year starting in summer 2014 (deep peat heating phase), then heating of the overlying air began in August 2015 starting the whole ecosystem warming phase of the experiment. The historic climate at the site is subhumid continental: mean annual temperature is 4°C, mean annual precipitation is 750 mm, and extreme temperatures range from –38 °C to +30 °C. Canopy vegetation at SPRUCE is dominated by the tree species Picea mariana (Mill.) B.S.P. (Britton, Sterns & Poggenb) (black spruce), with additional contributions from Larix laricina (Du Roi) K. Koch (eastern tamarack or larch). The SPRUCE understory is dominated by the evergreen shrubs Rhododendron groenlandicum (Oeder) Kron & Judd (Labrador tea) and Chamaedaphne calyculata (L.) Moench. (leatherleaf),and is underlain by a bryophyte layer dominated by Sphagnum spp. moss. Other common plant species include the evergreen shrub Kalmia polifolia Wangenh. (bog laurel), the deciduous shrub Vaccinium angustifolium Aiton 1789 not Benth. 1840 (lowbush blueberry), the sedge Eriophorum spp. (cottongrass), and the perennial herb Maianthemum trifolium (L.) Sloboda (false Solomon’s seal).",
+    "Methods Digital cameras (NetCam model SD130BN, StarDot Technologies, Buena Park, CA) were configured and installed following standard protocols of the PhenoCam network (Richardson et al. 2018a). At SPRUCE, all cameras were mounted, at a height of 6 m, in the middle of the third horizontal structural member on the south wall of each enclosure. Cameras record sequential visible-light (red, green, blue; RGB) and visible+infrared images every 30 minutes from 4 am to 10 pm, every day of the year. The filename of every image identifies the enclosure in which the picture was recorded, as well as a date and time stamp in local standard time. Images are processed nightly, using standard PhenoCam routines (Sonnentag et al. 2012; Richardson et al. 2018a). We defined three separate regions of interest (ROIs) for each camera field of view, corresponding to different vegetation types and demarcating (1) Picea trees (vegetation type EN, for evergreen needleleaf); (2) Larix trees (vegetation type DN, for deciduous needleleaf); and (3) the mixed shrub layer (vegetation type SH). For each of these, we calculated the green chromatic coordinate, GCC, which is a simple color- based vegetation index which has been shown in numerous studies to be a reliable metric for characterizing the seasonal trajectory of vegetation color and activity (Richardson et al. 2007, 2009, Sonnentag et al. 2012): GCC = GDN / (RDN+GDN+BDN); where GDN is the green digital number (camera color channel), RDN is the red digital number, and BDN is the blue digital number. Because snow might obscure the vegetation of interest, for each day from late August 2015 through the end of March 2023, the mid-day image from each camera has been inspected for the presence of snow. Images were flagged in which there was (1) snow on the ground; or (2) snow on trees (see snow flag files for details). All days on which the camera’s view of the vegetation of interest was potentially snow-contaminated were excluded from further processing. For the shrub layer, this meant eliminating images from days with snow on the ground; for Picea and Larix, this meant eliminating images from days with snow on trees. Finally, we used a loess (Local Polynomial Regression) fit to determine the summertime maxima and dormant-season minima and thus to define the seasonal GCC amplitude. From this we were then able to identify dates at which 10%, 25% and 50% of the seasonal amplitude were reached in autumn (senescent or “green-down” phase) and spring (onset or “green-up” phase). Uncertainties on these dates were then derived based on the uncertainty around the smoothing spline. Full processing details are provided in the Data Descriptor for the PhenoCam Dataset V1.0 (Richardson et al. 2018a). For calculating transition dates for 2015-2023, we used the R package ‘phenocamr’, Version 1.1.4. We used the function process_phenocam() to calculate phenophases (transition dates). The following settings were used: process_phenocam(file, truncate = 2021, expand = TRUE, out_dir = \"data/output\", phenophase = TRUE, penalty = 0.1, mat = 15, span = x) For the 2015-2023 dataset, we set the span based on re-scaling the typical span that was deemed optimal for a given plant functional type, scaled according to the length of the time series. In this way, the degree of smoothing is consistent across different enclosures and time series of varying lengths. Span calculation for ROIs and different vegetation types at the SPRUCE site is calculated as x=91/#rows for the plant functional type EN, and x=55/#rows for the plant functional types DN and SH; #rows being the number of rows in the 3-day summary product timeseries for each ROI. The longer a timeseries the more rows available and the smaller span. The R code for snow flagging and calculation of transition dates is provided as companion files. Notes to 2015-2022 transition dates: Greenness rising transition dates in 2016 (second rising) and 2017 for EN and the +9 plots (plot 10 and plot 17) show a delayed green-up date compared to 2015, 2018, and 2019, this is an artifact of the frost damage from 2016, for details see Richardson et al. 2018b. Rising transition dates in 2016 (second rising) and 2017 for EN and the +9 plots were removed in the Phenology_TransitionDates_3day_2015_2023.csv file. False falling transition date in the 2016 for EN in T9P17 was removed in the Phenology_TransitionDates_3day_2015_2023.csv file.",
+    "Dataset Version History Release Date | Release Notes | Data Range 2026-11-10 | Second Public Release. Updated the user guide to reference the most recent version of the SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery dataset, updated the abstract, added a file-level metadata file, and made minor edits to the user guide. The four data dictionary files were combined into a single file (SPRUCE_Phenology_2023_data_dictionary.csv). No data files have been altered. | 2015-08-24 to 2024-03-31 2024-06-30 | Initial Public Release. Initial release of data files. | 2015-08-24 to 2024-03-31"
+  ],
+  "schema:funding": [
+    {
+      "@type": [
+        "schema:MonetaryGrant"
+      ],
+      "schema:identifier": {
+        "@type": [
+          "schema:PropertyValue"
+        ],
+        "schema:propertyID": "award number",
+        "schema:value": "DEAC0500OR22725"
+      },
+      "schema:funder": {
+        "@id": "https://doi.org/10.13039/100006206",
+        "@type": [
+          "schema:Organization"
+        ],
+        "schema:name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+      }
+    }
+  ],
+  "schema:citation": [
+    "Richardson, AD, K Hufkens, T Milliman, DM Aubrecht, M. Furze, B Seyednasrollah, MB Krassovski, JM Latimer, WR Nettles, RR Heiderman, JM Warren, and PJ Hanson. 2018b. Ecosystem warming extends active season but heightens cold temperature vulnerability. Nature, vol 560, pp 368–371. https://doi.org/10.1038/s41586-018-0399-1",
+    "Richardson, A.D., C. Schädel, O. Zimmerman, P.J. Giambuzzi, E.T. Cottrell, D. Watkins, T. Milliman, K. J. Pearson, M.P. Guilliams, M.B. Krassovski, and P.J. Hanson. 2025. SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2024. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.125/2569521",
+    "Richardson, AD, KJ Pearson, MP Guilliams, C Schädel, O Zimmerman, JM Warren, and PJ Hanson. 2024. SPRUCE Ground Observations of Phenology in Experimental Plots, 2023. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.116/2377637",
+    "Richardson, A.D., K. J. Pearson, C. Schädel, J. Blais, J.M. Warren, and P. J. Hanson. 2023. SPRUCE Ground Observations of Phenology in Experimental Plots, 2022. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.107/1996808",
+    "Schädel, C., K. J. Pearson, A. D. Richardson, J.M. Warren, and P. J. Hanson. 2022 SPRUCE Ground Observations of Phenology in Experimental Plots 2021. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.099/1874936.",
+    "Schädel, C., K. J. Pearson, A. D. Richardson, J.M. Warren, and P. J. Hanson. 2021 SPRUCE Ground Observations of Phenology in Experimental Plots 2020.ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.094/1824175.",
+    "Schädel, C., K. J. Pearson, W. R. Nettles, A.D. Richardson, and P. J. Hanson. 2020. SPRUCE Ground Observations of Phenology in Experimental Plots, 2019. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.087/1693415.",
+    "Schädel, C., W.R. Nettles, R.R. Heiderman, K.J. Pearson, A.D. Richardson, and P.J. Hanson. 2019. SPRUCE Ground Observations of Phenology in Experimental Plots 2018. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.073/1557731.",
+    "Richardson, A.D., J.M. Latimer, W.R. Nettles, R.R. Heiderman, J.M. Warren, and P.J. Hanson. 2018. SPRUCE Ground Observations of Phenology in Experimental Plots, 2016-2017. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.3334/CDIAC/spruce.044.",
+    "Pearson K.J., M.P. Guilliams, R.R. Heiderman, W.R. Nettles, T.A. Ontl, J.M. Latimer, A.D. Richardson & P.J. Hanson. 2023. SPRUCE Manual Phenology Observations and Photographs Beginning in 2011. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.25581/spruce.054/1444106",
+    "Krassovski, MB, PJ Hanson, JS Riggs, LA Hook, and WR Nettles. 2015. SPRUCE S1-Bog and Experimental Plot Phenology Movies, Marcell Experimental Forest, Minnesota, 2010-2025. ORNL Terrestrial Ecosystem Science SFA, ESS-DIVE repository. Dataset. https://doi.org/10.3334/CDIAC/spruce.011",
+    "Hanson, P.J., J.S. Riggs, W.R. Nettles, J.R. Phillips, M.B. Krassovski, L.A. Hook, L. Gu, A.D. Richardson, D.M. Aubrecht, D.M. Ricciuto, J.M. Warren, and C. Barbier. 2017. Attaining whole-ecosystem warming using air and deep-soil heating methods with an elevated CO2 atmosphere. Biogeosciences 14:861–883. https://doi.org/10.5194/bg-2016-449",
+    "Richardson, A.D., K. Hufkens, T. Milliman, D.M. Aubrecht, M. Chen, J.M. Gray, M.R. Johnston, T.F. Keenan, S.T. Klosterman, M. Kosmala, E.K. Melaas, M.A. Friedl, and S. Frolking. 2018a. Tracking vegetation phenology across diverse North American biomes using PhenoCam imagery. Scientific Data 5:180028. https://doi.org/10.1038/sdata.2018.28",
+    "Richardson, A.D., B.H. Braswell, D.Y. Hollinger, J.P. Jenkins, and S.V. Ollinger. 2009. Near- surface remote sensing of spatial and temporal variation in canopy phenology. Ecological Applications 19:1417–1428. https://doi.org/10.1038/s41586-018-0399-1.",
+    "Richardson, A.D., J.P. Jenkins, B.H. Braswell, D.Y. Hollinger, S.V. Ollinger, and M.L. Smith. 2007. Use of digital webcam images to track spring green-up in a deciduous broadleaf forest. Oecologia 152:323–334. http://www.jstor.org/stable/40210900.",
+    "Sonnentag, O., K. Hufkens, C. Teshera-Sterne, A.M. Young, M. Friedl, B.H. Braswell, T. Milliman, J. O’Keefe, and A.D. Richardson. 2012. Digital repeat photography for phenological research in forest ecosystems. Agricultural and Forest Meteorology 152:159–177. https://doi.org/10.1016/j.agrformet.2011.09.009."
+  ],
+  "dcterms:bibliographicCitation": "Richardson A D; Schädel C; Zimmerman O R; Milliman T; Pearson K J; Guilliams M P; Krassovski M B; Hanson P J (2024): SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2023. ORNL Terrestrial Ecosystem Science SFA. Dataset. doi:10.25581/spruce.117/2377706",
+  "schema:distribution": [
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "SPRUCE_Vegetation_Phenology_in_Experimental_Plots_from_Phenocam_Imagery_2015_2023_20261110.pdf",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-25f01e73842f53d-20261207T193554333",
+      "schema:encodingFormat": [
+        "application/pdf"
+      ],
+      "schema:contentSize": "1226687 B",
+      "schema:identifier": "ess-dive-25f01e73842f53d-20261207T193554333",
+      "schema:description": "User guide for SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2023",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "SPRUCE_Phenology_2023_dd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-abf234a16efddf4-20261207T193554341",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "8992 B",
+      "schema:identifier": "ess-dive-abf234a16efddf4-20261207T193554341",
+      "schema:description": "Data dictionary for all files",
+      "schema:version": "1",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE FLMD v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "2015_2023__transition_dates_summaryGraphs_plotly.html",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b03b3998894f603-20261125T202922977",
+      "schema:encodingFormat": [
+        "text/html"
+      ],
+      "schema:contentSize": "4455202 B",
+      "schema:identifier": "ess-dive-b03b3998894f603-20261125T202922977",
+      "schema:description": "show the 90th quantiles of the mean GCC plotted together with transition dates for each vegetation type and plot.",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "2015_2023_smoothing_lines_transition_dates_DN.html",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6bcb5404250d997-20261125T202922979",
+      "schema:encodingFormat": [
+        "text/html"
+      ],
+      "schema:contentSize": "5728011 B",
+      "schema:identifier": "ess-dive-6bcb5404250d997-20261125T202922979",
+      "schema:description": "Contains transition dates plotted for evergreen needleleaf (EN) species, by year",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "2015_2023_smoothing_lines_transition_dates_SH.html",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5eb9d06de2f9032-20261125T202922984",
+      "schema:encodingFormat": [
+        "text/html"
+      ],
+      "schema:contentSize": "5743647 B",
+      "schema:identifier": "ess-dive-5eb9d06de2f9032-20261125T202922984",
+      "schema:description": "Contains transition dates plotted for deciduous needleleaf (DN) species, by year",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "2015_2023_smoothing_lines_transition_dates_EN.html",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-be9fbf9a56a0960-20261125T202922981",
+      "schema:encodingFormat": [
+        "text/html"
+      ],
+      "schema:contentSize": "5872439 B",
+      "schema:identifier": "ess-dive-be9fbf9a56a0960-20261125T202922981",
+      "schema:description": "Contains transition dates plotted for mixed shrub layer (SH) species, by year",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "3_day_Summary_Product_Files_2015_2023.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-dfe700aec46794c-20261125T202922969",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "5952437 B",
+      "schema:identifier": "ess-dive-dfe700aec46794c-20261125T202922969",
+      "schema:description": "Contians 3-day summary product files: One file for each camera and each ROI (i.e. vegetation type), characterizing vegetation color at a 3-day time step. Contains 36 files in comma-separate values (*.csv) format inside a compressed (*.zip) file.",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "R_files.zip",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-922f49bb7faf55a-20261125T202922992",
+      "schema:encodingFormat": [
+        "application/zip"
+      ],
+      "schema:contentSize": "15421 B",
+      "schema:identifier": "ess-dive-922f49bb7faf55a-20261125T202922992",
+      "schema:description": "Contains R files for processing PhenoCam files and flags. Contains five files in R file(*.R) format and the components of the phenocamr package (Version 1.1.4) used for calculating transition dates. These are contained in a compressed (*.zip) file.",
+      "schema:version": "1"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "2015_20240331_Spruce_Snow_On_Trees_Flags.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d496b9ff41e8c0d-20261125T202922988",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "112582 B",
+      "schema:identifier": "ess-dive-d496b9ff41e8c0d-20261125T202922988",
+      "schema:description": "Contains the days with snow on trees for each experimental enclosure",
+      "schema:version": "1",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "YYYY-MM-DD",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#date"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#DOY"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T0P06"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T0P19E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T2P11E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T2P20"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T4P04E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T4P13"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T6P08"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T6P16E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T9P10E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T9P17"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "Phenology_TransitionDates_3day_2015_2023.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a06dfaf9d4c3b14-20261125T202922990",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "24805 B",
+      "schema:identifier": "ess-dive-a06dfaf9d4c3b14-20261125T202922990",
+      "schema:description": "Contians 'greenness rising' (spring) and 'greenness falling' (autumn) transition dates derived from the smoothed daily green chromatic coordinate (GCC) values, for each camera and each ROI (i.e., vegetation type).",
+      "schema:version": "1",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#veg_type"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#plot"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#roi_id"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#temperature"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:format": "YYYY",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#year"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#direction"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:string",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#transition_25"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#transition_doy"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#transition_upper_ci"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#transition_lower_ci"
+          }
+        }
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataDownload"
+      ],
+      "schema:name": "SPRUCE_Vegetation_Phenology_in_Experimental_Plots_from_Phenocam_Imagery_2015_2023_20261110_flmd.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2567f6eb7c194a8-20261211T230052259",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "10464 B",
+      "schema:identifier": "ess-dive-2567f6eb7c194a8-20261211T230052259"
+    },
+    {
+      "@type": [
+        "schema:DataDownload",
+        "cdi:TabularTextDataSet"
+      ],
+      "schema:name": "2015_20240331_Spruce_Snow_On_Ground_Flags.csv",
+      "schema:contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-74fe1d86e3c1e51-20261125T202922986",
+      "schema:encodingFormat": [
+        "text/csv"
+      ],
+      "schema:contentSize": "125203 B",
+      "schema:identifier": "ess-dive-74fe1d86e3c1e51-20261125T202922986",
+      "schema:description": "Contains the days with snow on ground for each experimental enclosure",
+      "schema:version": "1",
+      "cdif:headerRowCount": 1,
+      "schema:additionalProperty": [
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "standard",
+          "schema:value": "ESS-DIVE CSV v1"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "data_orientation",
+          "schema:value": "horizontal"
+        },
+        {
+          "@type": [
+            "schema:PropertyValue"
+          ],
+          "schema:name": "column_or_row_name_position",
+          "schema:value": "1"
+        }
+      ],
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasPhysicalMapping": [
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 0,
+          "cdif:format": "YYYY-MM-DD",
+          "cdif:physicalDataType": "xsd:date",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#date"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 1,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#DOY"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 2,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/A0P07"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 3,
+          "cdif:formatsInstanceVariable": {
+            "@id": "#undocumented/A0P21"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 4,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T0P06"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 5,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T0P19E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 6,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T2P11E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 7,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T2P20"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 8,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T4P04E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 9,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T4P13"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 10,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T6P08"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 11,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T6P16E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 12,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T9P10E"
+          }
+        },
+        {
+          "@type": [
+            "cdif:TextMapping"
+          ],
+          "cdif:index": 13,
+          "cdif:physicalDataType": "xsd:decimal",
+          "cdif:formatsInstanceVariable": {
+            "@id": "#T9P17"
+          }
+        }
+      ]
+    }
+  ],
+  "schema:variableMeasured": [
+    {
+      "@id": "#date",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "date",
+      "schema:description": "Local date for which data are being reported (format YYYY-MM-DD)",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#DOY",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "DOY",
+      "schema:description": "Day of year for the above date",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T0P06",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T0P06",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T0P19E",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T0P19E",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T2P11E",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T2P11E",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T2P20",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T2P20",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T4P04E",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T4P04E",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T4P13",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T4P13",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T6P08",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T6P08",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T6P16E",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T6P16E",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T9P10E",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T9P10E",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#T9P17",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "T9P17",
+      "schema:description": "Indicates days with snow = 1, days with no snow = 0",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#year",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "year",
+      "schema:description": "Calendar year of the above date",
+      "cdif:hasIntendedDataType": "xsd:date"
+    },
+    {
+      "@id": "#doy",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "doy",
+      "schema:description": "Day of year for the above date",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#image_count",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "image_count",
+      "schema:description": "The number of images passing basic quality control criteria for this date",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#midday_filename",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "midday_filename",
+      "schema:description": "The filename of the image which is closest to 12:00 noon (the .midday image'), local standard time",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#midday_r",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "midday_r",
+      "schema:description": "Mean red channel DN (digital number) over the ROI, for the midday image",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#midday_g",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "midday_g",
+      "schema:description": "Mean green channel DN over the ROI, for the midday image",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#midday_b",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "midday_b",
+      "schema:description": "Mean blue channel DN over the ROI, for the midday image",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#midday_gcc",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "midday_gcc",
+      "schema:description": "The mean green chromatic coordinate (GCC) over the ROI, for the midday image",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#midday_rcc",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "midday_rcc",
+      "schema:description": "The mean RCC over the ROI, for the midday image",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#r_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "r_mean",
+      "schema:description": "The mean value of the mean (by image) red channel DN over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#r_std",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "r_std",
+      "schema:description": "The standard deviation of the mean (by image) red channel DN over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#g_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "g_mean",
+      "schema:description": "The mean value of the mean (by image) green channel DN over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#g_std",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "g_std",
+      "schema:description": "The standard deviation of the mean (by image) green channel DN over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#b_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "b_mean",
+      "schema:description": "The mean value of the mean (by image) blue channel DN over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#b_std",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "b_std",
+      "schema:description": "The standard deviation of the mean (by image) blue channel DN over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#gcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "gcc_mean",
+      "schema:description": "The mean value of the mean (by image) GCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#gcc_std",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "gcc_std",
+      "schema:description": "The standard deviation of the mean (by image) GCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#gcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "gcc_50",
+      "schema:description": "The 50th quantile of the mean (by image) GCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#gcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "gcc_75",
+      "schema:description": "The 75th quantile of the mean (by image) GCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#gcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "gcc_90",
+      "schema:description": "The 90th quantile of the mean (by image) GCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#rcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "rcc_mean",
+      "schema:description": "The mean value of the mean (by image) RCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#rcc_std",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "rcc_std",
+      "schema:description": "The standard deviation of the mean (by image) RCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#rcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "rcc_50",
+      "schema:description": "The 50th quantile of the mean (by image) RCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#rcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "rcc_75",
+      "schema:description": "The 75th quantile of the mean (by image) RCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#rcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "rcc_90",
+      "schema:description": "The 90th quantile of the mean (by image) RCC over the ROI",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#max_solar_elev",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "max_solar_elev",
+      "schema:description": "The maximum solar elevation angle for all images passing the selection criteria",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#snow_flag",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "snow_flag",
+      "schema:description": "Not included in this dataset. Fill value NA.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#outlierflag_gcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "outlierflag_gcc_mean",
+      "schema:description": "Not included in this data set. Fill value 0.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#outlierflag_gcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "outlierflag_gcc_50",
+      "schema:description": "Not included in this data set. Fill value 0.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#outlierflag_gcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "outlierflag_gcc_75",
+      "schema:description": "Not included in this data set. Fill value 0.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#outlierflag_gcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "outlierflag_gcc_90",
+      "schema:description": "Not included in this data set. Fill value 0.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_gcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_gcc_mean",
+      "schema:description": "The smoothed and/or interpolated mean value of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_gcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_gcc_50",
+      "schema:description": "The smoothed and/or interpolated 50th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_gcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_gcc_75",
+      "schema:description": "The smoothed and/or interpolated 75th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_gcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_gcc_90",
+      "schema:description": "The smoothed and/or interpolated 90th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_rcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_rcc_mean",
+      "schema:description": "The smoothed and/or interpolated mean value of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_rcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_rcc_50",
+      "schema:description": "The smoothed and/or interpolated 50th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_rcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_rcc_75",
+      "schema:description": "The smoothed and/or interpolated 75th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_rcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_rcc_90",
+      "schema:description": "The smoothed and/or interpolated 90th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_gcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_gcc_mean",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed mean value of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_gcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_gcc_50",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed 50th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_gcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_gcc_75",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed 75th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_gcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_gcc_90",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed 90th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_rcc_mean",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_rcc_mean",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed mean value of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_rcc_50",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_rcc_50",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed 50th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_rcc_75",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_rcc_75",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed 75th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#smooth_ci_rcc_90",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "smooth_ci_rcc_90",
+      "schema:description": "The (one-sided) width of the 95% confidence interval around the smoothed 90th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#int_flag",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "int_flag",
+      "schema:description": "Value of 1 indicates long data gaps.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#veg_type",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "veg_type",
+      "schema:description": "The vegetation type for which the transition dates are reported, in this case EN (evergreen needleleaf), DN (deciduous needleleaf), or SH (shrub).",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#plot",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "plot",
+      "schema:description": "The number of the experimental enclosure in which the camera is mounted.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#roi_id",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "roi_id",
+      "schema:description": "The ROI ID number is used to identify the unique mask image applied to the image data.",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#temperature",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "temperature",
+      "schema:description": "The mean measured temperature differential (based on half-hourly mean air temperature at 2 m height, January 2018-December 2018) between the chamber and the two 'unheated control' enclosures (plots 6 and 19). (Deg C).",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#direction",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "direction",
+      "schema:description": "Indicates whether the transition dates on this line correspond to the 'falling' GCC (i.e., autumn) or 'rising' GCC (i.e., spring) phenological stage.",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#transition_25",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "transition_25",
+      "schema:description": "Date when the smoothed daily GCC value crosses 25% of the seasonal amplitude (YYYY-MM-DD).",
+      "schema:unitText": "YYYY-MM-DD",
+      "cdif:hasIntendedDataType": "xsd:string"
+    },
+    {
+      "@id": "#transition_doy",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "transition_doy",
+      "schema:description": "The day of year corresponding to the transition_25 date (DDD).",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#transition_upper_ci",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "transition_upper_ci",
+      "schema:description": "Upper 90% confidence intervals (days of year) on the estimated phenological transition (DDD).",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#transition_lower_ci",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "transition_lower_ci",
+      "schema:description": "Lower 90% confidence intervals (days of year) on the estimated phenological transition (DDD).",
+      "cdif:hasIntendedDataType": "xsd:decimal"
+    },
+    {
+      "@id": "#undocumented/A0P07",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "A0P07"
+    },
+    {
+      "@id": "#undocumented/A0P21",
+      "@type": [
+        "schema:PropertyValue",
+        "cdi:InstanceVariable"
+      ],
+      "schema:name": "A0P21"
+    }
+  ],
+  "schema:subjectOf": {
+    "@id": "https://api.ess-dive.lbl.gov/packages/ess-dive-654bd9c767cbbb2-20261211T230057803",
+    "@type": [
+      "schema:Dataset"
+    ],
+    "schema:additionalType": [
+      {
+        "@id": "dcat:CatalogRecord"
+      }
+    ],
+    "schema:name": "ESS-DIVE metadata record for: SPRUCE Vegetation Phenology in Experimental Plots from Phenocam Imagery, 2015-2023",
+    "schema:about": {
+      "@id": "https://doi.org/10.25581/spruce.117/2377706"
+    },
+    "dcterms:conformsTo": [
+      {
+        "@id": "https://w3id.org/cdif/core/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/discovery/2.0"
+      },
+      {
+        "@id": "https://w3id.org/cdif/data_description/2.0"
+      }
+    ],
+    "schema:description": "Converted from the ESS-DIVE package JSON-LD, its file-level metadata and its data dictionary to CDIF by essdive_to_cdif.py.",
+    "schema:includedInDataCatalog": {
+      "@type": [
+        "schema:DataCatalog"
+      ],
+      "schema:name": "ESS-DIVE",
+      "schema:url": "https://data.ess-dive.lbl.gov/"
+    },
+    "schema:identifier": "ess-dive-654bd9c767cbbb2-20261211T230057803",
+    "schema:dateModified": "2026-12-16"
+  }
+}

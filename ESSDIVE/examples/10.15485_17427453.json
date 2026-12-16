@@ -1,0 +1,334 @@
+{
+ "id": "ess-dive-a1354caac0f3021-20261030T214832931",
+ "viewUrl": "https://data.ess-dive.lbl.gov/view/doi:10.15485/17427453",
+ "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-a1354caac0f3021-20261030T214832931",
+ "next": null,
+ "previous": "https://api.ess-dive.lbl.gov/packages/ess-dive-03583b6fc224c71-20261030T214550462",
+ "dateUploaded": "2026-10-30T21:48:35.261Z",
+ "dateModified": "2026-11-07T08:00:52.496Z",
+ "isPublic": true,
+ "citation": "Worsham H M; Dafflon B; Wainwright H M; Katz J; Beutler C; Shirley A; Kueppers L M (2026): Soil moisture, temperature, and electrical conductivity time series from a long-term forest monitoring network in the Upper Gunnison Basin, Colorado, USA (June 2021 – June 2026). Integrating tree hydraulic trait, forest stand structure, and topographic controls on ecohydrologic function in a Rocky Mountain subalpine watershed. Dataset. doi:10.15485/17427453",
+ "dataset": {
+  "@context": "http://schema.org/",
+  "@type": "Dataset",
+  "@id": "doi:10.15485/17427453",
+  "name": "Soil moisture, temperature, and electrical conductivity time series from a long-term forest monitoring network in the Upper Gunnison Basin, Colorado, USA (June 2021 – June 2026)",
+  "description": [
+   "This dataset reports soil volumetric water content (VWC), temperature (T), and bulk electrical conductivity (EC) measurements at multiple depths in 14 forest monitoring sites distributed across the Upper Gunnison River Basin, Colorado, USA. The initial release includes data from June 2021 to June 2026. Future updates will extend the timeseries. Each site contains two replicate vertical profiles (A and B) instrumented with METER TEROS-12 capacitance sensors connected to METER ZL6 data loggers. The monitoring network spans montane-to-subalpine conifer and aspen forest, and was designed to characterize soil water dynamics across gradients of elevation, aspect, and hillslope position. This dataset supports investigation of soil water dynamics, snowmelt infiltration timing, plant available water, and ecohydrological process modeling in snow-dominated mountain systems.",
+   "Data are provided as 14 quality-controlled comma-separated values (CSV) files, one per monitoring site, plus companion metadata files. The primary data file names correspond to monitoring site identifiers, whose locations are specified in the companion file 'soil_sensor_metadata.csv', and which are fully defined in the associated Varadharajan et al. (2026) dataset. The companion file 'soil_sensor_metadata.csv' contains site identifiers, latitude, longitude, deployment start and end times, and sensor serial numbers. The companion file 'soil_sensor_positions.csv' reports the distance and azimuthal direction from the logger to the nearest surrounding tree stems, which can be used to evaluate sensor placement within representative canopy gaps. All files can be read using common open-source software. Quality control flags are encoded as per-variable integer bitmasks with accompanying human-readable flag descriptions. Measurement uncertainty bounds are reported in separate lower and upper columns for each primary variable and are based on nominal sensor uncertainty in product documentation. All timestamps are reported in US Mountain Standard Time (UTC–7). Two sites (CA-CAR3 and ER-BME1) experienced logger replacements during the monitoring period; data from both logger deployments are concatenated in the respective site files with a flag indicating the date and time of the logger swap. Site SG-SWR1 has a non-standard sensor configuration with four depths in replicate A (0.10, 0.30, 0.60, and 0.80 m) and two depths in replicate B (0.30 and 0.60 m). These data are associated with the Lawrence Berkeley National Laboratory Watershed Function Scientific Focus Area collection effort to further scientific understanding of ecohydrological and biogeochemical dynamics from plot to watershed scales.",
+   "This work was supported by a grant from the US Department of Energy, Office of Science, Biological and Environmental Research under Contract No. DE-SC0023029 and by the Watershed Function Science Focus Area at Lawrence Berkeley National Laboratory funded by the US Department of Energy, Office of Science, Biological and Environmental Research under Contract No. DE-SC0023029."
+  ],
+  "creator": [
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-7924-040X",
+    "givenName": "H. Marshall",
+    "familyName": "Worsham",
+    "affiliation": "Lawrence Berkeley National Laboratory",
+    "email": "hmworsham@lbl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0001-9871-5650",
+    "givenName": "Baptiste",
+    "familyName": "Dafflon",
+    "affiliation": "Lawrence Berkeley National Laboratory",
+    "email": "bdafflon@lbl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-2140-6072",
+    "givenName": "Haruko M.",
+    "familyName": "Wainwright",
+    "affiliation": "Massachusetts Institute of Technology",
+    "email": "hmwainw@mit.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0004-3132-0178",
+    "givenName": "Jessica",
+    "familyName": "Katz",
+    "affiliation": "University of California Berkeley",
+    "email": "jessica_katz@berkeley.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-0740-3112",
+    "givenName": "Curtis",
+    "familyName": "Beutler",
+    "affiliation": "Lawrence Berkeley National Laboratory",
+    "email": "cbeutler@lbl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0000-5640-4686",
+    "givenName": "Austin",
+    "familyName": "Shirley",
+    "affiliation": "Lawrence Berkeley National Laboratory",
+    "email": "ashirley@lbl.gov"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0004-3132-0178",
+    "givenName": "Lara M.",
+    "familyName": "Kueppers",
+    "affiliation": "University of California Berkeley",
+    "email": "lmkueppers@berkeley.edu"
+   }
+  ],
+  "contributor": [
+   {
+    "@type": "Person",
+    "givenName": "Nishita",
+    "familyName": "Dashpute",
+    "affiliation": "University of California Berkeley",
+    "email": "ndashpute@berkeley.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0002-3516-7164",
+    "givenName": "Thomas L.",
+    "familyName": "Powell",
+    "affiliation": "The University of the South",
+    "email": "tlpowell@sewanee.edu"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0004-6892-8654",
+    "givenName": "Andres",
+    "familyName": "Villa",
+    "affiliation": "Western Colorado University",
+    "email": "andres.villa@western.edu"
+   },
+   {
+    "@type": "Person",
+    "givenName": "Jacobo",
+    "familyName": "Budoff-Corujo",
+    "affiliation": "University of Florida",
+    "email": "jfcorujopr@gmail.com"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0008-5171-2776",
+    "givenName": "Asa K.",
+    "familyName": "Elliott",
+    "affiliation": "Cornell University"
+   }
+  ],
+  "datePublished": "2026-10-20",
+  "keywords": [
+   "EARTH SCIENCE > LAND SURFACE > SOILS",
+   "soil moisture",
+   "soil temperature",
+   "subsurface",
+   "soil electrical conductivity",
+   "Additional project funding - Watershed Function SFA",
+   "ESS-DIVE File Level Metadata Reporting Format",
+   "ESS-DIVE CSV File Formatting Guidelines Reporting Format"
+  ],
+  "variableMeasured": [
+   "EARTH SCIENCE > LAND SURFACE > SOILS > SOIL MOISTURE/WATER CONTENT",
+   "EARTH SCIENCE > AGRICULTURE > SOILS > ELECTRICAL CONDUCTIVITY",
+   "EARTH SCIENCE > AGRICULTURE > SOILS > SOIL TEMPERATURE"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "spatialCoverage": [
+   {
+    "@type": "Place",
+    "description": "The study domain encompasses portions of the East River (ER) and Ohio Creek watersheds, both snow‐dominated headwaters of the Upper Colorado River Basin (UCRB) in western Colorado, USA. The ER is the designated testbed of Lawrence Berkeley National Laboratory and SLAC Accelerator Laboratory's Watershed Function Scientific Focus Area (WFSFA). The ER is considered representative of many snow‐dominated headwaters of the Rocky Mountains. The study domain encompasses nearly 85 square km, a 1.4‐km vertical drop in elevation (4,120 to 2,760 m) and pristine alpine, subalpine, montane, and riparian ecosystems. The ER contains high‐energy mountain streams to low‐energy meandering floodplains and is eroding primarily into the Cretaceous, carbon‐rich, marine shale of the Mancos Formation. This data package contains data characterizing the spatial variability of soil moisture and temperature dynamics in 14 forest monitoring sites established across multiple landscape positions and vegetation communities within the watershed. Additional metadata on locations within the watershed are provided in the following related data package: Varadharajan C. et al. (2025) doi:10.15485/1660962.",
+    "geo": [
+     {
+      "@type": "GeoCoordinates",
+      "name": "Northwest",
+      "latitude": 38.977,
+      "longitude": -107.081
+     },
+     {
+      "@type": "GeoCoordinates",
+      "name": "Southeast",
+      "latitude": 38.815,
+      "longitude": -106.869
+     }
+    ]
+   }
+  ],
+  "award": [
+   "DE-SC0023029"
+  ],
+  "funder": [
+   {
+    "@type": "Organization",
+    "@id": "http://dx.doi.org/10.13039/100006206",
+    "name": "U.S. DOE > Office of Science > Biological and Environmental Research (BER)"
+   }
+  ],
+  "temporalCoverage": {
+   "startDate": "2021-06-08",
+   "endDate": "2026-06-17",
+   "@type": "DateTime"
+  },
+  "editor": {
+   "@type": "Person",
+   "@id": "https://orcid.org/0000-0001-7924-040X",
+   "givenName": "H. Marshall",
+   "familyName": "Worsham",
+   "affiliation": "Lawrence Berkeley National Laboratory",
+   "email": "hmworsham@lbl.gov"
+  },
+  "citation": [
+   "Varadharajan C; Burrus M; O'Ryan D; et al. (2025): Location Identifiers, Metadata, and Map for Field Measurements at the East-Taylor Watershed Community Observatory, Colorado, USA (Version 3.2). Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/1660962",
+   "Dafflon B (2025): Soil moisture and temperature from 2019 to 2024 along northeast- and southwest-facing hillslopes at the Lower Montane site in the East River Watershed, Colorado. Watershed Function SFA, ESS-DIVE repository. Dataset. doi:10.15485/2566877"
+  ],
+  "provider": {
+   "@type": "Organization",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ess-dive",
+    "value": "a69ad334-b336-4aae-99fa-b7105872d994"
+   },
+   "name": "Integrating tree hydraulic trait, forest stand structure, and topographic controls on ecohydrologic function in a Rocky Mountain subalpine watershed",
+   "member": {
+    "@type": "Person",
+    "givenName": "Lara",
+    "familyName": "Kueppers",
+    "jobTitle": "principalInvestigator",
+    "affiliation": "University of California, Berkeley",
+    "email": "lmkueppers@berkeley.edu"
+   }
+  },
+  "measurementTechnique": [
+   "Field instrumentation and monitoring: Soil volumetric water content (VWC), temperature (T), and bulk electrical conductivity (EC) were monitored continuously at 14 sites in the East River and Ohio Creek watersheds, Colorado, USA. Measurements were made using METER TEROS-12 capacitance sensors connected to METER ZL6 data loggers. Each site was instrumented with six sensors distributed over two replicate vertical profiles in separate pits (A and B). Sensors were positioned in representative gaps in the forest with a clear view to the sky and at least 2 m from any tree bole. Precise locations were identified using a tile probe to avoid large subsurface rocks and boulders. At 13 sites, sensors were installed with center tines at depths of 0.10, 0.30, and 0.60 m below the soil surface. At site SG-SWR1, replicate A includes an additional sensor at 0.80 m; replicate B at that site contains sensors at 0.30 and 0.60 m only. Sensors were inserted horizontally into the wall of a small excavated pit, which was subsequently backfilled.\nThe nominal measurement interval is 30 minutes but varies between 15 and 60 minutes for some sites and deployment periods. Logger raw data were downloaded as .xlsx files via wired connection to the METER ZL6 and stored locally. Site coordinates were determined from GPS fixes recorded by a Trimble Geo 7X Handheld GNSS unit.",
+   "Data processing: Raw data were processed through a custom quality control pipeline implemented in R. Processing steps were as follows. Raw .xlsx files were ingested and parsed to extract the multi-row header structure encoding site, replicate, depth, and sensor serial number. Timestamps were converted from the logger’s onboard time zone to UTC–7. The sampling interval within each group was inferred as the rolling mode of observed intervals, restricted to the set {15, 30, 60} minutes, using a symmetric window of 10 observations on each side of each row. This approach accommodates mid-deployment interval changes resulting from logger reconfiguration without assuming a fixed frequency for the full record. Interval changes and deviations from the regular interval were flagged in the quality control process (Step 3). Data were coerced from wide to long format, with separate columns describing site, depth, replicate profile, measured variables (VWC, T, EC), uncertainty estimates, and onboard logger information.",
+   "Quality control: The following quality control flags were applied independently to each measured variable (VWC, T, EC) and encoded as integer bitmasks. A flag value of 0 for a given variable indicates a clean observation with no conditions triggered. Multiple simultaneous conditions are represented by the bitwise OR of the corresponding bit values, which allows any combination of flags to be stored in a single integer column and recovered by bitwise AND queries.\nThe flag bits and their definitions are as follows. The post_install flag (bit 1) marks the first 48 hours of data following the first logger installation at each site, during which sensors may not have equilibrated with the surrounding soil. The cable_pre flag (bit 2) marks the last good observation before a cable disconnect event, defined as a period of one or more consecutive timesteps where all three sensor variables are simultaneously missing. The cable_post flag (bit 4) marks the first good observation after such a gap. The interval_changed flag (bit 8) marks the first row where the locally inferred expected logger interval changes. The gap_ts flag (bit 16) is set where the observed timestamp interval differs from the locally inferred expected interval. The gap_value flag (bit 32) is set where VWC, soil temperature, and EC are all simultaneously missing at an observed timestamp. The flatline flag (bit 64) is set where a sensor reports more than 12 consecutive identical values, indicating a likely sensor freeze or communication fault. The zero_value flag (bit 128) is applied to VWC and EC only and marks observations where VWC or EC is less than or equal to 0.0. Non-positive VWC and EC values occur during dry conditions or following cable faults and may indicate that the probe has insufficient contact with soil or that the soil has air gaps; negative VWC values are flagged with zero_value before being reported as NA in the published vwc_m3_m3 column. The spike flag (bit 256) identifies single-timestep temporal outliers detected by computing a z-score for each observation relative to the mean and standard deviation of its neighbouring values within a symmetric window of six observations, excluding the observation itself; values exceeding a z-score threshold of 3.0 are flagged. The ec_suspect flag (bit 512) is applied to EC only where values exceed 10 mS cm–1, the threshold above which TEROS-12 accuracy is reduced. The ec_fail flag (bit 1024) is applied to EC only where values equal or exceed 20 mS cm–1, beyond the rated sensor range, or where EC is missing while VWC and soil temperature are both present. The logger_replace flag (bit 2048) marks the exact timestamp of a logger replacement at sites where the original logger was replaced. The batt0 flag (bit 4096) is applied to logger battery percentage only and marks observations where the reported battery percentage is less than or equal to 0.0%.\nEach flag is accompanied by a pipe-delimited character column (*_flag_reason) listing the human-readable names of all active flag conditions for that variable and observation, for example post_install|zero_value. The value pass in this column corresponds to a bitmask value of 0, indicating a clean pass.",
+   "Uncertainty estimation: Measurement uncertainty bounds are provided as separate lower and upper columns for each primary variable. For VWC, bounds are computed as the reported value ± 0.03 m3 m–3, reflecting the stated factory accuracy of the TEROS-12 in mineral soils with bulk EC below 8 dS m–1. The lower bound may be negative for very dry soils; this is an arithmetic result and does not imply a physical lower bound. For soil temperature, bounds are computed as the reported value ± 1°C, reflecting the stated thermistor accuracy. For EC, bounds are computed as the reported value × 0.97 and × 1.03 respectively, reflecting the stated accuracy of ±3% of reading; these bounds underestimate true uncertainty above 10 mS cm–1. Missing data are indicated by NA."
+  ],
+  "distribution": [
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d1d136472afbba0-20261002T221708669",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-d1d136472afbba0-20261002T221708669",
+    "name": "SG_SES2_soilmoisture_qc.csv",
+    "contentSize": 75022.5830078125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8a5765ee5f53223-20261002T221708655",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-8a5765ee5f53223-20261002T221708655",
+    "name": "CC_CVS1_soilmoisture_qc.csv",
+    "contentSize": 65600.103515625
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-df21e9fd98fb9ad-20261002T221708658",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-df21e9fd98fb9ad-20261002T221708658",
+    "name": "ER_BME1_soilmoisture_qc.csv",
+    "contentSize": 147120.5205078125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a472e7b85be40eb-20261002T221708660",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-a472e7b85be40eb-20261002T221708660",
+    "name": "ER_BME3_soilmoisture_qc.csv",
+    "contentSize": 46919.8828125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-ef62972d34bd933-20261002T221708646",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-ef62972d34bd933-20261002T221708646",
+    "name": "CA_CAR3_soilmoisture_qc.csv",
+    "contentSize": 89622.8603515625
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-0f0ee6e87d759b9-20261002T221708664",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-0f0ee6e87d759b9-20261002T221708664",
+    "name": "SG_NES1_soilmoisture_qc.csv",
+    "contentSize": 75236.6845703125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-818af7d9d468f30-20261002T221708673",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-818af7d9d468f30-20261002T221708673",
+    "name": "WCPJH_soilmoisture_qc.csv",
+    "contentSize": 98337.9921875
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-17177387bdd48d9-20261002T221708666",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-17177387bdd48d9-20261002T221708666",
+    "name": "SG_SES1_soilmoisture_qc.csv",
+    "contentSize": 75624.537109375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-c75b660615e3062-20261030T214546796",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-c75b660615e3062-20261030T214546796",
+    "name": "flmd.csv",
+    "contentSize": 6.76953125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-ce05483562bce81-20261002T221708657",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-ce05483562bce81-20261002T221708657",
+    "name": "ER_APU1_soilmoisture_qc.csv",
+    "contentSize": 101546.4208984375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5f2e503f3b75162-20261016T202659634",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-5f2e503f3b75162-20261016T202659634",
+    "name": "dd.csv",
+    "contentSize": 14.77734375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-bee8bb5b6c573dd-20261030T214625814",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-bee8bb5b6c573dd-20261030T214625814",
+    "name": "ER_GT1_soilmoisture_qc.csv",
+    "contentSize": 101555.431640625
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-343589bb82b8b14-20261030T214625803",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-343589bb82b8b14-20261030T214625803",
+    "name": "ER_APL1_soilmoisture_qc.csv",
+    "contentSize": 104999.6083984375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b50e237e881edeb-20261005T182131418",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-b50e237e881edeb-20261005T182131418",
+    "name": "soil_sensor_positions.csv",
+    "contentSize": 1.953125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5b0e3e21df81a48-20261030T214625816",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-5b0e3e21df81a48-20261030T214625816",
+    "name": "soil_sensor_metadata.csv",
+    "contentSize": 4.5419921875
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1c3398bd0eccdd4-20261002T221708671",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-1c3398bd0eccdd4-20261002T221708671",
+    "name": "SR_PVG1_soilmoisture_qc.csv",
+    "contentSize": 69639.4111328125
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-81cf8eea1d23582-20261002T221708670",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-81cf8eea1d23582-20261002T221708670",
+    "name": "SG_SWR1_soilmoisture_qc.csv",
+    "contentSize": 198611.7177734375
+   },
+   {
+    "contentUrl": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b4b9a36ca75c908-20261002T221708663",
+    "encodingFormat": "text/csv",
+    "identifier": "ess-dive-b4b9a36ca75c908-20261002T221708663",
+    "name": "LE_PLN2_soilmoisture_qc.csv",
+    "contentSize": 88063.3525390625
+   }
+  ]
+ }
+}

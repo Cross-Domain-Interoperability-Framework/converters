@@ -1,0 +1,71 @@
+column_or_row_name,unit,definition,column_or_row_long_name,data_type,missing_value_code
+date,YYYY-MM-DD,Local date for which data are being reported (format YYYY-MM-DD),date,date,
+DOY,N/A,Day of year for the above date,DOY,numeric,
+T0P06,N/A," Indicates days with snow = 1, days with no snow = 0",T0P06,numeric,
+T0P19E,N/A," Indicates days with snow = 1, days with no snow = 0",T0P19E,numeric,
+T2P11E,N/A," Indicates days with snow = 1, days with no snow = 0",T2P11E,numeric,
+T2P20,N/A," Indicates days with snow = 1, days with no snow = 0",T2P20,numeric,
+T4P04E,N/A," Indicates days with snow = 1, days with no snow = 0",T4P04E,numeric,
+T4P13,N/A," Indicates days with snow = 1, days with no snow = 0",T4P13,numeric,
+T6P08,N/A," Indicates days with snow = 1, days with no snow = 0",T6P08,numeric,
+T6P16E,N/A," Indicates days with snow = 1, days with no snow = 0",T6P16E,numeric,
+T9P10E,N/A," Indicates days with snow = 1, days with no snow = 0",T9P10E,numeric,
+T9P17,N/A,"Indicates days with snow = 1, days with no snow = 0",T9P17,numeric,
+year,YYYY,Calendar year of the above date ,year,date,
+doy,N/A,Day of year for the above date,doy,numeric,
+image_count,N/A,The number of images passing basic quality control criteria for this date,image_count,numeric,NA
+midday_filename,N/A,"The filename of the image which is closest to 12:00 noon (the .midday image'), local standard time",midday_filename,text,NA
+midday_r,N/A,"Mean red channel DN (digital number) over the ROI, for the midday image",midday_r,numeric,NA
+midday_g,N/A,"Mean green channel DN over the ROI, for the midday image",midday_g,numeric,NA
+midday_b,N/A,"Mean blue channel DN over the ROI, for the midday image",midday_b,numeric,NA
+midday_gcc,N/A,"The mean green chromatic coordinate (GCC) over the ROI, for the midday image",midday_gcc,numeric,NA
+midday_rcc,N/A,"The mean RCC over the ROI, for the midday image",midday_rcc,numeric,NA
+r_mean,N/A,The mean value of the mean (by image) red channel DN over the ROI,r_mean,numeric,NA
+r_std,N/A,The standard deviation of the mean (by image) red channel DN over the ROI,r_std,numeric,NA
+g_mean,N/A,The mean value of the mean (by image) green channel DN over the ROI,g_mean,numeric,NA
+g_std,N/A,The standard deviation of the mean (by image) green channel DN over the ROI,g_std,numeric,NA
+b_mean,N/A,The mean value of the mean (by image) blue channel DN over the ROI,b_mean,numeric,NA
+b_std,N/A,The standard deviation of the mean (by image) blue channel DN over the ROI,b_std,numeric,NA
+gcc_mean,N/A,The mean value of the mean (by image) GCC over the ROI,gcc_mean,numeric,NA
+gcc_std,N/A,The standard deviation of the mean (by image) GCC over the ROI,gcc_std,numeric,NA
+gcc_50,N/A,The 50th quantile of the mean (by image) GCC over the ROI,gcc_50,numeric,NA
+gcc_75,N/A,The 75th quantile of the mean (by image) GCC over the ROI,gcc_75,numeric,NA
+gcc_90,N/A,The 90th quantile of the mean (by image) GCC over the ROI,gcc_90,numeric,NA
+rcc_mean,N/A,The mean value of the mean (by image) RCC over the ROI,rcc_mean,numeric,NA
+rcc_std,N/A,The standard deviation of the mean (by image) RCC over the ROI,rcc_std,numeric,NA
+rcc_50,N/A,The 50th quantile of the mean (by image) RCC over the ROI,rcc_50,numeric,NA
+rcc_75,N/A,The 75th quantile of the mean (by image) RCC over the ROI,rcc_75,numeric,NA
+rcc_90,N/A,The 90th quantile of the mean (by image) RCC over the ROI,rcc_90,numeric,NA
+max_solar_elev,N/A,The maximum solar elevation angle for all images passing the selection criteria,max_solar_elev,numeric,NA
+snow_flag,N/A,Not included in this dataset. Fill value NA.,snow_flag,numeric,NA
+outlierflag_gcc_mean,N/A,Not included in this data set. Fill value 0.,outlierflag_gcc_mean,numeric,
+outlierflag_gcc_50,N/A,Not included in this data set. Fill value 0.,outlierflag_gcc_50,numeric,
+outlierflag_gcc_75,N/A,Not included in this data set. Fill value 0.,outlierflag_gcc_75,numeric,
+outlierflag_gcc_90,N/A,Not included in this data set. Fill value 0.,outlierflag_gcc_90,numeric,
+smooth_gcc_mean,N/A,"The smoothed and/or interpolated mean value of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_gcc_mean,numeric,
+smooth_gcc_50,N/A,"The smoothed and/or interpolated  50th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_gcc_50,numeric,
+smooth_gcc_75,N/A,"The smoothed and/or interpolated  75th quantile of the mean  of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_gcc_75,numeric,
+smooth_gcc_90,N/A,"The smoothed and/or interpolated  90th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_gcc_90,numeric,
+smooth_rcc_mean,N/A,"The smoothed and/or interpolated mean value of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_rcc_mean,numeric,
+smooth_rcc_50,N/A,"The smoothed and/or interpolated  50th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_rcc_50,numeric,
+smooth_rcc_75,N/A,"The smoothed and/or interpolated  75th quantile of the mean  of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_rcc_75,numeric,
+smooth_rcc_90,N/A,"The smoothed and/or interpolated  90th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_rcc_90,numeric,
+smooth_ci_gcc_mean,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed mean value of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_gcc_mean,numeric,
+smooth_ci_gcc_50,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed  50th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_gcc_50,numeric,
+smooth_ci_gcc_75,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed  75th quantile of the mean  of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_gcc_75,numeric,
+smooth_ci_gcc_90,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed  90th quantile of the mean of GCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_gcc_90,numeric,
+smooth_ci_rcc_mean,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed mean value of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_rcc_mean,numeric,
+smooth_ci_rcc_50,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed  50th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_rcc_50,numeric,
+smooth_ci_rcc_75,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed  75th quantile of the mean  of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_rcc_75,numeric,
+smooth_ci_rcc_90,N/A,"The (one-sided) width of the 95% confidence interval around the smoothed  90th quantile of the mean of RCC from the final iteration (i.e., with outliers removed) of the spline fitting process",smooth_ci_rcc_90,numeric,
+int_flag,N/A,Value of 1 indicates long data gaps.,int_flag,numeric,NA
+veg_type,N/A,"The vegetation type for which the transition dates are reported, in this case EN (evergreen needleleaf), DN (deciduous needleleaf), or SH (shrub).",veg_type,text,
+plot,N/A,The number of the experimental enclosure in which the camera is mounted.,plot,numeric,
+roi_id,N/A,The ROI ID number is used to identify the unique mask image applied to the image data.,roi_id,numeric,
+temperature,N/A,"The mean measured temperature differential (based on half-hourly mean air temperature at 2 m height, January 2018-December 2018) between the chamber and the two 'unheated control' enclosures (plots 6 and 19). (Deg C).",temperature,numeric,
+year,YYYY,The calendar year of the observed transition (YYYY).,year,date,
+direction,N/A,"Indicates whether the transition dates on this line correspond to the 'falling' GCC (i.e., autumn) or 'rising' GCC (i.e., spring) phenological stage.",direction,text,
+transition_25,YYYY-MM-DD,Date when the smoothed daily GCC value crosses 25% of the seasonal amplitude (YYYY-MM-DD).,transition_25,text,
+transition_doy,N/A,The day of year corresponding to the transition_25 date (DDD).,transition_doy,numeric,
+transition_upper_ci,N/A,Upper 90% confidence intervals (days of year) on the estimated phenological transition (DDD).,transition_upper_ci,numeric,
+transition_lower_ci,N/A,Lower 90% confidence intervals (days of year) on the estimated phenological transition (DDD).,transition_lower_ci,numeric,

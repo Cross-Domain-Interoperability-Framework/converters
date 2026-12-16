@@ -1,0 +1,93 @@
+mapping_set_id: https://w3id.org/cdif/mappings/essdive-to-cdif
+mapping_set_title: ESS-DIVE data package to CDIF
+mapping_set_description: |
+  Property correspondences applied by ESSDIVE/essdive_to_cdif.py (an ESS-DIVE data
+  package -> CDIF JSON-LD, one record per package). This table drives the converter:
+  it is read at runtime, and each transform names a shaper (tf_<transform>) in
+  essdive_to_cdif.py.
+
+  A package describes itself in three places, and subject_class says which a row
+  reads:
+    essdive:Package             the envelope the Dataset API wraps the record in
+                                (id, url, viewUrl, dateUploaded, dateModified, citation);
+    essdive:Dataset             the schema.org JSON-LD record, at `dataset` in that
+                                response;
+    essdive:FileLevelMetadata   a row of the package's *_flmd.csv (one per file);
+    essdive:DataDictionary      a row of a *_dd.csv (one per column or row name).
+
+  subject_json_path is a path from the API response for the first two (dot-separated
+  member names, '[*]' for every item of an array), and a column name for the other
+  two ('*' is the whole row). The essdive:, flmd: and dd: prefixes are labels: ESS-DIVE
+  publishes no IRIs for these terms. Rows run in file order: for a scalar target the
+  first row to fill it wins; array targets accumulate. A row with no transform
+  documents a member that is not written, or that the converter reads structurally.
+
+  object_json_path says which node a value is written on: the dataset ($.), the
+  catalog record ($.schema:subjectOf.), a file ($.schema:distribution[*].), a variable
+  ($.schema:variableMeasured[*].) or a column's physical mapping
+  ($.schema:distribution[*].cdif:hasPhysicalMapping[*].).
+
+  What the table does not carry, because it is structure and not a correspondence:
+  matching an FLMD row to its files; choosing the data dictionary for a file; and
+  building the physical mappings, whose column order comes from each file's own
+  header row. A data dictionary lists names, not which file holds them or where.
+license: https://creativecommons.org/publicdomain/zero/1.0/
+mapping_provider: https://cross-domain-interoperability-framework.github.io/
+mapping_tool: converters/ESSDIVE/essdive_to_cdif.py
+mapping_date: 2026-12-15
+subject_source: https://docs.ess-dive.lbl.gov/contributing-data/data-reporting-formats
+object_source: https://w3id.org/cdif/data_description/2.0
+see_also:
+  - https://github.com/ess-dive-workspace/essdive-dataset-metadata
+  - https://github.com/ess-dive-workspace/essdive-file-level-metadata
+  - https://github.com/ess-dive-workspace/essdive-csv-structure
+  - https://api.ess-dive.lbl.gov/
+extension_definitions:
+  - slot_name: object_json_path
+    property: https://w3id.org/cdif/mappings/objectJsonPath
+  - slot_name: subject_class
+    property: https://w3id.org/cdif/mappings/subjectClass
+  - slot_name: subject_json_path
+    property: https://w3id.org/cdif/mappings/subjectJsonPath
+  - slot_name: transform
+    property: https://w3id.org/cdif/mappings/transform
+transforms: |
+  text           the first non-empty value
+  texts          every non-empty value, as strings
+  paragraphs     an array of paragraphs, joined with blank lines
+  url            the first http(s) URL
+  iri            a doi:10.x identifier -> https://doi.org/10.x
+  identifier     a DOI -> a PropertyValue in the DOI registry
+  date           YYYY, YYYY-MM or YYYY-MM-DD (the date part of a date-time)
+  creators       Persons -> creator {"@list": [...]}
+  contact        the editor -> a Role named 'contact'
+  contributors   Persons -> agents
+  project        provider (the project) -> a Role named 'project' on an Organization
+  investigator   provider.member -> a Role named by its jobTitle
+  funding        funder and award together -> MonetaryGrants
+  license        a licence URL -> an @id reference
+  variables      variable names -> PropertyValues (when there is no data dictionary)
+  variableterms  variable names -> DefinedTerm keywords (when there is one)
+  places         Place with Northwest and Southeast corners -> a GeoShape box or a point
+  interval       {startDate, endDate} -> an ISO 8601 interval
+  files          distribution -> schema:DataDownloads
+  links          WebPages -> schema:LinkRoles named by the source property
+  cell           an FLMD or data dictionary cell (N/A, NA, - and -9999 are empty)
+  integer        a cell holding a whole number
+  property       a cell -> a PropertyValue named by its column
+  othercolumns   every column no row names -> PropertyValues
+  longname       the long name, when it differs from the name
+  unit           the unit cell, unless the column is a date
+  unitcode       a label of ESS-DIVE's QUDT unit vocabulary -> the QUDT unit IRI
+  dateformat     the unit cell of a date column -> the date format
+  datatype       ESS-DIVE data_type -> an XSD datatype
+  nullsequence   the missing value code, as written
+curie_map:
+  cdif: https://w3id.org/cdif/
+  dcterms: http://purl.org/dc/terms/
+  dd: https://ess-dive.gitbook.io/file-level-metadata-reporting-format/data-dictionary-file/term_guide#
+  essdive: https://api.ess-dive.lbl.gov/#
+  flmd: https://ess-dive.gitbook.io/file-level-metadata-reporting-format/file-level-metadata-file/term_guide#
+  schema: http://schema.org/
+  semapv: https://w3id.org/semapv/vocab/
+  skos: http://www.w3.org/2004/02/skos/core#
