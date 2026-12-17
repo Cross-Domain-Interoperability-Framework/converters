@@ -370,7 +370,7 @@ def _column_statistics(cached):
     told apart by cdif:computationBase; the most frequent values (top) follow it,
     one cdi:CategoryStatistics each. 'distinct count': the cardinality."""
     out = []
-    counts = [{"cdif:content": _num(cached.get(key)), "cdif:computationBase": base}
+    counts = [{"@type": ["cdi:Statistic"], "cdif:content": _num(cached.get(key)), "cdif:computationBase": base}
               for key, base in (("count", "Total"), ("non_null", "ValidOnly"), ("null", "MissingOnly"))
               if _num(cached.get(key)) is not None]
     if counts:
@@ -378,7 +378,7 @@ def _column_statistics(cached):
         top = [{"@type": ["cdi:CategoryStatistics"],
                 "cdif:for": str(t["item"]),
                 "cdif:typeOfStatistic": "count",
-                "cdif:statistic": [{"cdif:content": _num(t.get("count"))}]}
+                "cdif:statistic": [{"@type": ["cdi:Statistic"], "cdif:content": _num(t.get("count"))}]}
                for t in cached.get("top") or []
                if isinstance(t, dict) and isinstance(t.get("item"), (str, int, float))
                and not isinstance(t.get("item"), bool) and str(t["item"]).strip()
@@ -387,7 +387,7 @@ def _column_statistics(cached):
         out.extend(top)  # members of the collection, after the count they break down
     if _num(cached.get("cardinality")) is not None:
         out.append({"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "distinct count",
-                    "cdif:statistic": [{"cdif:content": _num(cached["cardinality"])}]})
+                    "cdif:statistic": [{"@type": ["cdi:Statistic"], "cdif:content": _num(cached["cardinality"])}]})
     return out
 
 
@@ -400,7 +400,7 @@ def tf_rowcount(values, ctx):
     if len(counts) != 1:
         return None
     return [{"@type": ["cdi:Statistics"], "cdif:typeOfStatistic": "row count",
-             "cdif:statistic": [{"cdif:content": counts.pop()}]}]
+             "cdif:statistic": [{"@type": ["cdi:Statistic"], "cdif:content": counts.pop()}]}]
 
 
 def tf_primarykey(values, ctx):
