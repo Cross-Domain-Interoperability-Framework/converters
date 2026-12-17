@@ -440,6 +440,14 @@ def _is_iri(text):
     return isinstance(text, str) and text.startswith(("http://", "https://", "urn:"))
 
 
+# The CDIF IRI lint (schema:url / contentUrl / @id references): an IRI is a
+# scheme (starting alpha, then alnum/+.-) followed by a colon and non-space
+# content. A blank-node label (_:N...) fails the alpha-first scheme, and a bare
+# non-IRI literal (e.g. "test_isreferencedby") has no scheme at all -- neither
+# is dereferenceable, so neither belongs in an IRI-typed field.
+_IRI_RE = re.compile(r'^[A-Za-z][A-Za-z0-9+.\-]*:[^\s"]+$')
+
+
 def _tf_text(value, ds, rule, doc):
     return _get_str(value)
 
@@ -450,8 +458,13 @@ def _tf_iri(value, ds, rule, doc):
         got = [g for g in got if g]
         return got or None
     if isinstance(value, dict):
-        return value.get("@id") or _get_str(value)
-    return _get_str(value)
+        text = value.get("@id") or _get_str(value)
+    else:
+        text = _get_str(value)
+    # Emit only a real IRI: a blank-node label or a non-IRI literal is not
+    # dereferenceable and fails the CDIF IRI lint wherever it lands (schema:url,
+    # schema:contentUrl, @id references, relatedLink EntryPoints).
+    return text if isinstance(text, str) and _IRI_RE.match(text) else None
 
 
 def _tf_idref(value, ds, rule, doc):
@@ -1978,6 +1991,21 @@ def convert_dcat_to_cdif(ds, catalog_name="", catalog_url="", profile="core",
         doc["schema:identifier"] = dsid
         changes.append("schema:identifier set from the dataset @id "
                        "(no dcterms:/adms: identifier)")
+
+    # schema:datePublished must clear the same shape pattern as dateModified; a
+    # source value that cannot be normalized (e.g. "06/05/2009") is dropped
+    # rather than emitted, as dateModified is below. Done first so the reuse as
+    # dateModified gets the cleaned value.
+    if "schema:datePublished" in doc:
+        fixed = _normalize_date(doc["schema:datePublished"])
+        if fixed:
+            if fixed != doc["schema:datePublished"]:
+                changes.append("schema:datePublished normalized to %s" % fixed)
+            doc["schema:datePublished"] = fixed
+        else:
+            changes.append("schema:datePublished dropped (unparseable: %r)"
+                           % doc["schema:datePublished"])
+            del doc["schema:datePublished"]
 
     # dcterms:issued also serves as dateModified when nothing else does.
     if "schema:dateModified" not in doc and doc.get("schema:datePublished"):
