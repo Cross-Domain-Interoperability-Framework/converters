@@ -14,7 +14,6 @@
   "schema:identifier": "http://example.com/data/test-dataset-1",
   "schema:datePublished": "2012-05-10",
   "schema:dateModified": "2012-05-10T21:04",
-  "schema:inLanguage": "ca",
   "schema:publisher": {
     "@type": [
       "schema:Organization"
@@ -38,9 +37,6 @@
         "schema:DataDownload"
       ],
       "schema:contentUrl": "http://url.to.csv.file",
-      "schema:encodingFormat": [
-        "_:n86f44483d09544bf9bcdc421f89848a9b3"
-      ],
       "schema:name": "Test resource CSV file",
       "schema:license": [
         "https://url.to.license"
@@ -51,14 +47,16 @@
         "schema:DataDownload"
       ],
       "schema:contentUrl": "http://url.to.html.page",
-      "schema:encodingFormat": [
-        "_:n86f44483d09544bf9bcdc421f89848a9b5"
-      ],
       "schema:name": "Test resource HTML file",
       "schema:license": [
         "https://url.to.license"
       ]
     }
+  ],
+  "dcterms:language": [
+    "ca",
+    "en",
+    "es"
   ],
   "schema:license": [
     {
@@ -90,6 +88,6 @@
       ],
       "schema:name": "Unknown Catalog"
     },
-    "schema:description": "Converted from DCAT to CDIF core profile by dcat_to_cdif.py. Mappings applied: dce:language read as dcterms:language; dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:issued to schema:datePublished; dcterms:modified to schema:dateModified; dcterms:language to schema:inLanguage; dcterms:publisher to schema:publisher; dcat:keyword to schema:keywords; dcat:landingPage to schema:url; dcat:distribution to schema:distribution. Unmapped DCAT properties preserved (open world)."
+    "schema:description": "Converted from DCAT to CDIF core profile by dcat_to_cdif.py. Mappings applied: dce:language read as dcterms:language; dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:issued to schema:datePublished; dcterms:modified to schema:dateModified; dcterms:publisher to schema:publisher; dcat:keyword to schema:keywords; dcat:landingPage to schema:url; dcat:distribution to schema:distribution. Unmapped DCAT properties preserved (open world)."
   }
 }

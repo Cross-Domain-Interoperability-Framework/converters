@@ -6,6 +6,7 @@
     "prov": "http://www.w3.org/ns/prov#",
     "adms": "http://www.w3.org/ns/adms#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
     "dqv": "http://www.w3.org/ns/dqv#",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "dcatap": "http://data.europa.eu/r5r/",
@@ -59,9 +60,6 @@
   "schema:temporalCoverage": [
     "2020-03-01/2024-12-31"
   ],
-  "schema:additionalType": [
-    "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b7"
-  ],
   "schema:relatedLink": [
     {
       "@type": [
@@ -103,36 +101,12 @@
       "@type": [
         "schema:LinkRole"
       ],
-      "schema:linkRelationship": "dcat:qualifiedRelation",
-      "schema:target": {
-        "@type": [
-          "schema:EntryPoint"
-        ],
-        "schema:url": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b5"
-      }
-    },
-    {
-      "@type": [
-        "schema:LinkRole"
-      ],
       "schema:linkRelationship": "dcat:hasVersion",
       "schema:target": {
         "@type": [
           "schema:EntryPoint"
         ],
         "schema:url": "http://example.com/dataset/1234567890"
-      }
-    },
-    {
-      "@type": [
-        "schema:LinkRole"
-      ],
-      "schema:linkRelationship": "foaf:page",
-      "schema:target": {
-        "@type": [
-          "schema:EntryPoint"
-        ],
-        "schema:url": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b9"
       }
     }
   ],
@@ -282,7 +256,7 @@
       },
       "schema:name": "http://dbpedia.org/resource/Record_linkage",
       "prov:used": [
-        "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b3"
+        "_:ndd060914db2644dc9e05932d6a98bf75b3"
       ]
     }
   ],
@@ -292,6 +266,16 @@
   },
   "adms:sample": {
     "@id": "http://example.com/sample"
+  },
+  "dcat:qualifiedRelation": {
+    "@id": "_:ndd060914db2644dc9e05932d6a98bf75b5",
+    "@type": "dcat:Relationship",
+    "dcat:hadRole": {
+      "@id": "http://www.iana.org/assignments/relation/related"
+    },
+    "dcterms:relation": {
+      "@id": "http://example.com/dataset/3.141592"
+    }
   },
   "dcat:spatialResolutionInMeters": {
     "@type": "http://www.w3.org/2001/XMLSchema#decimal",
@@ -309,6 +293,14 @@
   },
   "dcterms:spatial": {
     "@id": "http://publications.europa.eu/resource/authority/country/BEL"
+  },
+  "dcterms:type": {
+    "@id": "_:ndd060914db2644dc9e05932d6a98bf75b7",
+    "@type": "skos:Concept",
+    "skos:inScheme": {
+      "@id": "http://publications.europa.eu/resource/authority/dataset-type/PERSONAL_DATA"
+    },
+    "skos:prefLabel": "Personal Data"
   },
   "dpv:hasLegalBasis": {
     "@id": "dpv:Consent"
@@ -328,7 +320,7 @@
     "@id": "dpv:AcademicResearch"
   },
   "dqv:hasQualityAnnotation": {
-    "@id": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b8",
+    "@id": "_:ndd060914db2644dc9e05932d6a98bf75b8",
     "@type": "dqv:QualityCertificate",
     "oa:hasBody": {
       "@id": "https://certificates.theodi.org/en/datasets/393/certificate"
@@ -339,6 +331,14 @@
     "oa:motivatedBy": {
       "@id": "dqv:qualityAssessment"
     }
+  },
+  "foaf:page": {
+    "@id": "_:ndd060914db2644dc9e05932d6a98bf75b9",
+    "@type": "foaf:Document",
+    "foaf:homepage": {
+      "@id": "https://www.sciensano.be/en/projects/linking-registers-covid-19-vaccine-surveillance"
+    },
+    "rdfs:label": "Landing Page for Sciensano"
   },
   "healthdcat:analytics": {
     "@id": "http://example.com/analytics"
@@ -360,7 +360,7 @@
     }
   ],
   "healthdcat:hdab": {
-    "@id": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b1",
+    "@id": "_:ndd060914db2644dc9e05932d6a98bf75b1",
     "@type": "foaf:Organization",
     "foaf:homepage": {
       "@id": "https://www.example.com/hdab"
@@ -395,7 +395,7 @@
     "@id": "http://example.com/publisherType/undefined"
   },
   "healthdcat:retentionPeriod": {
-    "@id": "_:n8f7eef21c19e4ca78b0eea5522a7b5d7b2",
+    "@id": "_:ndd060914db2644dc9e05932d6a98bf75b2",
     "@type": "dcterms:PeriodOfTime",
     "dcat:endDate": {
       "@type": "http://www.w3.org/2001/XMLSchema#date",
@@ -441,6 +441,6 @@
       ],
       "schema:name": "Unknown Catalog"
     },
-    "schema:description": "Converted from DCAT to CDIF discovery profile by dcat_to_cdif.py. Mappings applied: dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:issued to schema:datePublished; dcterms:modified to schema:dateModified; dcterms:language to schema:inLanguage; dcterms:publisher to schema:publisher; dcterms:creator to schema:creator; dcterms:accessRights to schema:conditionsOfAccess; dcterms:temporal to schema:temporalCoverage; dcterms:type to schema:additionalType; dcterms:relation to schema:relatedLink; dcterms:conformsTo to dcterms:conformsTo; dcterms:isReferencedBy to schema:relatedLink; dcterms:isPartOf to schema:isPartOf; dcat:keyword to schema:keywords; dcat:theme to schema:keywords; dcat:contactPoint to schema:provider; dcat:distribution to schema:distribution; dcat:qualifiedRelation to schema:relatedLink; dcat:hasVersion to schema:relatedLink; prov:qualifiedAttribution to schema:contributor; prov:wasGeneratedBy to prov:wasGeneratedBy; foaf:page to schema:relatedLink; adms:versionNotes to schema:description; dcterms:alternative to schema:alternateName; healthdcat:healthCategory to schema:keywords; healthdcat:healthTheme to schema:keywords. Unmapped DCAT properties preserved (open world)."
+    "schema:description": "Converted from DCAT to CDIF discovery profile by dcat_to_cdif.py. Mappings applied: dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:issued to schema:datePublished; dcterms:modified to schema:dateModified; dcterms:language to schema:inLanguage; dcterms:publisher to schema:publisher; dcterms:creator to schema:creator; dcterms:accessRights to schema:conditionsOfAccess; dcterms:temporal to schema:temporalCoverage; dcterms:relation to schema:relatedLink; dcterms:conformsTo to dcterms:conformsTo; dcterms:isReferencedBy to schema:relatedLink; dcterms:isPartOf to schema:isPartOf; dcat:keyword to schema:keywords; dcat:theme to schema:keywords; dcat:contactPoint to schema:provider; dcat:distribution to schema:distribution; dcat:hasVersion to schema:relatedLink; prov:qualifiedAttribution to schema:contributor; prov:wasGeneratedBy to prov:wasGeneratedBy; adms:versionNotes to schema:description; dcterms:alternative to schema:alternateName; healthdcat:healthCategory to schema:keywords; healthdcat:healthTheme to schema:keywords. Unmapped DCAT properties preserved (open world)."
   }
 }

@@ -18,7 +18,6 @@
   "schema:identifier": "9df8df51-63db-37a8-e044-0003ba9b0d98",
   "schema:datePublished": "2012-05-10",
   "schema:dateModified": "2012-05-10T21:04:00",
-  "schema:inLanguage": "en",
   "schema:publisher": {
     "@type": [
       "schema:Organization"
@@ -74,9 +73,6 @@
   "schema:temporalCoverage": [
     "1905-03-01/2013-01-05"
   ],
-  "schema:additionalType": [
-    "test-type"
-  ],
   "schema:relatedLink": [
     {
       "@type": [
@@ -112,30 +108,6 @@
           "schema:EntryPoint"
         ],
         "schema:url": "https://doi.org/10.1038/sdata.2018.22"
-      }
-    },
-    {
-      "@type": [
-        "schema:LinkRole"
-      ],
-      "schema:linkRelationship": "dcterms:isReferencedBy",
-      "schema:target": {
-        "@type": [
-          "schema:EntryPoint"
-        ],
-        "schema:url": "test_isreferencedby"
-      }
-    },
-    {
-      "@type": [
-        "schema:LinkRole"
-      ],
-      "schema:linkRelationship": "dcat:qualifiedRelation",
-      "schema:target": {
-        "@type": [
-          "schema:EntryPoint"
-        ],
-        "schema:url": "_:Nb2999a5e57e745a18e6357114be17a9c"
       }
     },
     {
@@ -272,14 +244,6 @@
       "schema:contentSize": "12323",
       "schema:name": "Some website",
       "schema:description": "A longer description",
-      "dcterms:conformsTo": [
-        {
-          "@id": "Standard 1"
-        },
-        {
-          "@id": "Standard 2"
-        }
-      ],
       "schema:license": [
         "http://creativecommons.org/licenses/by-nc/2.0/"
       ],
@@ -323,6 +287,16 @@
   "adms:sample": {
     "@id": "https://data.some.org/catalog/datasets/9df8df51-63db-37a8-e044-0003ba9b0d98/sample"
   },
+  "dcat:qualifiedRelation": {
+    "@id": "_:N40af0df34dea4417aae8197b02810f1f",
+    "@type": "dcat:Relationship",
+    "dcat:hadRole": {
+      "@id": "http://www.iana.org/assignments/relation/related"
+    },
+    "dcterms:relation": {
+      "@id": "http://example.com/dataset/3.141592"
+    }
+  },
   "dcat:spatialResolutionInMeters": {
     "@type": "http://www.w3.org/2001/XMLSchema#decimal",
     "@value": "1.5"
@@ -342,6 +316,12 @@
   "dcterms:accrualPeriodicity": {
     "@id": "http://purl.org/cld/freq/daily"
   },
+  "dcterms:language": [
+    "en",
+    "es",
+    "ca"
+  ],
+  "dcterms:type": "test-type",
   "schema:subjectOf": {
     "@type": [
       "schema:Dataset"
@@ -370,7 +350,7 @@
       ],
       "schema:name": "Unknown Catalog"
     },
-    "schema:description": "Converted from DCAT to CDIF discovery profile by dcat_to_cdif.py. Mappings applied: dcterms:hasVersion read as dcat:hasVersion; dcterms:isVersionOf read as dcat:isVersionOf; owl:versionInfo read as dcat:version; dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:issued to schema:datePublished; dcterms:modified to schema:dateModified; dcterms:language to schema:inLanguage; dcterms:publisher to schema:publisher; dcterms:creator to schema:creator; dcterms:license to schema:license; dcterms:accessRights to schema:conditionsOfAccess; dcterms:spatial to schema:spatialCoverage; dcterms:temporal to schema:temporalCoverage; dcterms:type to schema:additionalType; dcterms:relation to schema:relatedLink; dcterms:conformsTo to dcterms:conformsTo; dcterms:isReferencedBy to schema:relatedLink; dcat:keyword to schema:keywords; dcat:theme to schema:keywords; dcat:landingPage to schema:url; dcat:contactPoint to schema:provider; dcat:version to schema:version; dcat:distribution to schema:distribution; dcat:qualifiedRelation to schema:relatedLink; dcat:hasVersion to schema:relatedLink; dcat:isVersionOf to schema:relatedLink; foaf:page to schema:relatedLink; adms:versionNotes to schema:description; dcterms:source to prov:wasDerivedFrom; foaf:homepage to schema:url. Unmapped DCAT properties preserved (open world)."
+    "schema:description": "Converted from DCAT to CDIF discovery profile by dcat_to_cdif.py. Mappings applied: dcterms:hasVersion read as dcat:hasVersion; dcterms:isVersionOf read as dcat:isVersionOf; owl:versionInfo read as dcat:version; dcterms:title to schema:name; dcterms:description to schema:description; dcterms:identifier to schema:identifier; dcterms:issued to schema:datePublished; dcterms:modified to schema:dateModified; dcterms:publisher to schema:publisher; dcterms:creator to schema:creator; dcterms:license to schema:license; dcterms:accessRights to schema:conditionsOfAccess; dcterms:spatial to schema:spatialCoverage; dcterms:temporal to schema:temporalCoverage; dcterms:relation to schema:relatedLink; dcterms:conformsTo to dcterms:conformsTo; dcterms:isReferencedBy to schema:relatedLink; dcat:keyword to schema:keywords; dcat:theme to schema:keywords; dcat:landingPage to schema:url; dcat:contactPoint to schema:provider; dcat:version to schema:version; dcat:distribution to schema:distribution; dcat:hasVersion to schema:relatedLink; dcat:isVersionOf to schema:relatedLink; foaf:page to schema:relatedLink; adms:versionNotes to schema:description; dcterms:source to prov:wasDerivedFrom; foaf:homepage to schema:url. Unmapped DCAT properties preserved (open world)."
   },
   "prov:wasGeneratedBy": [
     {

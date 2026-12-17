@@ -18,34 +18,30 @@
     "@id": "https://example.com/publisher1",
     "schema:name": "http://www.opengis.net/def/nil/OGC/0/missing"
   },
-  "schema:relatedLink": [
+  "schema:identifier": "https://example.com/dataset1",
+  "schema:dateModified": "2026-12-17T19:19:27Z",
+  "dcat:qualifiedRelation": [
     {
-      "@type": [
-        "schema:LinkRole"
-      ],
-      "schema:linkRelationship": "dcat:qualifiedRelation",
-      "schema:target": {
-        "@type": [
-          "schema:EntryPoint"
-        ],
-        "schema:url": "_:N525603c5f9ee440992d39be1d9db860d"
+      "@id": "_:N745589bcf2354f4ab6c60b6e321c754d",
+      "@type": "dcat:Relationship",
+      "dcat:hadRole": {
+        "@id": "http://registry.it.csiro.au/def/isotc211/DS_AssociationTypeCode/stereoMate"
+      },
+      "dcterms:relation": {
+        "@id": "http://example.org/Test543R"
       }
     },
     {
-      "@type": [
-        "schema:LinkRole"
-      ],
-      "schema:linkRelationship": "dcat:qualifiedRelation",
-      "schema:target": {
-        "@type": [
-          "schema:EntryPoint"
-        ],
-        "schema:url": "_:n5aaa367671ed4b5f91f464c5f1fc98f9b1"
+      "@id": "_:n5465741b41b7430a85042d4ab95090d1b1",
+      "@type": "dcat:Relationship",
+      "dcat:hadRole": {
+        "@id": "http://registry.it.csiro.au/def/isotc211/DS_AssociationTypeCode/stereoMate"
+      },
+      "dcterms:relation": {
+        "@id": "http://example.org/Test543R"
       }
     }
   ],
-  "schema:identifier": "https://example.com/dataset1",
-  "schema:dateModified": "2026-12-03T20:01:44Z",
   "schema:url": "http://www.opengis.net/def/nil/OGC/0/missing",
   "schema:license": [
     {
@@ -77,6 +73,6 @@
       ],
       "schema:name": "Unknown Catalog"
     },
-    "schema:description": "Converted from DCAT to CDIF core profile by dcat_to_cdif.py. Mappings applied: dcterms:title to schema:name; dcterms:description to schema:description; dcterms:publisher to schema:publisher; dcat:qualifiedRelation to schema:relatedLink; schema:identifier set from the dataset @id (no dcterms:/adms: identifier); schema:dateModified set to the conversion time (no date in source). Unmapped DCAT properties preserved (open world)."
+    "schema:description": "Converted from DCAT to CDIF core profile by dcat_to_cdif.py. Mappings applied: dcterms:title to schema:name; dcterms:description to schema:description; dcterms:publisher to schema:publisher; schema:identifier set from the dataset @id (no dcterms:/adms: identifier); schema:dateModified set to the conversion time (no date in source). Unmapped DCAT properties preserved (open world)."
   }
 }
