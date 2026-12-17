@@ -948,8 +948,13 @@ def _tf_measurement(value, ds, rule, doc):
         val = "true" if item is True else ("false" if item is False else _get_str(item))
         if val is None or val == "":
             continue
+        # dqv:isMeasurementOf names ONE measure (the cdifConceptOrTermOrString
+        # union: a string, @id ref, DefinedTerm or Concept), not an array. Emit
+        # the measure's local name as a plain label -- the mapping documents it
+        # as isMeasurementOf='dataQuality', and the pod: CURIE is a POD field
+        # name, not a dereferenceable term.
         out.append({"@type": ["dqv:QualityMeasurement"],
-                    "dqv:isMeasurementOf": [rule["subject_id"]],
+                    "dqv:isMeasurementOf": _local(rule["subject_id"]),
                     "dqv:value": val})
     return out or None
 
