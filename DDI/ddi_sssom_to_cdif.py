@@ -825,6 +825,13 @@ def convert(xml_path, doi_url=None, version="25", detect=True, verbose=False,
         elif isinstance(value, dict) and "@list" not in value:
             doc[arr_key] = [value]
 
+    # schema:funding entries assembled from the SSSOM funder/grant/budget paths
+    # carry no @type (the path cannot express it), but the MonetaryGrant schema
+    # requires one -- type them here, as with the dataset/catalog-record nodes.
+    for grant in doc.get("schema:funding") or []:
+        if isinstance(grant, dict) and "@type" not in grant:
+            grant["@type"] = ["schema:MonetaryGrant"]
+
     rec = doc.get("schema:subjectOf")
     if isinstance(rec, dict) and "@type" not in rec:
         typed = {"@type": ["schema:Dataset"],

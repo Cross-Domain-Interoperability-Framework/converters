@@ -493,13 +493,13 @@ def _statistics_collection(base, var_id, stats, cats, idmap):
     if vald is not None or invd is not None:
         entries = []
         if vald is not None:
-            entries.append({"cdif:computationBase": "ValidOnly", "cdif:content": vald,
+            entries.append({"@type": ["cdi:Statistic"], "cdif:computationBase": "ValidOnly", "cdif:content": vald,
                             "cdif:typeOfNumericValue": "decimal"})
         if invd is not None:
-            entries.append({"cdif:computationBase": "MissingOnly", "cdif:content": invd,
+            entries.append({"@type": ["cdi:Statistic"], "cdif:computationBase": "MissingOnly", "cdif:content": invd,
                             "cdif:typeOfNumericValue": "decimal"})
         if vald is not None and invd is not None:
-            entries.append({"cdif:computationBase": "Total", "cdif:content": vald + invd,
+            entries.append({"@type": ["cdi:Statistic"], "cdif:computationBase": "Total", "cdif:content": vald + invd,
                             "cdif:typeOfNumericValue": "decimal"})
         has.append({"@id": f"#{base}/stats/count", "@type": ["cdi:Statistics"],
                     "cdif:typeOfStatistic": "count", "cdif:statistic": entries})
@@ -508,7 +508,7 @@ def _statistics_collection(base, var_id, stats, cats, idmap):
         if val is not None:
             has.append({"@id": f"#{base}/stats/{kind}", "@type": ["cdi:Statistics"],
                         "cdif:typeOfStatistic": kind,
-                        "cdif:statistic": [{"cdif:computationBase": "ValidOnly",
+                        "cdif:statistic": [{"@type": ["cdi:Statistic"], "cdif:computationBase": "ValidOnly",
                                            "cdif:content": val,
                                            "cdif:typeOfNumericValue": "decimal"}]})
     cat_entries = []
@@ -522,6 +522,7 @@ def _statistics_collection(base, var_id, stats, cats, idmap):
             "cdif:for": {"@id": concept_id},
             "cdif:typeOfStatistic": "frequency",
             "cdif:statistic": [{
+                "@type": ["cdi:Statistic"],
                 "cdif:computationBase": "MissingOnly" if c["missing"] else "ValidOnly",
                 "cdif:content": f, "cdif:typeOfNumericValue": "decimal"}],
         })
@@ -529,7 +530,7 @@ def _statistics_collection(base, var_id, stats, cats, idmap):
         total = sum(e["cdif:statistic"][0]["cdif:content"] for e in cat_entries)
         has.append({"@id": f"#{base}/stats/frequencies", "@type": ["cdi:Statistics"],
                     "cdif:typeOfStatistic": "frequency",
-                    "cdif:statistic": [{"cdif:computationBase": "Total",
+                    "cdif:statistic": [{"@type": ["cdi:Statistic"], "cdif:computationBase": "Total",
                                        "cdif:content": total,
                                        "cdif:typeOfNumericValue": "decimal"}]})
         # each category's statistics is a member of the collection in its own
